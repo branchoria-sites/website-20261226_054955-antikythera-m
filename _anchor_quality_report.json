@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "links_scanned": 189,
-  "unreadable_destination_total": 119,
+  "links_scanned": 187,
+  "unreadable_destination_total": 121,
   "links": [
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0.md",
@@ -266,13 +266,6 @@
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126.md",
       "anchor": "https://new.antikythera-mechanism.gr/",
       "target": "https://new.antikythera-mechanism.gr/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126.md",
-      "anchor": "Reconstructing the Antikythera Mechanism",
-      "target": "/reconstructions-compared/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1029,13 +1022,6 @@
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83.md",
       "anchor": "https://pos.sissa.it/170/034",
       "target": "https://pos.sissa.it/170/034",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
-      "anchor": "the Antikythera Mechanism",
-      "target": "/the-antikythera-mechanism/",
       "generic": false,
       "probable_mismatch": false
     },

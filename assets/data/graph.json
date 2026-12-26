@@ -4,77 +4,77 @@
    "id": "/the-antikythera-mechanism/",
    "label": "The Antikythera Mechanism: an evidence led guide",
    "kind": "page",
-   "words": 1486
+   "words": 1415
   },
   {
    "id": "/the-2005-ct-scans-how-x-ray-imaging/",
    "label": "The 2005 CT scans: how X ray imaging revealed the hidden gears",
    "kind": "page",
-   "words": 1874
+   "words": 1808
   },
   {
    "id": "/the-fragments-and-inscriptions/",
    "label": "The fragments and inscriptions: what survives",
    "kind": "page",
-   "words": 2238
+   "words": 2138
   },
   {
    "id": "/further-reading-books-papers/",
    "label": "Further reading: books, papers and websites",
    "kind": "page",
-   "words": 2280
+   "words": 2300
   },
   {
    "id": "/the-gear-train-in-numbers-tooth-counts/",
    "label": "The gear train in numbers: tooth counts and ratios",
    "kind": "page",
-   "words": 2341
+   "words": 2281
   },
   {
    "id": "/the-gearing-and-dials-metonic-saros/",
    "label": "The gearing and dials: Metonic, Saros and Olympiad",
    "kind": "page",
-   "words": 2392
+   "words": 2285
   },
   {
    "id": "/glossary-antikythera-mechanism-terms/",
    "label": "Glossary: Antikythera mechanism terms, gears and astronomy",
    "kind": "page",
-   "words": 1342
+   "words": 1287
   },
   {
    "id": "/hellenistic-astronomy-and-technology/",
    "label": "The mechanism in Hellenistic astronomy and technology",
    "kind": "page",
-   "words": 1911
+   "words": 1831
   },
   {
    "id": "/how-the-antikythera-mechanism-was-found/",
    "label": "How the Antikythera mechanism was found in 1901",
    "kind": "page",
-   "words": 1496
+   "words": 1410
   },
   {
    "id": "/primary-sources-inscriptions-papers/",
    "label": "Primary sources: inscriptions, papers and museum records",
    "kind": "page",
-   "words": 1997
+   "words": 1934
   },
   {
    "id": "/reconstructions-compared/",
    "label": "Reconstructing the Antikythera mechanism: models compared",
    "kind": "page",
-   "words": 2152
+   "words": 2065
   },
   {
    "id": "/check-your-understanding-antikythera/",
    "label": "Check your understanding: Antikythera mechanism self test",
    "kind": "page",
-   "words": 2292
+   "words": 2253
   },
   {
    "id": "/the-sun-moon-and-planets-epicyclic/",
-   "label": "The sun, moon and planets: epicyclic gearing and the 2021 model",
+   "label": "The sun, moon and planets: epicyclic gearing and 2021 model",
    "kind": "page",
    "words": 2059
   },
@@ -82,7 +82,7 @@
    "id": "/timeline-the-antikythera-mechanism/",
    "label": "Timeline: the Antikythera mechanism from antiquity to 2021",
    "kind": "page",
-   "words": 2098
+   "words": 2020
   }
  ],
  "edges": [
@@ -1408,6 +1408,11 @@
   },
   {
    "source": "/further-reading-books-papers/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
    "target": "/how-the-antikythera-mechanism-was-found/",
    "kind": "links_to"
   },
@@ -1428,6 +1433,11 @@
   },
   {
    "source": "/further-reading-books-papers/",
+   "target": "/the-fragments-and-inscriptions/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
    "target": "/the-gear-train-in-numbers-tooth-counts/",
    "kind": "links_to"
   },
@@ -1440,6 +1450,26 @@
    "source": "/further-reading-books-papers/",
    "target": "/timeline-the-antikythera-mechanism/",
    "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
@@ -4628,7 +4658,12 @@
   },
   {
    "source": "/the-sun-moon-and-planets-epicyclic/",
-   "target": "/primary-sources-inscriptions-papers/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
    "kind": "links_to"
   },
   {

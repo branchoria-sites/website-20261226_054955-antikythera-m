@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T08:47:16.437572Z",
+  "generated_at_utc": "2026-12-26T10:08:15.372963Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 15,
@@ -12,17 +12,17 @@
     "visible_pages_with_empty_branch_sections": 0,
     "visible_pages_with_missing_parent_target": 0,
     "branch_navigation_coverage_percent": 100.0,
-    "inline_internal_edge_count": 124,
+    "inline_internal_edge_count": 122,
     "inline_internal_target_page_count": 14,
     "visible_pages_gaining_inbound_from_inline_links": 0,
     "visible_pages_without_inline_inbound_links": 1,
     "visible_pages_with_inline_outbound_links": 15,
     "visible_pages_without_inline_outbound_links": 0,
-    "average_inline_inbound_links_per_visible_page": 8.27,
+    "average_inline_inbound_links_per_visible_page": 8.13,
     "unresolved_inline_internal_target_count": 0,
     "related_report_edge_count": 70,
     "related_report_cross_root_edge_count": 0,
-    "related_report_target_page_count": 13,
+    "related_report_target_page_count": 14,
     "visible_pages_with_related_report_panel": 14,
     "visible_pages_without_related_report_panel": 1,
     "related_report_panel_coverage_percent": 93.33,
@@ -95,12 +95,6 @@
         "inline_inbound_count": 8
       },
       {
-        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
-        "title": "Sun, moon and planets",
-        "permalink": "/the-sun-moon-and-planets-epicyclic/",
-        "inline_inbound_count": 8
-      },
-      {
         "basename": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
         "title": "The 2005 CT scans: how X ray imaging revealed the hidden gears",
         "permalink": "/the-2005-ct-scans-how-x-ray-imaging/",
@@ -113,10 +107,16 @@
         "inline_inbound_count": 7
       },
       {
+        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "title": "Sun, moon and planets",
+        "permalink": "/the-sun-moon-and-planets-epicyclic/",
+        "inline_inbound_count": 7
+      },
+      {
         "basename": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
         "title": "Timeline: the Antikythera mechanism from antiquity to 2021",
         "permalink": "/timeline-the-antikythera-mechanism/",
-        "inline_inbound_count": 7
+        "inline_inbound_count": 6
       },
       {
         "basename": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
@@ -139,46 +139,58 @@
     ],
     "top_related_report_targets": [
       {
-        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-        "title": "Glossary: Antikythera mechanism terms, gears and astronomy",
-        "permalink": "/glossary-antikythera-mechanism-terms/",
-        "related_panel_inbound_count": 11
-      },
-      {
         "basename": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
         "title": "Reconstructions compared",
         "permalink": "/reconstructions-compared/",
         "related_panel_inbound_count": 11
       },
       {
+        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+        "title": "Glossary: Antikythera mechanism terms, gears and astronomy",
+        "permalink": "/glossary-antikythera-mechanism-terms/",
+        "related_panel_inbound_count": 9
+      },
+      {
         "basename": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
         "title": "Check your understanding: Antikythera mechanism self test",
         "permalink": "/check-your-understanding-antikythera/",
-        "related_panel_inbound_count": 11
-      },
-      {
-        "basename": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "title": "The Antikythera Mechanism: an evidence led guide",
-        "permalink": "/the-antikythera-mechanism/",
-        "related_panel_inbound_count": 6
+        "related_panel_inbound_count": 9
       },
       {
         "basename": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
         "title": "How the Antikythera mechanism was found in 1901",
         "permalink": "/how-the-antikythera-mechanism-was-found/",
-        "related_panel_inbound_count": 6
+        "related_panel_inbound_count": 8
       },
       {
-        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-        "title": "Primary sources: inscriptions, papers and museum records",
-        "permalink": "/primary-sources-inscriptions-papers/",
-        "related_panel_inbound_count": 6
+        "basename": "the_Antikythera_mechanism_what_the_7dc9c0",
+        "title": "The Antikythera Mechanism: an evidence led guide",
+        "permalink": "/the-antikythera-mechanism/",
+        "related_panel_inbound_count": 5
+      },
+      {
+        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
+        "title": "The gear train in numbers: tooth counts and ratios",
+        "permalink": "/the-gear-train-in-numbers-tooth-counts/",
+        "related_panel_inbound_count": 5
       },
       {
         "basename": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
         "title": "Timeline: the Antikythera mechanism from antiquity to 2021",
         "permalink": "/timeline-the-antikythera-mechanism/",
-        "related_panel_inbound_count": 6
+        "related_panel_inbound_count": 5
+      },
+      {
+        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "title": "The fragments and inscriptions: what survives",
+        "permalink": "/the-fragments-and-inscriptions/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
+        "title": "Primary sources: inscriptions, papers and museum records",
+        "permalink": "/primary-sources-inscriptions-papers/",
+        "related_panel_inbound_count": 4
       },
       {
         "basename": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
@@ -193,15 +205,9 @@
         "related_panel_inbound_count": 3
       },
       {
-        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-        "title": "The gear train in numbers: tooth counts and ratios",
-        "permalink": "/the-gear-train-in-numbers-tooth-counts/",
-        "related_panel_inbound_count": 3
-      },
-      {
-        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-        "title": "The fragments and inscriptions: what survives",
-        "permalink": "/the-fragments-and-inscriptions/",
+        "basename": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "title": "Hellenistic astronomy and technology",
+        "permalink": "/hellenistic-astronomy-and-technology/",
         "related_panel_inbound_count": 2
       },
       {
@@ -1212,24 +1218,19 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
         "type": "inline_internal"
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
         "type": "inline_internal"
       }
     ],
     "inline_edge_samples": [
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
         "type": "inline_internal"
       },
       {
@@ -1239,11 +1240,6 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
         "type": "inline_internal"
       },
@@ -1254,7 +1250,7 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
         "type": "inline_internal"
       },
       {
@@ -1263,28 +1259,8 @@
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
         "type": "inline_internal"
       },
       {
@@ -1298,33 +1274,28 @@
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0",
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
         "type": "inline_internal"
       },
       {
@@ -1343,38 +1314,33 @@
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0",
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
         "type": "inline_internal"
       },
       {
@@ -1393,23 +1359,38 @@
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
         "type": "inline_internal"
       },
       {
@@ -1425,6 +1406,26 @@
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
         "type": "inline_internal"
       },
       {
@@ -1474,7 +1475,22 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
         "type": "inline_internal"
       },
       {
@@ -1484,16 +1500,6 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
         "type": "inline_internal"
       },
@@ -1504,32 +1510,12 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
         "type": "inline_internal"
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
         "type": "inline_internal"
       },
       {
@@ -1553,17 +1539,17 @@
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0",
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
         "type": "inline_internal"
       },
@@ -1583,6 +1569,21 @@
         "type": "inline_internal"
       },
       {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "type": "inline_internal"
+      },
+      {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
         "type": "inline_internal"
@@ -1624,12 +1625,12 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
         "type": "inline_internal"
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
         "type": "inline_internal"
       },
       {
@@ -1639,27 +1640,42 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
         "type": "inline_internal"
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
         "type": "inline_internal"
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
         "type": "inline_internal"
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
         "type": "inline_internal"
       },
       {
@@ -1669,87 +1685,42 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
         "type": "inline_internal"
       },
       {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
         "type": "inline_internal"
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
-        "type": "inline_internal"
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
         "type": "inline_internal"
       },
       {
@@ -1770,6 +1741,31 @@
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
         "type": "inline_internal"
       },
       {
@@ -1820,6 +1816,16 @@
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_index",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_index",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+        "type": "inline_internal"
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_index",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
         "type": "inline_internal"
       }
     ],
@@ -1976,31 +1982,31 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
         "type": "related_report",
         "cross_root": false
       },
@@ -2096,31 +2102,31 @@
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
         "to": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
-        "to": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+        "to": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
         "type": "related_report",
         "cross_root": false
       },

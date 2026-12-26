@@ -1,500 +1,92 @@
 {
   "version": 1,
-  "page_count": 14,
-  "total_page_seconds": 155.5605,
-  "average_page_seconds": 11.1115,
+  "page_count": 2,
+  "total_page_seconds": 20.6289,
+  "average_page_seconds": 10.3145,
   "phase_totals_seconds": {
-    "media_svg": 146.3598,
-    "content_assembly": 4.0238,
-    "quality_write": 2.344,
-    "internal_links": 0.818,
-    "preparation": 0.6342,
-    "content_cleanup_final": 0.6313,
-    "monetization": 0.4815,
-    "youtube": 0.2629,
-    "content_cleanup_initial": 0.005
+    "media_svg": 19.2633,
+    "content_assembly": 0.5317,
+    "internal_links": 0.2768,
+    "quality_write": 0.2557,
+    "content_cleanup_final": 0.0928,
+    "preparation": 0.0878,
+    "monetization": 0.0644,
+    "youtube": 0.0554,
+    "content_cleanup_initial": 0.001
   },
   "slowest_pages": [
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.6196,
-      "phases": {
-        "preparation": 0.0459,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0391,
-        "content_cleanup_final": 0.0526,
-        "media_svg": 10.8953,
-        "youtube": 0.0183,
-        "content_assembly": 0.3372,
-        "monetization": 0.0356,
-        "quality_write": 0.1954
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.5758,
-      "phases": {
-        "preparation": 0.047,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0281,
-        "content_cleanup_final": 0.0444,
-        "media_svg": 10.9694,
-        "youtube": 0.0194,
-        "content_assembly": 0.2686,
-        "monetization": 0.0352,
-        "quality_write": 0.1634
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.3441,
-      "phases": {
-        "preparation": 0.0422,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0316,
-        "content_cleanup_final": 0.037,
-        "media_svg": 10.7421,
-        "youtube": 0.019,
-        "content_assembly": 0.2693,
-        "monetization": 0.0334,
-        "quality_write": 0.1693
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.2931,
-      "phases": {
-        "preparation": 0.0422,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0339,
-        "content_cleanup_final": 0.0456,
-        "media_svg": 10.5306,
-        "youtube": 0.02,
-        "content_assembly": 0.3669,
-        "monetization": 0.0424,
-        "quality_write": 0.2111
-      }
-    },
     {
       "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 11.2273,
+      "total_seconds": 10.3798,
       "phases": {
-        "preparation": 0.0433,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0314,
-        "content_cleanup_final": 0.0434,
-        "media_svg": 10.605,
-        "youtube": 0.0195,
-        "content_assembly": 0.2759,
-        "monetization": 0.0351,
-        "quality_write": 0.1734
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.1336,
-      "phases": {
-        "preparation": 0.0441,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0423,
-        "content_cleanup_final": 0.0517,
-        "media_svg": 10.461,
-        "youtube": 0.0185,
-        "content_assembly": 0.3041,
-        "monetization": 0.0329,
-        "quality_write": 0.1787
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.0927,
-      "phases": {
-        "preparation": 0.0468,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0434,
-        "content_cleanup_final": 0.0494,
-        "media_svg": 10.3888,
-        "youtube": 0.0169,
-        "content_assembly": 0.3256,
-        "monetization": 0.0364,
-        "quality_write": 0.1852
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.0571,
-      "phases": {
-        "preparation": 0.0387,
-        "content_cleanup_initial": 0.0006,
-        "internal_links": 0.1571,
-        "content_cleanup_final": 0.0495,
-        "media_svg": 10.202,
-        "youtube": 0.0216,
-        "content_assembly": 0.3603,
-        "monetization": 0.0428,
-        "quality_write": 0.1846
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.0379,
-      "phases": {
-        "preparation": 0.0494,
+        "preparation": 0.0393,
         "content_cleanup_initial": 0.0005,
-        "internal_links": 0.1432,
-        "content_cleanup_final": 0.0321,
-        "media_svg": 10.3565,
-        "youtube": 0.0185,
-        "content_assembly": 0.2649,
-        "monetization": 0.0314,
-        "quality_write": 0.1414
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 10.8685,
-      "phases": {
-        "preparation": 0.0431,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0382,
-        "content_cleanup_final": 0.0485,
-        "media_svg": 10.225,
-        "youtube": 0.0186,
-        "content_assembly": 0.2846,
-        "monetization": 0.0319,
-        "quality_write": 0.1782
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 10.8543,
-      "phases": {
-        "preparation": 0.0475,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.0225,
-        "content_cleanup_final": 0.0445,
-        "media_svg": 10.2752,
-        "youtube": 0.0167,
-        "content_assembly": 0.2616,
-        "monetization": 0.0312,
-        "quality_write": 0.1546
+        "internal_links": 0.1348,
+        "content_cleanup_final": 0.0431,
+        "media_svg": 9.6251,
+        "youtube": 0.0289,
+        "content_assembly": 0.3196,
+        "monetization": 0.0362,
+        "quality_write": 0.1522
       }
     },
     {
       "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 10.8476,
+      "total_seconds": 10.2491,
       "phases": {
-        "preparation": 0.0535,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0293,
-        "content_cleanup_final": 0.0534,
-        "media_svg": 10.3823,
-        "youtube": 0.0173,
-        "content_assembly": 0.1752,
-        "monetization": 0.0249,
-        "quality_write": 0.1114
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0",
-      "level": 1,
-      "outcome": "rebuilt",
-      "total_seconds": 10.8359,
-      "phases": {
-        "preparation": 0.0376,
+        "preparation": 0.0485,
         "content_cleanup_initial": 0.0005,
-        "internal_links": 0.1472,
-        "content_cleanup_final": 0.0375,
-        "media_svg": 10.0723,
-        "youtube": 0.0197,
-        "content_assembly": 0.3193,
-        "monetization": 0.039,
-        "quality_write": 0.1627
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 10.773,
-      "phases": {
-        "preparation": 0.0529,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0307,
-        "content_cleanup_final": 0.0417,
-        "media_svg": 10.2543,
-        "youtube": 0.0189,
-        "content_assembly": 0.2103,
-        "monetization": 0.0293,
-        "quality_write": 0.1346
+        "internal_links": 0.142,
+        "content_cleanup_final": 0.0497,
+        "media_svg": 9.6382,
+        "youtube": 0.0265,
+        "content_assembly": 0.2121,
+        "monetization": 0.0282,
+        "quality_write": 0.1035
       }
     }
   ],
   "pages": [
     {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0",
-      "level": 1,
-      "outcome": "rebuilt",
-      "total_seconds": 10.8359,
-      "phases": {
-        "preparation": 0.0376,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.1472,
-        "content_cleanup_final": 0.0375,
-        "media_svg": 10.0723,
-        "youtube": 0.0197,
-        "content_assembly": 0.3193,
-        "monetization": 0.039,
-        "quality_write": 0.1627
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.0379,
-      "phases": {
-        "preparation": 0.0494,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.1432,
-        "content_cleanup_final": 0.0321,
-        "media_svg": 10.3565,
-        "youtube": 0.0185,
-        "content_assembly": 0.2649,
-        "monetization": 0.0314,
-        "quality_write": 0.1414
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.0571,
-      "phases": {
-        "preparation": 0.0387,
-        "content_cleanup_initial": 0.0006,
-        "internal_links": 0.1571,
-        "content_cleanup_final": 0.0495,
-        "media_svg": 10.202,
-        "youtube": 0.0216,
-        "content_assembly": 0.3603,
-        "monetization": 0.0428,
-        "quality_write": 0.1846
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 10.773,
-      "phases": {
-        "preparation": 0.0529,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0307,
-        "content_cleanup_final": 0.0417,
-        "media_svg": 10.2543,
-        "youtube": 0.0189,
-        "content_assembly": 0.2103,
-        "monetization": 0.0293,
-        "quality_write": 0.1346
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.3441,
-      "phases": {
-        "preparation": 0.0422,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0316,
-        "content_cleanup_final": 0.037,
-        "media_svg": 10.7421,
-        "youtube": 0.019,
-        "content_assembly": 0.2693,
-        "monetization": 0.0334,
-        "quality_write": 0.1693
-      }
-    },
-    {
       "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 10.8476,
+      "total_seconds": 10.2491,
       "phases": {
-        "preparation": 0.0535,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0293,
-        "content_cleanup_final": 0.0534,
-        "media_svg": 10.3823,
-        "youtube": 0.0173,
-        "content_assembly": 0.1752,
-        "monetization": 0.0249,
-        "quality_write": 0.1114
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 10.8685,
-      "phases": {
-        "preparation": 0.0431,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0382,
-        "content_cleanup_final": 0.0485,
-        "media_svg": 10.225,
-        "youtube": 0.0186,
-        "content_assembly": 0.2846,
-        "monetization": 0.0319,
-        "quality_write": 0.1782
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.1336,
-      "phases": {
-        "preparation": 0.0441,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0423,
-        "content_cleanup_final": 0.0517,
-        "media_svg": 10.461,
-        "youtube": 0.0185,
-        "content_assembly": 0.3041,
-        "monetization": 0.0329,
-        "quality_write": 0.1787
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.2931,
-      "phases": {
-        "preparation": 0.0422,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0339,
-        "content_cleanup_final": 0.0456,
-        "media_svg": 10.5306,
-        "youtube": 0.02,
-        "content_assembly": 0.3669,
-        "monetization": 0.0424,
-        "quality_write": 0.2111
+        "preparation": 0.0485,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.142,
+        "content_cleanup_final": 0.0497,
+        "media_svg": 9.6382,
+        "youtube": 0.0265,
+        "content_assembly": 0.2121,
+        "monetization": 0.0282,
+        "quality_write": 0.1035
       }
     },
     {
       "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 11.2273,
+      "total_seconds": 10.3798,
       "phases": {
-        "preparation": 0.0433,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0314,
-        "content_cleanup_final": 0.0434,
-        "media_svg": 10.605,
-        "youtube": 0.0195,
-        "content_assembly": 0.2759,
-        "monetization": 0.0351,
-        "quality_write": 0.1734
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.5758,
-      "phases": {
-        "preparation": 0.047,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0281,
-        "content_cleanup_final": 0.0444,
-        "media_svg": 10.9694,
-        "youtube": 0.0194,
-        "content_assembly": 0.2686,
-        "monetization": 0.0352,
-        "quality_write": 0.1634
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.6196,
-      "phases": {
-        "preparation": 0.0459,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0391,
-        "content_cleanup_final": 0.0526,
-        "media_svg": 10.8953,
-        "youtube": 0.0183,
-        "content_assembly": 0.3372,
-        "monetization": 0.0356,
-        "quality_write": 0.1954
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.0927,
-      "phases": {
-        "preparation": 0.0468,
-        "content_cleanup_initial": 0.0003,
-        "internal_links": 0.0434,
-        "content_cleanup_final": 0.0494,
-        "media_svg": 10.3888,
-        "youtube": 0.0169,
-        "content_assembly": 0.3256,
-        "monetization": 0.0364,
-        "quality_write": 0.1852
-      }
-    },
-    {
-      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 10.8543,
-      "phases": {
-        "preparation": 0.0475,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.0225,
-        "content_cleanup_final": 0.0445,
-        "media_svg": 10.2752,
-        "youtube": 0.0167,
-        "content_assembly": 0.2616,
-        "monetization": 0.0312,
-        "quality_write": 0.1546
+        "preparation": 0.0393,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.1348,
+        "content_cleanup_final": 0.0431,
+        "media_svg": 9.6251,
+        "youtube": 0.0289,
+        "content_assembly": 0.3196,
+        "monetization": 0.0362,
+        "quality_write": 0.1522
       }
     }
   ],
-  "timed_pages": 14,
+  "timed_pages": 2,
   "denominator_scope": "timed_pages_only",
   "parallel": {
     "enabled": true,
@@ -503,204 +95,89 @@
     "workers_raw": "auto",
     "max_workers": 3,
     "progress_interval_seconds": 60.0,
-    "queued_rebuild_pages": 14,
-    "reused_pages": 0,
-    "rebuilt_pages": 14,
+    "queued_rebuild_pages": 2,
+    "reused_pages": 12,
+    "rebuilt_pages": 2,
     "error_pages": 0,
-    "page_work_wall_seconds": 65.4334,
-    "rebuilt_pages_per_minute": 12.8375,
-    "queued_rebuild_pages_per_minute": 12.8375,
-    "apparent_page_work_speedup": 2.3774,
+    "page_work_wall_seconds": 22.9762,
+    "rebuilt_pages_per_minute": 5.2228,
+    "queued_rebuild_pages_per_minute": 5.2228,
+    "apparent_page_work_speedup": 0.8978,
     "worker_cpu_clock": "process",
-    "worker_cpu_seconds": 154.0312,
-    "worker_process_cpu_seconds": 154.0312,
-    "worker_thread_cpu_seconds": 154.0312,
-    "worker_cpu_to_wall_ratio": 2.354,
-    "page_work_parallel_efficiency": 0.7925,
-    "worker_cpu_per_slot": 0.7847,
+    "worker_cpu_seconds": 20.5625,
+    "worker_process_cpu_seconds": 20.5625,
+    "worker_thread_cpu_seconds": 20.5625,
+    "worker_cpu_to_wall_ratio": 0.8949,
+    "page_work_parallel_efficiency": 0.2993,
+    "worker_cpu_per_slot": 0.2983,
     "youtube_cache_prepare": {
       "entries": 4,
       "updated": false,
-      "elapsed_seconds": 0.001
+      "elapsed_seconds": 0.0024
     },
     "process_worker_diagnostics": {
-      "completed_pages": 14,
-      "successful_pages": 14,
+      "completed_pages": 2,
+      "successful_pages": 2,
       "failed_pages": 0,
       "worker_summary": {
-        "37968": {
-          "pages": 5,
-          "successes": 5,
+        "16284": {
+          "pages": 1,
+          "successes": 1,
           "failures": 0,
-          "total_worker_seconds": 54.835,
-          "max_worker_seconds": 11.2359,
-          "total_worker_process_cpu_seconds": 54.2031,
-          "total_worker_thread_cpu_seconds": 54.2031,
-          "total_worker_cpu_seconds": 54.2031,
-          "last_base_name": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83"
+          "total_worker_seconds": 10.2544,
+          "max_worker_seconds": 10.2544,
+          "total_worker_process_cpu_seconds": 10.2344,
+          "total_worker_thread_cpu_seconds": 10.2344,
+          "total_worker_cpu_seconds": 10.2344,
+          "last_base_name": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a"
         },
-        "39148": {
-          "pages": 5,
-          "successes": 5,
+        "30356": {
+          "pages": 1,
+          "successes": 1,
           "failures": 0,
-          "total_worker_seconds": 55.9837,
-          "max_worker_seconds": 11.5826,
-          "total_worker_process_cpu_seconds": 55.4531,
-          "total_worker_thread_cpu_seconds": 55.4531,
-          "total_worker_cpu_seconds": 55.4531,
-          "last_base_name": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745"
-        },
-        "24116": {
-          "pages": 4,
-          "successes": 4,
-          "failures": 0,
-          "total_worker_seconds": 44.8495,
-          "max_worker_seconds": 11.6284,
-          "total_worker_process_cpu_seconds": 44.375,
-          "total_worker_thread_cpu_seconds": 44.375,
-          "total_worker_cpu_seconds": 44.375,
-          "last_base_name": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126"
+          "total_worker_seconds": 10.3868,
+          "max_worker_seconds": 10.3868,
+          "total_worker_process_cpu_seconds": 10.3281,
+          "total_worker_thread_cpu_seconds": 10.3281,
+          "total_worker_cpu_seconds": 10.3281,
+          "last_base_name": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859"
         }
       },
       "slowest_worker_pages": [
         {
-          "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
-          "level": 2,
-          "success": true,
-          "worker_pid": 24116,
-          "worker_duration_seconds": 11.6284,
-          "worker_process_cpu_seconds": 11.5312,
-          "worker_thread_cpu_seconds": 11.5312,
-          "total_seconds": 11.6196,
-          "worker_started_at_utc": "2026-12-26T08:45:47.229678Z",
-          "worker_finished_at_utc": "2026-12-26T08:45:58.849332Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
-          "level": 2,
-          "success": true,
-          "worker_pid": 39148,
-          "worker_duration_seconds": 11.5826,
-          "worker_process_cpu_seconds": 11.4688,
-          "worker_thread_cpu_seconds": 11.4688,
-          "total_seconds": 11.5758,
-          "worker_started_at_utc": "2026-12-26T08:45:43.227127Z",
-          "worker_finished_at_utc": "2026-12-26T08:45:54.802923Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
-          "level": 2,
-          "success": true,
-          "worker_pid": 39148,
-          "worker_duration_seconds": 11.3517,
-          "worker_process_cpu_seconds": 11.1875,
-          "worker_thread_cpu_seconds": 11.1875,
-          "total_seconds": 11.3441,
-          "worker_started_at_utc": "2026-12-26T08:45:20.730690Z",
-          "worker_finished_at_utc": "2026-12-26T08:45:32.074807Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
-          "level": 2,
-          "success": true,
-          "worker_pid": 24116,
-          "worker_duration_seconds": 11.3024,
-          "worker_process_cpu_seconds": 11.2344,
-          "worker_thread_cpu_seconds": 11.2344,
-          "total_seconds": 11.2931,
-          "worker_started_at_utc": "2026-12-26T08:45:35.926649Z",
-          "worker_finished_at_utc": "2026-12-26T08:45:47.219753Z",
-          "result_merge_seconds": 0.0
-        },
-        {
           "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
           "level": 2,
           "success": true,
-          "worker_pid": 37968,
-          "worker_duration_seconds": 11.2359,
-          "worker_process_cpu_seconds": 11.0781,
-          "worker_thread_cpu_seconds": 11.0781,
-          "total_seconds": 11.2273,
-          "worker_started_at_utc": "2026-12-26T08:45:37.441624Z",
-          "worker_finished_at_utc": "2026-12-26T08:45:48.668998Z",
+          "worker_pid": 30356,
+          "worker_duration_seconds": 10.3868,
+          "worker_process_cpu_seconds": 10.3281,
+          "worker_thread_cpu_seconds": 10.3281,
+          "total_seconds": 10.3798,
+          "worker_started_at_utc": "2026-12-26T10:07:44.413969Z",
+          "worker_finished_at_utc": "2026-12-26T10:07:54.793763Z",
           "result_merge_seconds": 0.0
         },
         {
-          "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
+          "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a",
           "level": 2,
           "success": true,
-          "worker_pid": 39148,
-          "worker_duration_seconds": 11.1437,
-          "worker_process_cpu_seconds": 11.0312,
-          "worker_thread_cpu_seconds": 11.0312,
-          "total_seconds": 11.1336,
-          "worker_started_at_utc": "2026-12-26T08:45:32.082886Z",
-          "worker_finished_at_utc": "2026-12-26T08:45:43.216501Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
-          "level": 2,
-          "success": true,
-          "worker_pid": 37968,
-          "worker_duration_seconds": 11.1008,
-          "worker_process_cpu_seconds": 10.9844,
-          "worker_thread_cpu_seconds": 10.9844,
-          "total_seconds": 11.0927,
-          "worker_started_at_utc": "2026-12-26T08:45:48.678109Z",
-          "worker_finished_at_utc": "2026-12-26T08:45:59.770864Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
-          "level": 2,
-          "success": true,
-          "worker_pid": 24116,
-          "worker_duration_seconds": 11.0655,
-          "worker_process_cpu_seconds": 10.8594,
-          "worker_thread_cpu_seconds": 10.8594,
-          "total_seconds": 11.0571,
-          "worker_started_at_utc": "2026-12-26T08:45:14.006903Z",
-          "worker_finished_at_utc": "2026-12-26T08:45:25.064019Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
-          "level": 2,
-          "success": true,
-          "worker_pid": 39148,
-          "worker_duration_seconds": 11.0442,
-          "worker_process_cpu_seconds": 10.9375,
-          "worker_thread_cpu_seconds": 10.9375,
-          "total_seconds": 11.0379,
-          "worker_started_at_utc": "2026-12-26T08:45:09.686087Z",
-          "worker_finished_at_utc": "2026-12-26T08:45:20.724032Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
-          "level": 2,
-          "success": true,
-          "worker_pid": 37968,
-          "worker_duration_seconds": 10.8755,
-          "worker_process_cpu_seconds": 10.7344,
-          "worker_thread_cpu_seconds": 10.7344,
-          "total_seconds": 10.8685,
-          "worker_started_at_utc": "2026-12-26T08:45:26.565281Z",
-          "worker_finished_at_utc": "2026-12-26T08:45:37.433808Z",
+          "worker_pid": 16284,
+          "worker_duration_seconds": 10.2544,
+          "worker_process_cpu_seconds": 10.2344,
+          "worker_thread_cpu_seconds": 10.2344,
+          "total_seconds": 10.2491,
+          "worker_started_at_utc": "2026-12-26T10:07:40.384527Z",
+          "worker_finished_at_utc": "2026-12-26T10:07:50.633711Z",
           "result_merge_seconds": 0.0
         }
       ],
       "cpu_clock": "process",
-      "worker_cpu_seconds": 154.0312,
-      "total_worker_cpu_seconds": 154.0312,
-      "worker_process_cpu_seconds": 154.0312,
-      "worker_thread_cpu_seconds": 154.0312,
-      "total_worker_process_cpu_seconds": 154.0312,
-      "total_worker_thread_cpu_seconds": 154.0312
+      "worker_cpu_seconds": 20.5625,
+      "total_worker_cpu_seconds": 20.5625,
+      "worker_process_cpu_seconds": 20.5625,
+      "worker_thread_cpu_seconds": 20.5625,
+      "total_worker_process_cpu_seconds": 20.5625,
+      "total_worker_thread_cpu_seconds": 20.5625
     }
   }
 }

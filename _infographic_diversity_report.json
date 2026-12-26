@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T08:47:16.395687Z",
+  "generated_at_utc": "2026-12-26T10:08:15.333062Z",
   "mode": "warn_only",
   "summary": {
     "pages_with_stage2_metadata": 14,
@@ -314,7 +314,7 @@
     },
     {
       "basename": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
-      "title": "The sun, moon and planets: epicyclic gearing and the 2021 model",
+      "title": "The sun, moon and planets: epicyclic gearing and 2021 model",
       "infographic_count": 3,
       "templates": [
         "timeline_vertical",

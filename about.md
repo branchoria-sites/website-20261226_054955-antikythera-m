@@ -3,7 +3,7 @@ layout: default
 title: "About The Antikythera Mechanism"
 permalink: /about/
 description: "What The Antikythera Mechanism covers and how its content is produced."
-last_modified_at: "2026-12-26 08:46:09"
+last_modified_at: "2026-12-26 10:07:58"
 structured_data_article: false
 toc_items:
   - level: 2

@@ -640,7 +640,7 @@
  {
   "year": 2005,
   "date": "2005",
-  "text": "The page on the 2005 CT scans explains the imaging in more detail.",
+  "text": "The page on the 2005 CT scans explains the imaging in.",
   "markers": [],
   "page": "/the-fragments-and-inscriptions/",
   "page_title": "The fragments and inscriptions: what survives"
@@ -853,7 +853,7 @@
   "text": "The page on the 2005 CT scans explains how the surviving evidence was recovered.",
   "markers": [],
   "page": "/the-sun-moon-and-planets-epicyclic/",
-  "page_title": "The sun, moon and planets: epicyclic gearing and the 2021 model"
+  "page_title": "The sun, moon and planets: epicyclic gearing and 2021 model"
  },
  {
   "year": 2005,
@@ -924,6 +924,19 @@
   ],
   "page": "/the-fragments-and-inscriptions/",
   "page_title": "The fragments and inscriptions: what survives"
+ },
+ {
+  "year": 2006,
+  "date": "2006",
+  "text": "The core of that evidence is the 2006 and 2008 Nature papers , the 2021 Scientific Reports model and the official project website .",
+  "markers": [
+   1,
+   2,
+   4,
+   7
+  ],
+  "page": "/further-reading-books-papers/",
+  "page_title": "Further reading: books, papers and websites"
  },
  {
   "year": 2006,
@@ -1003,7 +1016,7 @@
    3
   ],
   "page": "/the-sun-moon-and-planets-epicyclic/",
-  "page_title": "The sun, moon and planets: epicyclic gearing and the 2021 model"
+  "page_title": "The sun, moon and planets: epicyclic gearing and 2021 model"
  },
  {
   "year": 2008,
@@ -1191,7 +1204,7 @@
    2
   ],
   "page": "/the-sun-moon-and-planets-epicyclic/",
-  "page_title": "The sun, moon and planets: epicyclic gearing and the 2021 model"
+  "page_title": "The sun, moon and planets: epicyclic gearing and 2021 model"
  },
  {
   "year": 2017,
@@ -1493,7 +1506,7 @@
    2
   ],
   "page": "/the-sun-moon-and-planets-epicyclic/",
-  "page_title": "The sun, moon and planets: epicyclic gearing and the 2021 model"
+  "page_title": "The sun, moon and planets: epicyclic gearing and 2021 model"
  },
  {
   "year": 2021,
@@ -1504,7 +1517,7 @@
    2
   ],
   "page": "/the-sun-moon-and-planets-epicyclic/",
-  "page_title": "The sun, moon and planets: epicyclic gearing and the 2021 model"
+  "page_title": "The sun, moon and planets: epicyclic gearing and 2021 model"
  },
  {
   "year": 2021,
@@ -1515,7 +1528,7 @@
    7
   ],
   "page": "/the-sun-moon-and-planets-epicyclic/",
-  "page_title": "The sun, moon and planets: epicyclic gearing and the 2021 model"
+  "page_title": "The sun, moon and planets: epicyclic gearing and 2021 model"
  },
  {
   "year": 2021,
@@ -1526,7 +1539,7 @@
    2
   ],
   "page": "/the-sun-moon-and-planets-epicyclic/",
-  "page_title": "The sun, moon and planets: epicyclic gearing and the 2021 model"
+  "page_title": "The sun, moon and planets: epicyclic gearing and 2021 model"
  },
  {
   "year": 2021,

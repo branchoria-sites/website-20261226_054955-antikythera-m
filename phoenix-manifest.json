@@ -13,8 +13,8 @@
     "primary_subject_ids": []
   },
   "release_id": "release-1aacbe352b5aa7f6d40b",
-  "previous_release_id": "release-07f189442f5eceba0113",
-  "generated_at": "2026-12-26T08:46:07Z",
+  "previous_release_id": "release-1aacbe352b5aa7f6d40b",
+  "generated_at": "2026-12-26T10:07:56Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -288,7 +288,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:df6cf0813e81c2ad0ba40fe8bab5c83de63106cd2d9de15482324d00b2b36a22",
       "reconciliation_fingerprint": "sha256:28e0940d0525c0dd70741f22404bd92fbab95baa7caf5d5e9b7ea4f2775a1b16",
-      "updated_at": "2026-12-26T08:44:59Z",
+      "updated_at": "2026-12-26T10:07:30Z",
       "aliases": [
         "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-antikythera-mechanism-what-the-surviving-fragm/contents/"
       ]
@@ -318,6 +318,7 @@
       "reconciliation_fingerprint": "sha256:76c9d93283a6665fb112f9aee7bcab8029b4454838281d064c5b992ce08f8fab",
       "updated_at": "2026-12-26T04:30:19Z",
       "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/primary-sources-inscriptions-papers/",
         "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/primary-sources-the-antikythera/"
       ]
     },
@@ -374,6 +375,7 @@
       "reconciliation_fingerprint": "sha256:516d818a594e6deba7f6d9eaad7ff0d76489a83fff56c9fa46cb502faf9c98ec",
       "updated_at": "2026-12-26T04:30:06Z",
       "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/check-your-understanding-antikythera/",
         "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/check-your-understanding/"
       ]
     },
