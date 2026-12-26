@@ -33,12 +33,12 @@ permalink: /hellenistic-astronomy-and-technology/
 sidebar_expanded_urls:
 - /the-antikythera-mechanism/
 nav_short_title: Hellenistic astronomy and technology
-title: What the Antikythera mechanism tells Us about Hellenistic astronomy and technology
-title_full: What the Antikythera mechanism tells Us about Hellenistic astronomy and technology
+title: The mechanism in Hellenistic astronomy and technology
+title_full: The mechanism in Hellenistic astronomy and technology | The Antikythera Mechanism
 display_title_short: Hellenistic astronomy and technology
 display_title: Hellenistic astronomy and technology
-heading_title: What the Antikythera mechanism tells Us about Hellenistic astronomy and technology
-page_heading_title: What the Antikythera mechanism tells Us about Hellenistic astronomy and technology
+heading_title: The mechanism in Hellenistic astronomy and technology
+page_heading_title: The mechanism in Hellenistic astronomy and technology
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -417,80 +417,80 @@ last_modified_at: '2026-12-26 04:30:48'
 parent_title: The Antikythera Mechanism
 parent_permalink: /the-antikythera-mechanism/
 parent_nav_short_title: The Antikythera Mechanism
-parent_heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+parent_heading_title: 'The Antikythera Mechanism: an evidence led guide'
 ancestor_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0
   title: The Antikythera Mechanism
   permalink: /the-antikythera-mechanism/
   short_title: The Antikythera Mechanism
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 breadcrumb_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0
   title: The Antikythera Mechanism
   permalink: /the-antikythera-mechanism/
   short_title: The Antikythera Mechanism
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 sibling_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e
-  title: 'Check your understanding | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: Antikythera mechanism self test with explained answers'
+  title: 'Check your understanding: Antikythera mechanism self test | The Antikythera Mechanism: an evidence led guide'
+  permalink: /check-your-understanding-antikythera/
+  short_title: 'Check your understanding: Antikythera mechanism self test'
+  heading_title: 'Check your understanding: Antikythera mechanism self test'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a
-  title: 'Further reading: books, papers and websites on the Antikythera... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Further reading: books, papers and websites | The Antikythera Mechanism: an evidence led guide'
   permalink: /further-reading-books-papers/
-  short_title: 'Further reading: books, papers and websites on the Antikythera...'
-  heading_title: 'Further reading: books, papers and websites on the Antikythera mechanism'
+  short_title: 'Further reading: books, papers and websites'
+  heading_title: 'Further reading: books, papers and websites'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257
-  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: an evidence led guide'
   permalink: /glossary-antikythera-mechanism-terms/
   short_title: 'Glossary: Antikythera mechanism terms, gears...'
   heading_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29
-  title: 'How the Antikythera mechanism was found | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'How the Antikythera mechanism was found in 1901 | The Antikythera Mechanism: an evidence led guide'
   permalink: /how-the-antikythera-mechanism-was-found/
-  short_title: How the Antikythera mechanism was found
-  heading_title: 'How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers'
+  short_title: How the Antikythera mechanism was found in 1901
+  heading_title: How the Antikythera mechanism was found in 1901
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073
-  title: 'Primary sources | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /primary-sources-the-antikythera/
-  short_title: Primary sources
-  heading_title: 'Primary sources: the Antikythera mechanism''s inscriptions, papers and museum records'
+  title: 'Primary sources: inscriptions, papers and museum records | The Antikythera Mechanism: an evidence led guide'
+  permalink: /primary-sources-inscriptions-papers/
+  short_title: 'Primary sources: inscriptions, papers and museum records'
+  heading_title: 'Primary sources: inscriptions, papers and museum records'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83
-  title: 'Reconstructions compared | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Reconstructions compared | The Antikythera Mechanism: an evidence led guide'
   permalink: /reconstructions-compared/
   short_title: Reconstructions compared
-  heading_title: 'Reconstructing the Antikythera mechanism: competing models compared'
+  heading_title: 'Reconstructing the Antikythera mechanism: models compared'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859
-  title: 'Sun, moon and planets | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Sun, moon and planets | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-sun-moon-and-planets-epicyclic/
   short_title: Sun, moon and planets
-  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction'
+  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 model'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7
-  title: 'The 2005 CT scans | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The 2005 CT scans | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-2005-ct-scans-how-x-ray-imaging/
   short_title: The 2005 CT scans
   heading_title: 'The 2005 CT scans: how X ray imaging revealed the hidden gears'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126
-  title: 'The fragments and inscriptions | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The fragments and inscriptions: what survives | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-fragments-and-inscriptions/
-  short_title: The fragments and inscriptions
-  heading_title: 'The fragments and inscriptions: what survives of the Antikythera mechanism'
+  short_title: 'The fragments and inscriptions: what survives'
+  heading_title: 'The fragments and inscriptions: what survives'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc
-  title: 'The gear train in numbers: tooth counts, ratios and a... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The gear train in numbers: tooth counts and ratios | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-gear-train-in-numbers-tooth-counts/
-  short_title: 'The gear train in numbers: tooth counts, ratios and a...'
-  heading_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
+  short_title: 'The gear train in numbers: tooth counts and ratios'
+  heading_title: 'The gear train in numbers: tooth counts and ratios'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672
-  title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The gearing and dials: Metonic, Saros and Olympiad | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-gearing-and-dials-metonic-saros/
-  short_title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
-  heading_title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
+  short_title: 'The gearing and dials: Metonic, Saros and Olympiad'
+  heading_title: 'The gearing and dials: Metonic, Saros and Olympiad'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004
-  title: 'Timeline | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Timeline: the Antikythera mechanism from antiquity to 2021 | The Antikythera Mechanism: an evidence led guide'
   permalink: /timeline-the-antikythera-mechanism/
-  short_title: Timeline
-  heading_title: 'Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction'
+  short_title: 'Timeline: the Antikythera mechanism from antiquity to 2021'
+  heading_title: 'Timeline: the Antikythera mechanism from antiquity to 2021'
 branch_preview_limit: 8
 parent_contents_permalink: /the-antikythera-mechanism-what-the-surviving-fragm/contents/
 up_link:
@@ -498,7 +498,7 @@ up_link:
   title: the Antikythera mechanism what the surviving fragm
   permalink: /the-antikythera-mechanism/
   short_title: the Antikythera mechanism what the surviving fragm
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 toc_items:
 - level: 2
   text: Introduction
@@ -534,26 +534,26 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257
-  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: an evidence led guide'
   permalink: /glossary-antikythera-mechanism-terms/
   short_title: 'Glossary: Antikythera mechanism terms, gears...'
   heading_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
 next_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29
-  title: 'How the Antikythera mechanism was found | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'How the Antikythera mechanism was found in 1901 | The Antikythera Mechanism: an evidence led guide'
   permalink: /how-the-antikythera-mechanism-was-found/
-  short_title: How the Antikythera mechanism was found
-  heading_title: 'How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers'
+  short_title: How the Antikythera mechanism was found in 1901
+  heading_title: How the Antikythera mechanism was found in 1901
 header:
-  og_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745-overview-social-f05b026feb.jpg
+  og_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745-overview-social-043c68860f.jpg
   preview_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745-overview-social-f05b026feb.jpg
+image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745-overview-social-043c68860f.jpg
 share_hook: The mechanism as an astronomical model
 social_card_layout: image
-social_image_alt: Preview card for "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology", with the selected article image beside the title.
+social_image_alt: Preview card for "The mechanism in Hellenistic astronomy and technology", with the selected article image beside the title.
 overview_data:
   key_facts:
   - Identify the Hellenistic astronomical knowledge the mechanism encodes.
@@ -563,7 +563,7 @@ overview_data:
   - Explain why the mechanism matters for the history of science and what remains open.
   summary: The Antikythera mechanism matters for the history of Hellenistic science because it turns a period we usually know through texts into a period we can also inspect in bronze. It is a geared astronomical calculator made somewhere in the Hellenistic world in the second or early first century BCE, displaying cycles and motions of the heavens and recovered from a shipwreck off Antikythera. Its significance is not simply that it is old or intricate.
   intro: The Antikythera mechanism matters for the history of Hellenistic science because it turns a period we usually know through texts into a period we can also inspect in bronze. It is a geared astronomical calculator made somewhere in the Hellenistic world in the second or early first century BCE, displaying cycles and motions of the heavens and recovered from a shipwreck off Antikythera. Its significance is not simply that it is old or intricate.
-  heading: What the Antikythera mechanism tells Us about Hellenistic astronomy and technology
+  heading: The mechanism in Hellenistic astronomy and technology
 role_data:
   objectives:
   - Identify the Hellenistic astronomical knowledge the mechanism encodes.
@@ -577,7 +577,7 @@ role_data:
   - Describe what the mechanism reveals about Greek mechanical technology and precision craftsmanship.
   - Evaluate the evidence for who made the mechanism, where and when.
   - Explain why the mechanism matters for the history of science and what remains open.
-  heading: What the Antikythera mechanism tells Us about Hellenistic astronomy and technology
+  heading: The mechanism in Hellenistic astronomy and technology
 source_count: 12
 site_identity:
   version: 1
@@ -593,7 +593,7 @@ site_identity:
   heading: Course contents
   position_label: Lesson 1 of 8
   steps:
-  - title: 'The Antikythera Mechanism: The Ancient Greek...'
+  - title: 'The Antikythera Mechanism: an evidence led guide'
     permalink: /the-antikythera-mechanism/
     role: overview
     current: false
@@ -601,7 +601,7 @@ site_identity:
     permalink: /hellenistic-astronomy-and-technology/
     role: lesson
     current: true
-  - title: How the Antikythera mechanism was found
+  - title: How the Antikythera mechanism was found in 1901
     permalink: /how-the-antikythera-mechanism-was-found/
     role: lesson
     current: false
@@ -617,42 +617,42 @@ site_identity:
     permalink: /the-2005-ct-scans-how-x-ray-imaging/
     role: lesson
     current: false
-  - title: The fragments and inscriptions
+  - title: 'The fragments and inscriptions: what survives'
     permalink: /the-fragments-and-inscriptions/
     role: lesson
     current: false
-  - title: 'The gear train in numbers: tooth counts, ratios and a...'
+  - title: 'The gear train in numbers: tooth counts and ratios'
     permalink: /the-gear-train-in-numbers-tooth-counts/
     role: lesson
     current: false
-  - title: 'The gearing and dials: Metonic, Saros, Callippic...'
+  - title: 'The gearing and dials: Metonic, Saros and Olympiad'
     permalink: /the-gearing-and-dials-metonic-saros/
     role: lesson
     current: false
-  - title: Check your understanding
-    permalink: /check-your-understanding/
+  - title: 'Check your understanding: Antikythera mechanism self...'
+    permalink: /check-your-understanding-antikythera/
     role: check_understanding
     current: false
   - title: 'Glossary: Antikythera mechanism terms, gears...'
     permalink: /glossary-antikythera-mechanism-terms/
     role: glossary
     current: false
-  - title: 'Further reading: books, papers and websites on...'
+  - title: 'Further reading: books, papers and websites'
     permalink: /further-reading-books-papers/
     role: further_reading
     current: false
   previous:
-    title: 'The Antikythera Mechanism: The Ancient Greek...'
+    title: 'The Antikythera Mechanism: an evidence led guide'
     permalink: /the-antikythera-mechanism/
   next:
-    title: How the Antikythera mechanism was found
+    title: How the Antikythera mechanism was found in 1901
     permalink: /how-the-antikythera-mechanism-was-found/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=38 grounding=retrieved citations=from-retrieved-sources -->
 
-Next in the course: [Reconstructions compared]({{ 'reconstructions-compared/' | relative_url }}), [How it was found]({{ 'how-the-antikythera-mechanism-was-found/' | relative_url }}), [Glossary]({{ 'glossary-antikythera-mechanism-terms/' | relative_url }}) and [Self-test]({{ 'check-your-understanding/' | relative_url }}).
+Next in the course: [Reconstructions compared]({{ 'reconstructions-compared/' | relative_url }}), [How it was found]({{ 'how-the-antikythera-mechanism-was-found/' | relative_url }}), [Glossary]({{ 'glossary-antikythera-mechanism-terms/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-antikythera/' | relative_url }}).
 
 
 
@@ -660,7 +660,7 @@ Next in the course: [Reconstructions compared]({{ 'reconstructions-compared/' | 
 
 ## Introduction {#introduction}
 
-The Antikythera mechanism matters for the history of Hellenistic science because it turns a period we usually know through texts into a period we can also inspect in bronze. It is a geared astronomical calculator made somewhere in the Hellenistic world in the second or early first century BCE, displaying cycles and motions of the heavens and recovered from a shipwreck off Antikythera<span class="citation-chip-wrap"><a class="citation-chip" href="https://isaw.nyu.edu/research/antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Institute for the Study of the Ancient World, New York University, “The Antikythera Mechanism.” https://isaw.nyu.edu/research/antikythera-mechanism (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Institute for the Study of the Ancient World, New York University, “The Antikythera Mechanism.” https://isaw.nyu.edu/research/antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>.
+[The Antikythera mechanism]({{ 'the-antikythera-mechanism/' | relative_url }}) matters for the history of Hellenistic science because it turns a period we usually know through texts into a period we can also inspect in bronze. It is a geared astronomical calculator made somewhere in the Hellenistic world in the second or early first century BCE, displaying cycles and motions of the heavens and recovered from a shipwreck off Antikythera<span class="citation-chip-wrap"><a class="citation-chip" href="https://isaw.nyu.edu/research/antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Institute for the Study of the Ancient World, New York University, “The Antikythera Mechanism.” https://isaw.nyu.edu/research/antikythera-mechanism (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Institute for the Study of the Ancient World, New York University, “The Antikythera Mechanism.” https://isaw.nyu.edu/research/antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>.
 
 
 
@@ -673,10 +673,10 @@ The Antikythera mechanism matters for the history of Hellenistic science because
 <h3>Other lessons in this course</h3>
 <ul>
 <li><a href="{{ '/glossary-antikythera-mechanism-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: Antikythera mechanism terms, gears and astronomy</span></a></li>
-<li><a href="{{ '/the-gear-train-in-numbers-tooth-counts/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The gear train in numbers: tooth counts, ratios and a data chart</span></a></li>
-<li><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How the Antikythera mechanism was found</span><span class="article-branch-link-heading">How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers</span></a></li>
+<li><a href="{{ '/the-gear-train-in-numbers-tooth-counts/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The gear train in numbers: tooth counts and ratios</span></a></li>
+<li><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">How the Antikythera mechanism was found in 1901</span></a></li>
 <li><a href="{{ '/the-2005-ct-scans-how-x-ray-imaging/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The 2005 CT scans</span><span class="article-branch-link-heading">The 2005 CT scans: how X ray imaging revealed the hidden gears</span></a></li>
-<li><a href="{{ '/reconstructions-compared/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Reconstructions compared</span><span class="article-branch-link-heading">Reconstructing the Antikythera mechanism: competing models compared</span></a></li>
+<li><a href="{{ '/reconstructions-compared/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Reconstructions compared</span><span class="article-branch-link-heading">Reconstructing the Antikythera mechanism: models compared</span></a></li>
 </ul>
 </section>
 </div>

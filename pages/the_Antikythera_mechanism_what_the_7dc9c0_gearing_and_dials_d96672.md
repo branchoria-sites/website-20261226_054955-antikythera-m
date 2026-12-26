@@ -32,13 +32,13 @@ layout: default
 permalink: /the-gearing-and-dials-metonic-saros/
 sidebar_expanded_urls:
 - /the-antikythera-mechanism/
-nav_short_title: 'The gearing and dials: Metonic, Saros, Callippic...'
-title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
-title_full: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles | The Antikythera Mechanism'
-display_title_short: 'The gearing and dials: Metonic, Saros, Callippic...'
-display_title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
-heading_title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
-page_heading_title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
+nav_short_title: 'The gearing and dials: Metonic, Saros and Olympiad'
+title: 'The gearing and dials: Metonic, Saros and Olympiad'
+title_full: 'The gearing and dials: Metonic, Saros and Olympiad | The Antikythera Mechanism'
+display_title_short: 'The gearing and dials: Metonic, Saros and Olympiad'
+display_title: 'The gearing and dials: Metonic, Saros and Olympiad'
+heading_title: 'The gearing and dials: Metonic, Saros and Olympiad'
+page_heading_title: 'The gearing and dials: Metonic, Saros and Olympiad'
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -417,80 +417,80 @@ last_modified_at: '2026-12-26 04:30:27'
 parent_title: The Antikythera Mechanism
 parent_permalink: /the-antikythera-mechanism/
 parent_nav_short_title: The Antikythera Mechanism
-parent_heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+parent_heading_title: 'The Antikythera Mechanism: an evidence led guide'
 ancestor_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0
   title: The Antikythera Mechanism
   permalink: /the-antikythera-mechanism/
   short_title: The Antikythera Mechanism
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 breadcrumb_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0
   title: The Antikythera Mechanism
   permalink: /the-antikythera-mechanism/
   short_title: The Antikythera Mechanism
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 sibling_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e
-  title: 'Check your understanding | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: Antikythera mechanism self test with explained answers'
+  title: 'Check your understanding: Antikythera mechanism self test | The Antikythera Mechanism: an evidence led guide'
+  permalink: /check-your-understanding-antikythera/
+  short_title: 'Check your understanding: Antikythera mechanism self test'
+  heading_title: 'Check your understanding: Antikythera mechanism self test'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a
-  title: 'Further reading: books, papers and websites on... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Further reading: books, papers and websites | The Antikythera Mechanism: an evidence led guide'
   permalink: /further-reading-books-papers/
-  short_title: 'Further reading: books, papers and websites on...'
-  heading_title: 'Further reading: books, papers and websites on the Antikythera mechanism'
+  short_title: 'Further reading: books, papers and websites'
+  heading_title: 'Further reading: books, papers and websites'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257
-  title: 'Glossary: Antikythera mechanism terms, gears and astronomy | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Glossary: Antikythera mechanism terms, gears and astronomy | The Antikythera Mechanism: an evidence led guide'
   permalink: /glossary-antikythera-mechanism-terms/
   short_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
   heading_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745
-  title: 'Hellenistic astronomy and technology | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Hellenistic astronomy and technology | The Antikythera Mechanism: an evidence led guide'
   permalink: /hellenistic-astronomy-and-technology/
   short_title: Hellenistic astronomy and technology
-  heading_title: What the Antikythera mechanism tells Us about Hellenistic astronomy and technology
+  heading_title: The mechanism in Hellenistic astronomy and technology
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29
-  title: 'How the Antikythera mechanism was found | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'How the Antikythera mechanism was found in 1901 | The Antikythera Mechanism: an evidence led guide'
   permalink: /how-the-antikythera-mechanism-was-found/
-  short_title: How the Antikythera mechanism was found
-  heading_title: 'How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers'
+  short_title: How the Antikythera mechanism was found in 1901
+  heading_title: How the Antikythera mechanism was found in 1901
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073
-  title: 'Primary sources | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /primary-sources-the-antikythera/
-  short_title: Primary sources
-  heading_title: 'Primary sources: the Antikythera mechanism''s inscriptions, papers and museum records'
+  title: 'Primary sources: inscriptions, papers and museum records | The Antikythera Mechanism: an evidence led guide'
+  permalink: /primary-sources-inscriptions-papers/
+  short_title: 'Primary sources: inscriptions, papers and museum records'
+  heading_title: 'Primary sources: inscriptions, papers and museum records'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83
-  title: 'Reconstructions compared | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Reconstructions compared | The Antikythera Mechanism: an evidence led guide'
   permalink: /reconstructions-compared/
   short_title: Reconstructions compared
-  heading_title: 'Reconstructing the Antikythera mechanism: competing models compared'
+  heading_title: 'Reconstructing the Antikythera mechanism: models compared'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859
-  title: 'Sun, moon and planets | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Sun, moon and planets | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-sun-moon-and-planets-epicyclic/
   short_title: Sun, moon and planets
-  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction'
+  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 model'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7
-  title: 'The 2005 CT scans | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The 2005 CT scans | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-2005-ct-scans-how-x-ray-imaging/
   short_title: The 2005 CT scans
   heading_title: 'The 2005 CT scans: how X ray imaging revealed the hidden gears'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126
-  title: 'The fragments and inscriptions | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The fragments and inscriptions: what survives | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-fragments-and-inscriptions/
-  short_title: The fragments and inscriptions
-  heading_title: 'The fragments and inscriptions: what survives of the Antikythera mechanism'
+  short_title: 'The fragments and inscriptions: what survives'
+  heading_title: 'The fragments and inscriptions: what survives'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc
-  title: 'The gear train in numbers: tooth counts, ratios and a data chart | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The gear train in numbers: tooth counts and ratios | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-gear-train-in-numbers-tooth-counts/
-  short_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
-  heading_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
+  short_title: 'The gear train in numbers: tooth counts and ratios'
+  heading_title: 'The gear train in numbers: tooth counts and ratios'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004
-  title: 'Timeline | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Timeline: the Antikythera mechanism from antiquity... | The Antikythera Mechanism: an evidence led guide'
   permalink: /timeline-the-antikythera-mechanism/
-  short_title: Timeline
-  heading_title: 'Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction'
+  short_title: 'Timeline: the Antikythera mechanism from antiquity...'
+  heading_title: 'Timeline: the Antikythera mechanism from antiquity to 2021'
 branch_preview_limit: 8
 parent_contents_permalink: /the-antikythera-mechanism-what-the-surviving-fragm/contents/
 up_link:
@@ -498,7 +498,7 @@ up_link:
   title: the Antikythera mechanism what the surviving fragm
   permalink: /the-antikythera-mechanism/
   short_title: the Antikythera mechanism what the surviving fragm
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 toc_items:
 - level: 2
   text: Introduction
@@ -534,26 +534,26 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc
-  title: 'The gear train in numbers: tooth counts, ratios and a data chart | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The gear train in numbers: tooth counts and ratios | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-gear-train-in-numbers-tooth-counts/
-  short_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
-  heading_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
+  short_title: 'The gear train in numbers: tooth counts and ratios'
+  heading_title: 'The gear train in numbers: tooth counts and ratios'
 next_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004
-  title: 'Timeline | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Timeline: the Antikythera mechanism from antiquity... | The Antikythera Mechanism: an evidence led guide'
   permalink: /timeline-the-antikythera-mechanism/
-  short_title: Timeline
-  heading_title: 'Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction'
+  short_title: 'Timeline: the Antikythera mechanism from antiquity...'
+  heading_title: 'Timeline: the Antikythera mechanism from antiquity to 2021'
 header:
-  og_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672-overview-social-3d937538f5.jpg
+  og_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672-overview-social-7d6b949c05.jpg
   preview_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672-overview-social-3d937538f5.jpg
+image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672-overview-social-7d6b949c05.jpg
 share_hook: The main drive and the calendar
 social_card_layout: image
-social_image_alt: 'Preview card for "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles", with the selected article image beside the title.'
+social_image_alt: 'Preview card for "The gearing and dials: Metonic, Saros and Olympiad", with the selected article image beside the title.'
 overview_data:
   key_facts:
   - 'The Antikythera mechanism’s dials are the visible output of a bronze calculating machine: turn the hand crank on the side.'
@@ -563,7 +563,7 @@ overview_data:
   - And the ratio of teeth between those wheels is what converts one rotation of the drive into a pointer position that matches a real astronomical period.
   summary: 'The Antikythera mechanism’s dials are the visible output of a bronze calculating machine: turn the hand crank on the side. And Pointers move across a front calendar and two large spirals on the back, tracking the 19-year Metonic calendar of 235 lunar months, the 223-month Saros eclipse cycle and the four-year cycle of the Panhellenic Games. The engineering is not decoration. Each dial is driven by a train of interlocking bronze wheels.'
   intro: 'The Antikythera mechanism’s dials are the visible output of a bronze calculating machine: turn the hand crank on the side. And Pointers move across a front calendar and two large spirals on the back, tracking the 19-year Metonic calendar of 235 lunar months, the 223-month Saros eclipse cycle and the four-year cycle of the Panhellenic Games. The engineering is not decoration. Each dial is driven by a train of interlocking bronze wheels.'
-  heading: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
+  heading: 'The gearing and dials: Metonic, Saros and Olympiad'
 role_data:
   key_ideas:
   - The Metonic pointer.
@@ -578,7 +578,7 @@ role_data:
   - The engineering is not decoration.
   - Each dial is driven by a train of interlocking bronze wheels.
   - And the ratio of teeth between those wheels is what converts one rotation of the drive into a pointer position that matches a real astronomical period.
-  heading: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
+  heading: 'The gearing and dials: Metonic, Saros and Olympiad'
 source_count: 11
 site_identity:
   version: 1
@@ -594,7 +594,7 @@ site_identity:
   heading: Course contents
   position_label: Lesson 8 of 8
   steps:
-  - title: 'The Antikythera Mechanism: The Ancient Greek...'
+  - title: 'The Antikythera Mechanism: an evidence led guide'
     permalink: /the-antikythera-mechanism/
     role: overview
     current: false
@@ -602,7 +602,7 @@ site_identity:
     permalink: /hellenistic-astronomy-and-technology/
     role: lesson
     current: false
-  - title: How the Antikythera mechanism was found
+  - title: How the Antikythera mechanism was found in 1901
     permalink: /how-the-antikythera-mechanism-was-found/
     role: lesson
     current: false
@@ -618,36 +618,36 @@ site_identity:
     permalink: /the-2005-ct-scans-how-x-ray-imaging/
     role: lesson
     current: false
-  - title: The fragments and inscriptions
+  - title: 'The fragments and inscriptions: what survives'
     permalink: /the-fragments-and-inscriptions/
     role: lesson
     current: false
-  - title: 'The gear train in numbers: tooth counts, ratios and a...'
+  - title: 'The gear train in numbers: tooth counts and ratios'
     permalink: /the-gear-train-in-numbers-tooth-counts/
     role: lesson
     current: false
-  - title: 'The gearing and dials: Metonic, Saros, Callippic...'
+  - title: 'The gearing and dials: Metonic, Saros and Olympiad'
     permalink: /the-gearing-and-dials-metonic-saros/
     role: lesson
     current: true
-  - title: Check your understanding
-    permalink: /check-your-understanding/
+  - title: 'Check your understanding: Antikythera mechanism self...'
+    permalink: /check-your-understanding-antikythera/
     role: check_understanding
     current: false
   - title: 'Glossary: Antikythera mechanism terms, gears...'
     permalink: /glossary-antikythera-mechanism-terms/
     role: glossary
     current: false
-  - title: 'Further reading: books, papers and websites on...'
+  - title: 'Further reading: books, papers and websites'
     permalink: /further-reading-books-papers/
     role: further_reading
     current: false
   previous:
-    title: 'The gear train in numbers: tooth counts, ratios and a...'
+    title: 'The gear train in numbers: tooth counts and ratios'
     permalink: /the-gear-train-in-numbers-tooth-counts/
   next:
-    title: Check your understanding
-    permalink: /check-your-understanding/
+    title: 'Check your understanding: Antikythera mechanism self...'
+    permalink: /check-your-understanding-antikythera/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
@@ -661,7 +661,7 @@ Next in the course: [Reconstructions compared]({{ 'reconstructions-compared/' | 
 
 ## Introduction {#introduction}
 
-The Antikythera mechanism’s dials are the visible output of a bronze calculating machine: turn the hand crank on the side. And Pointers move across a front calendar and two large spirals on the back, tracking the 19-year Metonic calendar of 235 lunar months, the 223-month Saros eclipse cycle and the four-year cycle of the Panhellenic Games<span class="citation-chip-wrap"><a class="citation-chip" href="https://mysteriesdept.com/mysteries/antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Scanet, “An Ancient Greek Machine Used Gears and a Dial to Predict Eclipse Possibilities.” https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/ (accessed December 26, 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Scanet, “An Ancient Greek Machine Used Gears and a Dial to Predict Eclipse Possibilities.” https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 10.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://antikythera.mpiwg-berlin.mpg.de/node/16.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Max Planck Institute for the History of Science, “The Callippic Cycle.” https://antikythera.mpiwg-berlin.mpg.de/node/16.html (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Max Planck Institute for the History of Science, “The Callippic Cycle.” https://antikythera.mpiwg-berlin.mpg.de/node/16.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>. The engineering is not decoration. Each dial is driven by a train of interlocking bronze wheels. And the ratio of teeth between those wheels is what converts one rotation of the drive into a pointer position that matches a real astronomical period<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://mysteriesdept.com/mysteries/antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>. Understanding the dials therefore means understanding both the astronomy they encode and the arithmetic that makes them work.
+[The Antikythera mechanism]({{ 'the-antikythera-mechanism/' | relative_url }})’s dials are the visible output of a bronze calculating machine: turn the hand crank on the side. And Pointers move across a front calendar and two large spirals on the back, tracking the 19-year Metonic calendar of 235 lunar months, the 223-month Saros eclipse cycle and the four-year cycle of the Panhellenic Games<span class="citation-chip-wrap"><a class="citation-chip" href="https://mysteriesdept.com/mysteries/antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Scanet, “An Ancient Greek Machine Used Gears and a Dial to Predict Eclipse Possibilities.” https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/ (accessed December 26, 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Scanet, “An Ancient Greek Machine Used Gears and a Dial to Predict Eclipse Possibilities.” https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 10.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://antikythera.mpiwg-berlin.mpg.de/node/16.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Max Planck Institute for the History of Science, “The Callippic Cycle.” https://antikythera.mpiwg-berlin.mpg.de/node/16.html (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Max Planck Institute for the History of Science, “The Callippic Cycle.” https://antikythera.mpiwg-berlin.mpg.de/node/16.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>. The engineering is not decoration. Each dial is driven by a train of interlocking bronze wheels. And the ratio of teeth between those wheels is what converts one rotation of the drive into a pointer position that matches a real astronomical period<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://mysteriesdept.com/mysteries/antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>. Understanding the dials therefore means understanding both the astronomy they encode and the arithmetic that makes them work.
 
 
 
@@ -673,11 +673,11 @@ The Antikythera mechanism’s dials are the visible output of a bronze calculati
 <section class="related-reports-section related-reports-section-closest">
 <h3>Other lessons in this course</h3>
 <ul>
-<li><a href="{{ '/further-reading-books-papers/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Further reading: books, papers and websites on the Antikythera mechanism</span></a></li>
-<li><a href="{{ '/timeline-the-antikythera-mechanism/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Timeline</span><span class="article-branch-link-heading">Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction</span></a></li>
-<li><a href="{{ '/reconstructions-compared/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Reconstructions compared</span><span class="article-branch-link-heading">Reconstructing the Antikythera mechanism: competing models compared</span></a></li>
-<li><a href="{{ '/the-gear-train-in-numbers-tooth-counts/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The gear train in numbers: tooth counts, ratios and a data chart</span></a></li>
+<li><a href="{{ '/further-reading-books-papers/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: books, papers and websites</span></a></li>
+<li><a href="{{ '/timeline-the-antikythera-mechanism/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Timeline: the Antikythera mechanism from antiquity to 2021</span></a></li>
+<li><a href="{{ '/reconstructions-compared/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Reconstructions compared</span><span class="article-branch-link-heading">Reconstructing the Antikythera mechanism: models compared</span></a></li>
 <li><a href="{{ '/glossary-antikythera-mechanism-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: Antikythera mechanism terms, gears and astronomy</span></a></li>
+<li><a href="{{ '/check-your-understanding-antikythera/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: Antikythera mechanism self test</span></a></li>
 </ul>
 </section>
 </div>
@@ -784,7 +784,7 @@ Put together, the back dials answer three practical questions. What date is it i
 
 What the dials also show is the limit of the evidence. The Metonic, Saros and Exeligmos functions are well supported by the physical fragments, the surviving inscriptions and the gear ratios<span class="citation-chip-wrap"><a class="citation-chip" href="https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Scanet, “An Ancient Greek Machine Used Gears and a Dial to Predict Eclipse Possibilities.” https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/ (accessed December 26, 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Scanet, “An Ancient Greek Machine Used Gears and a Dial to Predict Eclipse Possibilities.” https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 10.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://mysteriesdept.com/mysteries/antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>. The Olympiad identification rests on the 2008 reading of the inscriptions<span class="citation-chip-wrap"><a class="citation-chip" href="https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: DEV Community, “Checking the Antikythera Mechanism’s Calendar Maths with 20 Lines of Python.” https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">DEV Community, “Checking the Antikythera Mechanism’s Calendar Maths with 20 Lines of Python.” https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>. The Callippic dial is now contested<span class="citation-chip-wrap"><a class="citation-chip" href="https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: DEV Community, “Checking the Antikythera Mechanism’s Calendar Maths with 20 Lines of Python.” https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">DEV Community, “Checking the Antikythera Mechanism’s Calendar Maths with 20 Lines of Python.” https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>. Meanwhile, a separate calendar ring on the front—long assumed to have 365 divisions for the Egyptian civil year—has been argued to have had 354 holes, a lunar year, with two 2024 statistical analyses supporting a count near 354<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature07130" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Freeth, T., et al., &quot;Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism,&quot; Nature 454, 614-617 (2008). https://www.nature.com/articles/nature07130 (accessed 26 December 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism,&quot; Nature 454, 614-617 (2008). https://www.nature.com/articles/nature07130 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span>. And a 2025 simulation has argued that, given the tooth errors measured in the fragments, the train would have jammed within months. This Would mean either the measured errors overstate the real ones or the mechanism was never used as idealised<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature07130" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Freeth, T., et al., &quot;Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism,&quot; Nature 454, 614-617 (2008). https://www.nature.com/articles/nature07130 (accessed 26 December 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism,&quot; Nature 454, 614-617 (2008). https://www.nature.com/articles/nature07130 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span>.
 
-None of those disputes overturns the core picture. The surviving gearing and inscriptions demonstrate that a Hellenistic workshop encoded the Metonic, Saros and Games cycles in bronze tooth counts. And the arithmetic above shows how a few fractions generate 19-year, 18-year and four-year pointers from a single crank<span class="citation-chip-wrap"><a class="citation-chip" href="https://mysteriesdept.com/mysteries/antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: Max Planck Institute for the History of Science, “Ancient Astronomical Cycles.” https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html (accessed December 26, 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Max Planck Institute for the History of Science, “Ancient Astronomical Cycles.” https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 9.</span></span></span>. For on the individual wheels, see the companion page on [the gear train in numbers]({{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}) For how these cycles include the front display, see the comparison of reconstructions. And for the terminology of parapegma, Exeligmos and spiral dials, the glossary and the [self-test]({{ 'check-your-understanding/' | relative_url }}) are the natural next steps.
+None of those disputes overturns the core picture. The surviving gearing and inscriptions demonstrate that a Hellenistic workshop encoded the Metonic, Saros and Games cycles in bronze tooth counts. And the arithmetic above shows how a few fractions generate 19-year, 18-year and four-year pointers from a single crank<span class="citation-chip-wrap"><a class="citation-chip" href="https://mysteriesdept.com/mysteries/antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Mysteries Department, “The Antikythera Mechanism.” https://mysteriesdept.com/mysteries/antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: Max Planck Institute for the History of Science, “Ancient Astronomical Cycles.” https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html (accessed December 26, 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Max Planck Institute for the History of Science, “Ancient Astronomical Cycles.” https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 9.</span></span></span>. For on the individual wheels, see the companion page on [the gear train in numbers]({{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}) For how these cycles include the front display, see the comparison of reconstructions. And for the terminology of parapegma, Exeligmos and spiral dials, the glossary and the [self-test]({{ 'check-your-understanding-antikythera/' | relative_url }}) are the natural next steps.
 
 
 

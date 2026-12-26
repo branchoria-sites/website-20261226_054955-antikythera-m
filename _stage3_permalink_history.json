@@ -4,7 +4,7 @@
   "pages": {
     "the_Antikythera_mechanism_what_the_7dc9c0": {
       "permalink": "/the-antikythera-mechanism/",
-      "title": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator"
+      "title": "The Antikythera Mechanism: an evidence led guide"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7": {
       "permalink": "/the-2005-ct-scans-how-x-ray-imaging/",
@@ -12,19 +12,19 @@
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126": {
       "permalink": "/the-fragments-and-inscriptions/",
-      "title": "The fragments and inscriptions: what survives of the Antikythera mechanism"
+      "title": "The fragments and inscriptions: what survives"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a": {
       "permalink": "/further-reading-books-papers/",
-      "title": "Further reading: books, papers and websites on the Antikythera mechanism"
+      "title": "Further reading: books, papers and websites"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc": {
       "permalink": "/the-gear-train-in-numbers-tooth-counts/",
-      "title": "The gear train in numbers: tooth counts, ratios and a data chart"
+      "title": "The gear train in numbers: tooth counts and ratios"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672": {
       "permalink": "/the-gearing-and-dials-metonic-saros/",
-      "title": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles"
+      "title": "The gearing and dials: Metonic, Saros and Olympiad"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257": {
       "permalink": "/glossary-antikythera-mechanism-terms/",
@@ -32,36 +32,51 @@
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745": {
       "permalink": "/hellenistic-astronomy-and-technology/",
-      "title": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology"
+      "title": "The mechanism in Hellenistic astronomy and technology"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29": {
       "permalink": "/how-the-antikythera-mechanism-was-found/",
-      "title": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers"
+      "title": "How the Antikythera mechanism was found in 1901"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_index": {
       "permalink": "/the-antikythera-mechanism-what-the-surviving-fragm/contents/",
       "title": "the Antikythera mechanism what the surviving fragm: All Topics"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073": {
-      "permalink": "/primary-sources-the-antikythera/",
-      "title": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records"
+      "permalink": "/primary-sources-inscriptions-papers/",
+      "title": "Primary sources: inscriptions, papers and museum records"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83": {
       "permalink": "/reconstructions-compared/",
-      "title": "Reconstructing the Antikythera mechanism: competing models compared"
+      "title": "Reconstructing the Antikythera mechanism: models compared"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e": {
-      "permalink": "/check-your-understanding/",
-      "title": "Check your understanding: Antikythera mechanism self test with explained answers"
+      "permalink": "/check-your-understanding-antikythera/",
+      "title": "Check your understanding: Antikythera mechanism self test"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859": {
       "permalink": "/the-sun-moon-and-planets-epicyclic/",
-      "title": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction"
+      "title": "The sun, moon and planets: epicyclic gearing and the 2021 model"
     },
     "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004": {
       "permalink": "/timeline-the-antikythera-mechanism/",
-      "title": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction"
+      "title": "Timeline: the Antikythera mechanism from antiquity to 2021"
     }
   },
-  "records": []
+  "records": [
+    {
+      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
+      "pairing": "base_name",
+      "status": "redirect",
+      "target": "/primary-sources-inscriptions-papers/",
+      "url": "/primary-sources-the-antikythera/"
+    },
+    {
+      "base_name": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+      "pairing": "base_name",
+      "status": "redirect",
+      "target": "/check-your-understanding-antikythera/",
+      "url": "/check-your-understanding/"
+    }
+  ]
 }

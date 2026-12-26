@@ -24,7 +24,7 @@
       "1": 13
     },
     "p90_card_title_length": 50,
-    "p90_page_title_length": 68,
+    "p90_page_title_length": 48,
     "root_density_tier": "balanced",
     "top_branch_density_counts": {
       "sparse": 0,
@@ -37,7 +37,7 @@
     "long_title_branch_count": 0,
     "single_root_tree": true,
     "topic_labels": [
-      "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator"
+      "The Antikythera Mechanism: an evidence led guide"
     ]
   },
   "selected": {

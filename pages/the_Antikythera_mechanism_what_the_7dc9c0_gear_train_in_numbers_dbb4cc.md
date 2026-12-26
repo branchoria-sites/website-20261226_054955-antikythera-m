@@ -32,13 +32,13 @@ layout: default
 permalink: /the-gear-train-in-numbers-tooth-counts/
 sidebar_expanded_urls:
 - /the-antikythera-mechanism/
-nav_short_title: 'The gear train in numbers: tooth counts, ratios and a...'
-title: 'The gear train in numbers: tooth counts, ratios and a data chart'
-title_full: 'The gear train in numbers: tooth counts, ratios and a data chart | The Antikythera Mechanism'
-display_title_short: 'The gear train in numbers: tooth counts, ratios and a...'
-display_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
-heading_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
-page_heading_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
+nav_short_title: 'The gear train in numbers: tooth counts and ratios'
+title: 'The gear train in numbers: tooth counts and ratios'
+title_full: 'The gear train in numbers: tooth counts and ratios | The Antikythera Mechanism'
+display_title_short: 'The gear train in numbers: tooth counts and ratios'
+display_title: 'The gear train in numbers: tooth counts and ratios'
+heading_title: 'The gear train in numbers: tooth counts and ratios'
+page_heading_title: 'The gear train in numbers: tooth counts and ratios'
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -417,88 +417,88 @@ last_modified_at: '2026-12-26 04:30:35'
 parent_title: The Antikythera Mechanism
 parent_permalink: /the-antikythera-mechanism/
 parent_nav_short_title: The Antikythera Mechanism
-parent_heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+parent_heading_title: 'The Antikythera Mechanism: an evidence led guide'
 ancestor_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0
   title: The Antikythera Mechanism
   permalink: /the-antikythera-mechanism/
   short_title: The Antikythera Mechanism
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 breadcrumb_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0
   title: The Antikythera Mechanism
   permalink: /the-antikythera-mechanism/
   short_title: The Antikythera Mechanism
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 sibling_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e
-  title: 'Check your understanding | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: Antikythera mechanism self test with explained answers'
+  title: 'Check your understanding: Antikythera mechanism self test | The Antikythera Mechanism: an evidence led guide'
+  permalink: /check-your-understanding-antikythera/
+  short_title: 'Check your understanding: Antikythera mechanism self test'
+  heading_title: 'Check your understanding: Antikythera mechanism self test'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a
-  title: 'Further reading: books, papers and websites on the Antikythera... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Further reading: books, papers and websites | The Antikythera Mechanism: an evidence led guide'
   permalink: /further-reading-books-papers/
-  short_title: 'Further reading: books, papers and websites on the Antikythera...'
-  heading_title: 'Further reading: books, papers and websites on the Antikythera mechanism'
+  short_title: 'Further reading: books, papers and websites'
+  heading_title: 'Further reading: books, papers and websites'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257
-  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: an evidence led guide'
   permalink: /glossary-antikythera-mechanism-terms/
   short_title: 'Glossary: Antikythera mechanism terms, gears...'
   heading_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745
-  title: 'Hellenistic astronomy and technology | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Hellenistic astronomy and technology | The Antikythera Mechanism: an evidence led guide'
   permalink: /hellenistic-astronomy-and-technology/
   short_title: Hellenistic astronomy and technology
-  heading_title: What the Antikythera mechanism tells Us about Hellenistic astronomy and technology
+  heading_title: The mechanism in Hellenistic astronomy and technology
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29
-  title: 'How the Antikythera mechanism was found | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'How the Antikythera mechanism was found in 1901 | The Antikythera Mechanism: an evidence led guide'
   permalink: /how-the-antikythera-mechanism-was-found/
-  short_title: How the Antikythera mechanism was found
-  heading_title: 'How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers'
+  short_title: How the Antikythera mechanism was found in 1901
+  heading_title: How the Antikythera mechanism was found in 1901
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073
-  title: 'Primary sources | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /primary-sources-the-antikythera/
-  short_title: Primary sources
-  heading_title: 'Primary sources: the Antikythera mechanism''s inscriptions, papers and museum records'
+  title: 'Primary sources: inscriptions, papers and museum records | The Antikythera Mechanism: an evidence led guide'
+  permalink: /primary-sources-inscriptions-papers/
+  short_title: 'Primary sources: inscriptions, papers and museum records'
+  heading_title: 'Primary sources: inscriptions, papers and museum records'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83
-  title: 'Reconstructions compared | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Reconstructions compared | The Antikythera Mechanism: an evidence led guide'
   permalink: /reconstructions-compared/
   short_title: Reconstructions compared
-  heading_title: 'Reconstructing the Antikythera mechanism: competing models compared'
+  heading_title: 'Reconstructing the Antikythera mechanism: models compared'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859
-  title: 'Sun, moon and planets | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Sun, moon and planets | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-sun-moon-and-planets-epicyclic/
   short_title: Sun, moon and planets
-  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction'
+  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 model'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7
-  title: 'The 2005 CT scans | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The 2005 CT scans | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-2005-ct-scans-how-x-ray-imaging/
   short_title: The 2005 CT scans
   heading_title: 'The 2005 CT scans: how X ray imaging revealed the hidden gears'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126
-  title: 'The fragments and inscriptions | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The fragments and inscriptions: what survives | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-fragments-and-inscriptions/
-  short_title: The fragments and inscriptions
-  heading_title: 'The fragments and inscriptions: what survives of the Antikythera mechanism'
+  short_title: 'The fragments and inscriptions: what survives'
+  heading_title: 'The fragments and inscriptions: what survives'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672
-  title: 'The gearing and dials: Metonic, Saros, Callippic... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The gearing and dials: Metonic, Saros and Olympiad | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-gearing-and-dials-metonic-saros/
-  short_title: 'The gearing and dials: Metonic, Saros, Callippic...'
-  heading_title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
+  short_title: 'The gearing and dials: Metonic, Saros and Olympiad'
+  heading_title: 'The gearing and dials: Metonic, Saros and Olympiad'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004
-  title: 'Timeline | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Timeline: the Antikythera mechanism from antiquity to 2021 | The Antikythera Mechanism: an evidence led guide'
   permalink: /timeline-the-antikythera-mechanism/
-  short_title: Timeline
-  heading_title: 'Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction'
+  short_title: 'Timeline: the Antikythera mechanism from antiquity to 2021'
+  heading_title: 'Timeline: the Antikythera mechanism from antiquity to 2021'
 branch_preview_limit: 8
 parent_contents_permalink: /the-antikythera-mechanism-what-the-surviving-fragm/contents/
 up_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0
-  title: 'The Antikythera Mechanism: The Ancient Greek...'
+  title: the Antikythera mechanism what the surviving fragm
   permalink: /the-antikythera-mechanism/
-  short_title: 'The Antikythera Mechanism: The Ancient Greek...'
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  short_title: the Antikythera mechanism what the surviving fragm
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 toc_items:
 - level: 2
   text: Introduction
@@ -534,26 +534,26 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126
-  title: 'The fragments and inscriptions | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The fragments and inscriptions: what survives | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-fragments-and-inscriptions/
-  short_title: The fragments and inscriptions
-  heading_title: 'The fragments and inscriptions: what survives of the Antikythera mechanism'
+  short_title: 'The fragments and inscriptions: what survives'
+  heading_title: 'The fragments and inscriptions: what survives'
 next_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672
-  title: 'The gearing and dials: Metonic, Saros, Callippic... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The gearing and dials: Metonic, Saros and Olympiad | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-gearing-and-dials-metonic-saros/
-  short_title: 'The gearing and dials: Metonic, Saros, Callippic...'
-  heading_title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
+  short_title: 'The gearing and dials: Metonic, Saros and Olympiad'
+  heading_title: 'The gearing and dials: Metonic, Saros and Olympiad'
 header:
-  og_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-overview-social-851cc1f9c0.jpg
+  og_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-overview-social-c59dcba234.jpg
   preview_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-overview-social-851cc1f9c0.jpg
+image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-overview-social-c59dcba234.jpg
 share_hook: Confirmed tooth counts and the main gears
 social_card_layout: image
-social_image_alt: 'Preview card for "The gear train in numbers: tooth counts, ratios and a data chart", with the selected article image beside the title.'
+social_image_alt: 'Preview card for "The gear train in numbers: tooth counts and ratios", with the selected article image beside the title.'
 overview_data:
   key_facts:
   - The result is exact, not approximate. Tooth counts are whole numbers, so the overall ratio is a rational number—a fraction of integers—not a decimal approximation.
@@ -561,7 +561,7 @@ overview_data:
   - Idlers change direction, not ratio. A wheel placed merely to bridge a gap cancels out of the product. Some wheels in the mechanism may be there for geometry or for reversing rotation rather than for arithmetic.
   summary: The Antikythera mechanism was a calculator, and a calculator is a machine that turns one number into another. In this case the "numbers" are whole numbers of gear teeth, and the machine's method is the simplest thing in engineering. When a wheel with a teeth drives a wheel with b teeth, the second wheel turns a/b times as fast.
   intro: The Antikythera mechanism was a calculator, and a calculator is a machine that turns one number into another. In this case the "numbers" are whole numbers of gear teeth, and the machine's method is the simplest thing in engineering. When a wheel with a teeth drives a wheel with b teeth, the second wheel turns a/b times as fast.
-  heading: 'The gear train in numbers: tooth counts, ratios and a data chart'
+  heading: 'The gear train in numbers: tooth counts and ratios'
 role_data:
   objectives:
   - The result is exact, not approximate. Tooth counts are whole numbers, so the overall ratio is a rational number—a fraction of integers—not a decimal approximation.
@@ -581,7 +581,7 @@ role_data:
   - The result is exact, not approximate. Tooth counts are whole numbers, so the overall ratio is a rational number—a fraction of integers—not a decimal approximation.
   - Same-shaft wheels do not count as a mesh. Two wheels fixed on one axle turn together, so the driven wheel of one stage becomes the driver of the next and its teeth appear once on top and once underneath.
   - Idlers change direction, not ratio. A wheel placed merely to bridge a gap cancels out of the product. Some wheels in the mechanism may be there for geometry or for reversing rotation rather than for arithmetic.
-  heading: 'The gear train in numbers: tooth counts, ratios and a data chart'
+  heading: 'The gear train in numbers: tooth counts and ratios'
 source_count: 6
 site_identity:
   version: 1
@@ -597,7 +597,7 @@ site_identity:
   heading: Course contents
   position_label: Lesson 7 of 8
   steps:
-  - title: 'The Antikythera Mechanism: The Ancient Greek...'
+  - title: 'The Antikythera Mechanism: an evidence led guide'
     permalink: /the-antikythera-mechanism/
     role: overview
     current: false
@@ -605,7 +605,7 @@ site_identity:
     permalink: /hellenistic-astronomy-and-technology/
     role: lesson
     current: false
-  - title: How the Antikythera mechanism was found
+  - title: How the Antikythera mechanism was found in 1901
     permalink: /how-the-antikythera-mechanism-was-found/
     role: lesson
     current: false
@@ -621,35 +621,35 @@ site_identity:
     permalink: /the-2005-ct-scans-how-x-ray-imaging/
     role: lesson
     current: false
-  - title: The fragments and inscriptions
+  - title: 'The fragments and inscriptions: what survives'
     permalink: /the-fragments-and-inscriptions/
     role: lesson
     current: false
-  - title: 'The gear train in numbers: tooth counts, ratios and a...'
+  - title: 'The gear train in numbers: tooth counts and ratios'
     permalink: /the-gear-train-in-numbers-tooth-counts/
     role: lesson
     current: true
-  - title: 'The gearing and dials: Metonic, Saros, Callippic...'
+  - title: 'The gearing and dials: Metonic, Saros and Olympiad'
     permalink: /the-gearing-and-dials-metonic-saros/
     role: lesson
     current: false
-  - title: Check your understanding
-    permalink: /check-your-understanding/
+  - title: 'Check your understanding: Antikythera mechanism self...'
+    permalink: /check-your-understanding-antikythera/
     role: check_understanding
     current: false
   - title: 'Glossary: Antikythera mechanism terms, gears...'
     permalink: /glossary-antikythera-mechanism-terms/
     role: glossary
     current: false
-  - title: 'Further reading: books, papers and websites on...'
+  - title: 'Further reading: books, papers and websites'
     permalink: /further-reading-books-papers/
     role: further_reading
     current: false
   previous:
-    title: The fragments and inscriptions
+    title: 'The fragments and inscriptions: what survives'
     permalink: /the-fragments-and-inscriptions/
   next:
-    title: 'The gearing and dials: Metonic, Saros, Callippic...'
+    title: 'The gearing and dials: Metonic, Saros and Olympiad'
     permalink: /the-gearing-and-dials-metonic-saros/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
@@ -664,7 +664,7 @@ Next in the course: [Reconstructions compared]({{ 'reconstructions-compared/' | 
 
 ## Introduction {#introduction}
 
-The Antikythera mechanism was a calculator, and a calculator is a machine that turns one number into another. In this case the "numbers" are whole numbers of gear teeth, and the machine's method is the simplest thing in engineering. When a wheel with *a* teeth drives a wheel with *b* teeth, the second wheel turns *a/b* times as fast<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>. Chain several of those meshes together and the fractions multiply, so a single turn of the side crank can produce widely different speeds at different pointers<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>. That is the whole computational engine of the mechanism. What survives is fragmentary: 82 pieces, roughly 30 visible gearwheels, and a largest gear of about 13 cm that originally carried 223 teeth<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. What has to be reconstructed is the tooth counts of the missing wheels—and that distinction governs every number on this page.
+[The Antikythera mechanism]({{ 'the-antikythera-mechanism/' | relative_url }}) was a calculator, and a calculator is a machine that turns one number into another. In this case the "numbers" are whole numbers of gear teeth, and the machine's method is the simplest thing in engineering. When a wheel with *a* teeth drives a wheel with *b* teeth, the second wheel turns *a/b* times as fast<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>. Chain several of those meshes together and the fractions multiply, so a single turn of the side crank can produce widely different speeds at different pointers<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>. That is the whole computational engine of the mechanism. What survives is fragmentary: 82 pieces, roughly 30 visible gearwheels, and a largest gear of about 13 cm that originally carried 223 teeth<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. What has to be reconstructed is the tooth counts of the missing wheels—and that distinction governs every number on this page.
 
 
 
@@ -676,11 +676,11 @@ The Antikythera mechanism was a calculator, and a calculator is a machine that t
 <section class="related-reports-section related-reports-section-closest">
 <h3>Other lessons in this course</h3>
 <ul>
-<li><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How the Antikythera mechanism was found</span><span class="article-branch-link-heading">How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers</span></a></li>
-<li><a href="{{ '/hellenistic-astronomy-and-technology/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hellenistic astronomy and technology</span><span class="article-branch-link-heading">What the Antikythera mechanism tells Us about Hellenistic astronomy and technology</span></a></li>
-<li><a href="{{ '/the-sun-moon-and-planets-epicyclic/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sun, moon and planets</span><span class="article-branch-link-heading">The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction</span></a></li>
-<li><a href="{{ '/the-gearing-and-dials-metonic-saros/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The gearing and dials</span><span class="article-branch-link-heading">The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles</span></a></li>
+<li><a href="{{ '/glossary-antikythera-mechanism-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: Antikythera mechanism terms, gears and astronomy</span></a></li>
+<li><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">How the Antikythera mechanism was found in 1901</span></a></li>
 <li><a href="{{ '/the-2005-ct-scans-how-x-ray-imaging/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The 2005 CT scans</span><span class="article-branch-link-heading">The 2005 CT scans: how X ray imaging revealed the hidden gears</span></a></li>
+<li><a href="{{ '/reconstructions-compared/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Reconstructions compared</span><span class="article-branch-link-heading">Reconstructing the Antikythera mechanism: models compared</span></a></li>
+<li><a href="{{ '/check-your-understanding-antikythera/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: Antikythera mechanism self test</span></a></li>
 </ul>
 </section>
 </div>
@@ -735,7 +735,6 @@ Two practical notes on reading tooth counts. Below about 17 teeth, a modern 20°
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-dark.svg" | relative_url }}" alt="Astronomical Cycle Dial Types" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Astronomical Cycle Dial Types</span></figcaption></figure>
 
 ## From tooth counts to cycle ratios {#from-tooth-counts-to-cycle-ratios}
 
@@ -757,6 +756,10 @@ That fraction, 940/4237, is the kind of expression that appears in published rec
 
 Two cautions apply to all four derivations. The *turn rates* follow from the dial geometry and the cycle definitions; the *wheel choices* that implement them are reconstruction. And a given rate can be implemented by many different sets of tooth counts. For example, 1/4 could be 16 driving 64, or 20 driving 80, or two 2:1 stages. So the existence of a correct ratio does not by itself identify the ancient builder's wheels<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>. That is precisely where competing reconstructions diverge.
 
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-dark.svg" | relative_url }}" alt="Astronomical Cycle Dial Types" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Astronomical Cycle Dial Types</span></figcaption></figure>
+
 ## How closely the numbers match the sky {#how-closely-the-numbers-match-the-sky}
 
 A mechanical calendar built from whole numbers of teeth cannot reproduce the sky exactly, and the mechanism does not try to. Two kinds of error have to be distinguished.
@@ -769,7 +772,6 @@ A third, subtler issue is **which ratio you compare against**. The Metonic dial 
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-dark.svg" | relative_url }}" alt="Calculating Gear Train Ratios" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Calculating Gear Train Ratios</span></figcaption></figure>
 
 ## What the 2021 reconstruction adds {#what-the-2021-reconstruction-adds}
 
@@ -782,6 +784,9 @@ This has three consequences for anyone reading the numbers.
 - **The reconstructions agree on method and disagree on wheels.** All serious reconstructions use the same physics—fractions multiplied across meshes<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>—and the same broad astronomy. What they disagree about is which tooth counts achieve the required ratios within the physical space available.
 
 For readers who want to compare proposals side by side, the companion page on competing reconstructions is the natural place. The page on [the gearing and dials]({{ 'the-gearing-and-dials-metonic-saros/' | relative_url }}) covers what each dial displayed, and the 2005 CT scans page explains how the internal layout was imaged.
+
+
+
 
 ## Data chart: cycles compared {#data-chart-cycles-compared}
 
@@ -799,13 +804,17 @@ Read as a chart of relative speeds, the pointer rates make the design logic plai
 
 There is a second way to chart the same data, comparing the implied year-length of each cycle with the number of lunar months it contains. The pattern is that the mechanism pairs a short, easy cycle (four years) for civic use with progressively longer cycles for astronomical precision—19, 76 and 223 months and multiples. That layering is not evidence of a single designer's plan; it reflects the fact that different users needed different answers from the same machine.
 
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-dark.svg" | relative_url }}" alt="Calculating Gear Train Ratios" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Calculating Gear Train Ratios</span></figcaption></figure>
+
 ## What a reader should take away about the numbers {#what-a-reader-should-take-away-about-the-numbers}
 
 The gear train of the Antikythera mechanism is a set of exact rational numbers standing behind a set of astronomical approximations. The fractions are exact because teeth are whole numbers and meshes multiply<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>. The astronomy is approximate because the cycles it encodes drift slowly against the sky. Confusing the two is the commonest error in popular accounts, which tend to talk about the machine's "accuracy" as if a single number could describe it.
 
 For the numbers themselves, the discipline is to ask where each came from. A 223-tooth gear about 13 cm across is an observation<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. A count of about 30 surviving wheels is an observation<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. A count of 35 meshing gears is a reconstruction from computed tomography<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. A count in the dozens, and any specific chain like *a/b × c/d × e/f*, is a model built to satisfy a required ratio within a constrained box<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. All four kinds of number belong in a serious account—but only if they are labelled.
 
-The [glossary]({{ 'glossary-antikythera-mechanism-terms/' | relative_url }}) explains terms such as compound train, idler, spiral dial and pinion. The [self-test]({{ 'check-your-understanding/' | relative_url }}) lets you check the arithmetic above. And the gear train in numbers leads naturally back to the pages on the gearing and dials and on the 2005 CT scans for the evidence behind each figure.
+The [glossary]({{ 'glossary-antikythera-mechanism-terms/' | relative_url }}) explains terms such as compound train, idler, spiral dial and pinion. The [self-test]({{ 'check-your-understanding-antikythera/' | relative_url }}) lets you check the arithmetic above. And the gear train in numbers leads naturally back to the pages on the gearing and dials and on the 2005 CT scans for the evidence behind each figure.
 
 ## Endnotes {#endnotes}
 

@@ -417,88 +417,88 @@ last_modified_at: '2026-12-26 04:30:08'
 parent_title: The Antikythera Mechanism
 parent_permalink: /the-antikythera-mechanism/
 parent_nav_short_title: The Antikythera Mechanism
-parent_heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+parent_heading_title: 'The Antikythera Mechanism: an evidence led guide'
 ancestor_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0
   title: The Antikythera Mechanism
   permalink: /the-antikythera-mechanism/
   short_title: The Antikythera Mechanism
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 breadcrumb_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0
   title: The Antikythera Mechanism
   permalink: /the-antikythera-mechanism/
   short_title: The Antikythera Mechanism
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 sibling_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e
-  title: 'Check your understanding | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: Antikythera mechanism self test with explained answers'
+  title: 'Check your understanding: Antikythera mechanism self test | The Antikythera Mechanism: an evidence led guide'
+  permalink: /check-your-understanding-antikythera/
+  short_title: 'Check your understanding: Antikythera mechanism self test'
+  heading_title: 'Check your understanding: Antikythera mechanism self test'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a
-  title: 'Further reading: books, papers and websites on the Antikythera... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Further reading: books, papers and websites | The Antikythera Mechanism: an evidence led guide'
   permalink: /further-reading-books-papers/
-  short_title: 'Further reading: books, papers and websites on the Antikythera...'
-  heading_title: 'Further reading: books, papers and websites on the Antikythera mechanism'
+  short_title: 'Further reading: books, papers and websites'
+  heading_title: 'Further reading: books, papers and websites'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257
-  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: an evidence led guide'
   permalink: /glossary-antikythera-mechanism-terms/
   short_title: 'Glossary: Antikythera mechanism terms, gears...'
   heading_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745
-  title: 'Hellenistic astronomy and technology | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Hellenistic astronomy and technology | The Antikythera Mechanism: an evidence led guide'
   permalink: /hellenistic-astronomy-and-technology/
   short_title: Hellenistic astronomy and technology
-  heading_title: What the Antikythera mechanism tells Us about Hellenistic astronomy and technology
+  heading_title: The mechanism in Hellenistic astronomy and technology
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29
-  title: 'How the Antikythera mechanism was found | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'How the Antikythera mechanism was found in 1901 | The Antikythera Mechanism: an evidence led guide'
   permalink: /how-the-antikythera-mechanism-was-found/
-  short_title: How the Antikythera mechanism was found
-  heading_title: 'How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers'
+  short_title: How the Antikythera mechanism was found in 1901
+  heading_title: How the Antikythera mechanism was found in 1901
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073
-  title: 'Primary sources | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /primary-sources-the-antikythera/
-  short_title: Primary sources
-  heading_title: 'Primary sources: the Antikythera mechanism''s inscriptions, papers and museum records'
+  title: 'Primary sources: inscriptions, papers and museum records | The Antikythera Mechanism: an evidence led guide'
+  permalink: /primary-sources-inscriptions-papers/
+  short_title: 'Primary sources: inscriptions, papers and museum records'
+  heading_title: 'Primary sources: inscriptions, papers and museum records'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83
-  title: 'Reconstructions compared | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Reconstructions compared | The Antikythera Mechanism: an evidence led guide'
   permalink: /reconstructions-compared/
   short_title: Reconstructions compared
-  heading_title: 'Reconstructing the Antikythera mechanism: competing models compared'
+  heading_title: 'Reconstructing the Antikythera mechanism: models compared'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859
-  title: 'Sun, moon and planets | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Sun, moon and planets | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-sun-moon-and-planets-epicyclic/
   short_title: Sun, moon and planets
-  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction'
+  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 model'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126
-  title: 'The fragments and inscriptions | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The fragments and inscriptions: what survives | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-fragments-and-inscriptions/
-  short_title: The fragments and inscriptions
-  heading_title: 'The fragments and inscriptions: what survives of the Antikythera mechanism'
+  short_title: 'The fragments and inscriptions: what survives'
+  heading_title: 'The fragments and inscriptions: what survives'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc
-  title: 'The gear train in numbers: tooth counts, ratios and a data chart | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The gear train in numbers: tooth counts and ratios | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-gear-train-in-numbers-tooth-counts/
-  short_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
-  heading_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
+  short_title: 'The gear train in numbers: tooth counts and ratios'
+  heading_title: 'The gear train in numbers: tooth counts and ratios'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672
-  title: 'The gearing and dials: Metonic, Saros, Callippic... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The gearing and dials: Metonic, Saros and Olympiad | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-gearing-and-dials-metonic-saros/
-  short_title: 'The gearing and dials: Metonic, Saros, Callippic...'
-  heading_title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
+  short_title: 'The gearing and dials: Metonic, Saros and Olympiad'
+  heading_title: 'The gearing and dials: Metonic, Saros and Olympiad'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004
-  title: 'Timeline | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Timeline: the Antikythera mechanism from antiquity to 2021 | The Antikythera Mechanism: an evidence led guide'
   permalink: /timeline-the-antikythera-mechanism/
-  short_title: Timeline
-  heading_title: 'Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction'
+  short_title: 'Timeline: the Antikythera mechanism from antiquity to 2021'
+  heading_title: 'Timeline: the Antikythera mechanism from antiquity to 2021'
 branch_preview_limit: 8
 parent_contents_permalink: /the-antikythera-mechanism-what-the-surviving-fragm/contents/
 up_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0
-  title: 'The Antikythera Mechanism: The Ancient Greek...'
+  title: the Antikythera mechanism what the surviving fragm
   permalink: /the-antikythera-mechanism/
-  short_title: 'The Antikythera Mechanism: The Ancient Greek...'
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  short_title: the Antikythera mechanism what the surviving fragm
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 toc_items:
 - level: 2
   text: Introduction
@@ -531,16 +531,16 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859
-  title: 'Sun, moon and planets | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Sun, moon and planets | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-sun-moon-and-planets-epicyclic/
   short_title: Sun, moon and planets
-  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction'
+  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 model'
 next_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126
-  title: 'The fragments and inscriptions | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The fragments and inscriptions: what survives | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-fragments-and-inscriptions/
-  short_title: The fragments and inscriptions
-  heading_title: 'The fragments and inscriptions: what survives of the Antikythera mechanism'
+  short_title: 'The fragments and inscriptions: what survives'
+  heading_title: 'The fragments and inscriptions: what survives'
 header:
   og_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-overview-social-4d33f6bade.jpg
   preview_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-overview.webp
@@ -592,7 +592,7 @@ site_identity:
   heading: Course contents
   position_label: Lesson 5 of 8
   steps:
-  - title: 'The Antikythera Mechanism: The Ancient Greek...'
+  - title: 'The Antikythera Mechanism: an evidence led guide'
     permalink: /the-antikythera-mechanism/
     role: overview
     current: false
@@ -600,7 +600,7 @@ site_identity:
     permalink: /hellenistic-astronomy-and-technology/
     role: lesson
     current: false
-  - title: How the Antikythera mechanism was found
+  - title: How the Antikythera mechanism was found in 1901
     permalink: /how-the-antikythera-mechanism-was-found/
     role: lesson
     current: false
@@ -616,27 +616,27 @@ site_identity:
     permalink: /the-2005-ct-scans-how-x-ray-imaging/
     role: lesson
     current: true
-  - title: The fragments and inscriptions
+  - title: 'The fragments and inscriptions: what survives'
     permalink: /the-fragments-and-inscriptions/
     role: lesson
     current: false
-  - title: 'The gear train in numbers: tooth counts, ratios and a...'
+  - title: 'The gear train in numbers: tooth counts and ratios'
     permalink: /the-gear-train-in-numbers-tooth-counts/
     role: lesson
     current: false
-  - title: 'The gearing and dials: Metonic, Saros, Callippic...'
+  - title: 'The gearing and dials: Metonic, Saros and Olympiad'
     permalink: /the-gearing-and-dials-metonic-saros/
     role: lesson
     current: false
-  - title: Check your understanding
-    permalink: /check-your-understanding/
+  - title: 'Check your understanding: Antikythera mechanism self...'
+    permalink: /check-your-understanding-antikythera/
     role: check_understanding
     current: false
   - title: 'Glossary: Antikythera mechanism terms, gears...'
     permalink: /glossary-antikythera-mechanism-terms/
     role: glossary
     current: false
-  - title: 'Further reading: books, papers and websites on...'
+  - title: 'Further reading: books, papers and websites'
     permalink: /further-reading-books-papers/
     role: further_reading
     current: false
@@ -644,14 +644,14 @@ site_identity:
     title: Sun, moon and planets
     permalink: /the-sun-moon-and-planets-epicyclic/
   next:
-    title: The fragments and inscriptions
+    title: 'The fragments and inscriptions: what survives'
     permalink: /the-fragments-and-inscriptions/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=36 grounding=retrieved citations=from-retrieved-sources -->
 
-Next in the course: [Reconstructions compared]({{ 'reconstructions-compared/' | relative_url }}), [Glossary]({{ 'glossary-antikythera-mechanism-terms/' | relative_url }}) and [Self-test]({{ 'check-your-understanding/' | relative_url }}).
+Next in the course: [Reconstructions compared]({{ 'reconstructions-compared/' | relative_url }}), [Glossary]({{ 'glossary-antikythera-mechanism-terms/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-antikythera/' | relative_url }}).
 
 
 
@@ -659,7 +659,7 @@ Next in the course: [Reconstructions compared]({{ 'reconstructions-compared/' | 
 
 ## Introduction {#introduction}
 
-The 2005 imaging campaign is the reason the Antikythera mechanism can now be discussed as an engineering object rather than a curiosity. The surviving fragments are corroded lumps in which gears and inscriptions lie buried. In 2005 a research team including Tony Freeth and Mike Edmunds produced high-resolution X-ray computed tomography scans. The scans rendered the mechanism in three dimensions and revealed internal gears and engraved text that earlier X-rays had missed<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span>. The official research literature describes the mechanism's mode of operation as "now relatively well understood particularly since imaging studies in 2005 revealed gears"<span class="citation-chip-wrap"><a class="citation-chip" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>. That sentence is the fairest one-line summary of what the scans did: they converted a corroded relic into a readable machine.
+The 2005 imaging campaign is the reason [the Antikythera mechanism]({{ 'the-antikythera-mechanism/' | relative_url }}) can now be discussed as an engineering object rather than a curiosity. The surviving fragments are corroded lumps in which gears and inscriptions lie buried. In 2005 a research team including Tony Freeth and Mike Edmunds produced high-resolution X-ray computed tomography scans. The scans rendered [the mechanism in]({{ 'hellenistic-astronomy-and-technology/' | relative_url }}) three dimensions and revealed internal gears and engraved text that earlier X-rays had missed<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span>. The official research literature describes the mechanism's mode of operation as "now relatively well understood particularly since imaging studies in 2005 revealed gears"<span class="citation-chip-wrap"><a class="citation-chip" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>. That sentence is the fairest one-line summary of what the scans did: they converted a corroded relic into a readable machine.
 
 
 
@@ -671,11 +671,11 @@ The 2005 imaging campaign is the reason the Antikythera mechanism can now be dis
 <section class="related-reports-section related-reports-section-closest">
 <h3>Other lessons in this course</h3>
 <ul>
-<li><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How the Antikythera mechanism was found</span><span class="article-branch-link-heading">How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers</span></a></li>
-<li><a href="{{ '/hellenistic-astronomy-and-technology/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hellenistic astronomy and technology</span><span class="article-branch-link-heading">What the Antikythera mechanism tells Us about Hellenistic astronomy and technology</span></a></li>
-<li><a href="{{ '/the-sun-moon-and-planets-epicyclic/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sun, moon and planets</span><span class="article-branch-link-heading">The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction</span></a></li>
-<li><a href="{{ '/the-gearing-and-dials-metonic-saros/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The gearing and dials</span><span class="article-branch-link-heading">The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles</span></a></li>
-<li><a href="{{ '/glossary-antikythera-mechanism-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary</span><span class="article-branch-link-heading">Glossary: Antikythera mechanism terms, gears and astronomy</span></a></li>
+<li><a href="{{ '/glossary-antikythera-mechanism-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: Antikythera mechanism terms, gears and astronomy</span></a></li>
+<li><a href="{{ '/reconstructions-compared/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Reconstructions compared</span><span class="article-branch-link-heading">Reconstructing the Antikythera mechanism: models compared</span></a></li>
+<li><a href="{{ '/check-your-understanding-antikythera/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: Antikythera mechanism self test</span></a></li>
+<li><a href="{{ '/primary-sources-inscriptions-papers/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Primary sources: inscriptions, papers and museum records</span></a></li>
+<li><a href="{{ '/the-gear-train-in-numbers-tooth-counts/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The gear train in numbers: tooth counts and ratios</span></a></li>
 </ul>
 </section>
 </div>
@@ -687,6 +687,10 @@ The 2005 imaging campaign is the reason the Antikythera mechanism can now be dis
 The mechanism survives as 82 fragments held in the National Archaeological Museum in Athens<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span>. They arrived as machinery encased in marine corrosion, with the internal parts fused and the lettering obscured<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>. Earlier generations of researchers had used radiographs, but the decisive step came in 2005, when the fragments were examined with microfocus X-ray computed tomography and with surface imaging. And the results were published in *Nature* in 2006 and 2008<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>. The 2005 work revealed the number of internal gears, the arrangement of several trains, and inscriptions on the mechanism's outer casing that could not be read before<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span>. It also supported a reconstruction of 35 meshing bronze gears, of which 30 are visible in the fragments<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Archaeologist, &quot;The Antikythera Calculation Mechanism Reveals New Secrets.&quot; https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span>.
 
 Later imaging has not stopped. In 2018 a UCL-led team published an improved X-ray computed tomography reconstruction of the largest fragment. It used X-ray equipment supplied by X-Tek Systems (now part of Nikon Metrology) and surface-imaging data gathered with equipment from Hewlett-Packard. The resulting data was placed in the Harvard Dataverse<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism,&quot; PubMed Central version (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism,&quot; PubMed Central version (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>. In 2021 the UCL Antikythera Research Team published a new analysis of the front display built partly on that accumulated imaging<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/s41598-021-84310-w" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Freeth, T., et al., &quot;A Model of the Cosmos in the ancient Greek Antikythera Mechanism,&quot; *Scientific Reports* 11, 5821 (2021). https://www.nature.com/articles/s41598-021-84310-w (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;A Model of the Cosmos in the ancient Greek Antikythera Mechanism,&quot; *Scientific Reports* 11, 5821 (2021). https://www.nature.com/articles/s41598-021-84310-w (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>.
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-1-dark.svg" | relative_url }}" alt="2005 Antikythera Imaging Workflow" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 1</span><span class="article-media-caption-text">2005 Antikythera Imaging Workflow</span></figcaption></figure>
 
 ## Why the fragments needed imaging {#why-the-fragments-needed-imaging}
 
@@ -700,7 +704,6 @@ A second problem needed a different method. Computed tomography is good at high-
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-1-dark.svg" | relative_url }}" alt="2005 Antikythera Imaging Workflow" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 1</span><span class="article-media-caption-text">2005 Antikythera Imaging Workflow</span></figcaption></figure>
 
 ## The 2005 CT scans: how they worked {#the-2005-ct-scans-how-they-worked}
 
@@ -732,6 +735,9 @@ The project's own equipment credits show that PTM data were gathered with Hewlet
 
 The raw data from the imaging campaigns have also been preserved. The 2018 CT reconstruction paper lists its data files in the Harvard Dataverse, which means later researchers can reanalyse the scans rather than relying only on published pictures<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism,&quot; PubMed Central version (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism,&quot; PubMed Central version (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>. That availability matters for a field whose conclusions depend on how the data are processed<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism,&quot; PubMed Central version (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism,&quot; PubMed Central version (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.slideserve.com/cole-lynn/computed-tomography-scanco-user-meeting-2005" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Koller, B., &quot;Computed Tomography: SCANCO User Meeting 2005.&quot; https://www.slideserve.com/cole-lynn/computed-tomography-scanco-user-meeting-2005 (accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Koller, B., &quot;Computed Tomography: SCANCO User Meeting 2005.&quot; https://www.slideserve.com/cole-lynn/computed-tomography-scanco-user-meeting-2005 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>.
 
+
+
+
 ## From scans to reconstructions {#from-scans-to-reconstructions}
 
 Scans do not by themselves produce an ancient machine. They produce an image of what survives, and everything missing has to be inferred. The distinction is put clearly in a recent review: the photographed Fragment A belongs to the evidence, while a new model belongs to the explanation of that evidence, and both can be useful provided their identities remain clear<span class="citation-chip-wrap"><a class="citation-chip" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>. The same review stresses that a missing wheel may be suggested by a surviving shaft, a gear's position or a required relationship between outputs, but that a reconstructed component is still a proposed solution to the surviving evidence<span class="citation-chip-wrap"><a class="citation-chip" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>.
@@ -742,7 +748,6 @@ The 2021 UCL model takes the process a stage further, proposing a full reconstru
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-3-dark.svg" | relative_url }}" alt="Antikythera Mechanism Physical Evidence" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Antikythera Mechanism Physical Evidence</span></figcaption></figure>
 
 ## Limits of the evidence {#limits-of-the-evidence}
 
@@ -757,6 +762,10 @@ Four limits deserve to be stated plainly.
 **Interpretation.** The scans generate data that must be interpreted alongside the surviving metal and the inscriptions<span class="citation-chip-wrap"><a class="citation-chip" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Pakzad, A., Iacoviello, F., Ramsey, A., Speller, R., Griffiths, J., Freeth, T., et al., &quot;Improved X-ray computed tomography reconstruction of the largest fragment of the Antikythera Mechanism, an ancient Greek astronomical calculator,&quot; *PLOS ONE* 13(11), e0207430 (2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>. Different scholars reading the same data have reached different reconstructions, which is why the comparison of competing models is a necessary companion to any account of the imaging<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/s41598-021-84310-w" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Freeth, T., et al., &quot;A Model of the Cosmos in the ancient Greek Antikythera Mechanism,&quot; *Scientific Reports* 11, 5821 (2021). https://www.nature.com/articles/s41598-021-84310-w (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;A Model of the Cosmos in the ancient Greek Antikythera Mechanism,&quot; *Scientific Reports* 11, 5821 (2021). https://www.nature.com/articles/s41598-021-84310-w (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>.
 
 For readers who want the next level of detail, the companion pages on [the fragments and inscriptions]({{ 'the-fragments-and-inscriptions/' | relative_url }}) and on [the gear train in numbers]({{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}) set out what the scans actually showed. The comparison of reconstructions sets the competing models side by side. And the glossary explains terms such as microfocus CT, polynomial texture mapping, tomographic reconstruction and beam hardening. The self-test is a quick way to check that you can keep "seen in the scan" separate from "inferred for the model".
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-3-dark.svg" | relative_url }}" alt="Antikythera Mechanism Physical Evidence" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Antikythera Mechanism Physical Evidence</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 

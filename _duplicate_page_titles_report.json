@@ -1,7 +1,35 @@
 {
   "schema_version": 1,
   "site_id": "the-antikythera-mechanism",
-  "within_scope_groups": {},
+  "within_scope_groups": {
+    "the-antikythera-mechanism::the": [
+      {
+        "path": "/the-antikythera-mechanism/",
+        "title": "The Antikythera Mechanism: an evidence led guide",
+        "property_id": "the-antikythera-mechanism"
+      },
+      {
+        "path": "/the-gearing-and-dials-metonic-saros/",
+        "title": "The gearing and dials: Metonic, Saros and Olympiad",
+        "property_id": "the-antikythera-mechanism"
+      },
+      {
+        "path": "/the-fragments-and-inscriptions/",
+        "title": "The fragments and inscriptions: what survives",
+        "property_id": "the-antikythera-mechanism"
+      },
+      {
+        "path": "/hellenistic-astronomy-and-technology/",
+        "title": "The mechanism in Hellenistic astronomy and technology",
+        "property_id": "the-antikythera-mechanism"
+      },
+      {
+        "path": "/the-antikythera-mechanism-what-the-surviving-fragm/contents/",
+        "title": "the Antikythera mechanism what the surviving fragm: All Topics",
+        "property_id": "the-antikythera-mechanism"
+      }
+    ]
+  },
   "across_scope_groups": {},
   "summary": {
     "total_records": 15,
@@ -11,7 +39,7 @@
     "absent_titles": 0,
     "short_titles": 0,
     "absent_or_short_titles": 0,
-    "within_scope_duplicate_groups": 0,
+    "within_scope_duplicate_groups": 1,
     "across_scope_duplicate_groups": 0
   }
 }

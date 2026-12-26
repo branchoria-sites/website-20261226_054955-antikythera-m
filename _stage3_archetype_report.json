@@ -5,7 +5,7 @@
       "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
-      "title": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator"
+      "title": "The Antikythera Mechanism: an evidence led guide"
     },
     {
       "archetype": "educational",
@@ -19,28 +19,28 @@
       "item_count": 5,
       "page_role": "lesson",
       "source": "front_matter",
-      "title": "The fragments and inscriptions: what survives of the Antikythera mechanism"
+      "title": "The fragments and inscriptions: what survives"
     },
     {
       "archetype": "educational",
       "item_count": 23,
       "page_role": "further_reading",
       "source": "front_matter",
-      "title": "Further reading: books, papers and websites on the Antikythera mechanism"
+      "title": "Further reading: books, papers and websites"
     },
     {
       "archetype": "educational",
       "item_count": 3,
       "page_role": "lesson",
       "source": "front_matter",
-      "title": "The gear train in numbers: tooth counts, ratios and a data chart"
+      "title": "The gear train in numbers: tooth counts and ratios"
     },
     {
       "archetype": "educational",
       "item_count": 0,
       "page_role": "lesson",
       "source": "front_matter",
-      "title": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles"
+      "title": "The gearing and dials: Metonic, Saros and Olympiad"
     },
     {
       "archetype": "educational",
@@ -54,49 +54,49 @@
       "item_count": 5,
       "page_role": "lesson",
       "source": "front_matter",
-      "title": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology"
+      "title": "The mechanism in Hellenistic astronomy and technology"
     },
     {
       "archetype": "educational",
       "item_count": 5,
       "page_role": "lesson",
       "source": "front_matter",
-      "title": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers"
+      "title": "How the Antikythera mechanism was found in 1901"
     },
     {
       "archetype": "historical",
       "item_count": 10,
       "page_role": "primary_sources",
       "source": "front_matter",
-      "title": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records"
+      "title": "Primary sources: inscriptions, papers and museum records"
     },
     {
       "archetype": "educational",
       "item_count": 5,
       "page_role": "lesson",
       "source": "front_matter",
-      "title": "Reconstructing the Antikythera mechanism: competing models compared"
+      "title": "Reconstructing the Antikythera mechanism: models compared"
     },
     {
       "archetype": "educational",
       "item_count": 16,
       "page_role": "check_understanding",
       "source": "front_matter",
-      "title": "Check your understanding: Antikythera mechanism self test with explained answers"
+      "title": "Check your understanding: Antikythera mechanism self test"
     },
     {
       "archetype": "educational",
       "item_count": 0,
       "page_role": "lesson",
       "source": "front_matter",
-      "title": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction"
+      "title": "The sun, moon and planets: epicyclic gearing and the 2021 model"
     },
     {
       "archetype": "historical",
       "item_count": 15,
       "page_role": "timeline",
       "source": "front_matter",
-      "title": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction"
+      "title": "Timeline: the Antikythera mechanism from antiquity to 2021"
     }
   ],
   "role_counts": {

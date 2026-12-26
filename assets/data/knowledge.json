@@ -5,18 +5,18 @@
  "pages": [
   {
    "url": "/the-antikythera-mechanism/",
-   "title": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator",
+   "title": "The Antikythera Mechanism: an evidence led guide",
    "description": "The single most important thing to understand about the Antikythera mechanism is that it is not a myth, a clockwork toy or an isolated freak.",
-   "word_count": 1415,
+   "word_count": 1486,
    "section_count": 10,
    "sections": [
     {
      "level": 2,
-     "text": "Why this matters {#why-this-matters}"
+     "text": "Why this matters"
     },
     {
      "level": 2,
-     "text": "Discovery and survival: from shipwreck to 82 fragments {#discovery-and-survival-from-shipwreck-to-82-fragments}"
+     "text": "Discovery and survival: from shipwreck to 82 fragments"
     },
     {
      "level": 2,
@@ -24,7 +24,7 @@
     },
     {
      "level": 2,
-     "text": "How the gearing modelled calendars, eclipses and the Games {#how-the-gearing-modelled-calendars-eclipses-and-the-games}"
+     "text": "How the gearing modelled calendars, eclipses and the Games"
     },
     {
      "level": 2,
@@ -32,23 +32,23 @@
     },
     {
      "level": 2,
-     "text": "The sun, moon and planets: epicycles, pin-and-slot and the 2021 UCL model {#the-sun-moon-and-planets-epicycles-pin-and-slot-and-the-2021-ucl-model}"
+     "text": "The sun, moon and planets: epicycles, pin-and-slot and the 2021 UCL model"
     },
     {
      "level": 2,
-     "text": "Competing reconstructions and what remains uncertain {#competing-reconstructions-and-what-remains-uncertain}"
+     "text": "Competing reconstructions and what remains uncertain"
     },
     {
      "level": 2,
-     "text": "What this guide covers\u2014and what it deliberately leaves out {#what-this-guide-coversand-what-it-deliberately-leaves-out}"
+     "text": "What this guide covers\u2014and what it deliberately leaves out"
     },
     {
      "level": 2,
-     "text": "How to use this guide {#how-to-use-this-guide}"
+     "text": "How to use this guide"
     },
     {
      "level": 2,
-     "text": "Endnotes {#endnotes}"
+     "text": "Endnotes"
     }
    ],
    "citation_count": 71,
@@ -116,7 +116,7 @@
   },
   {
    "url": "/the-fragments-and-inscriptions/",
-   "title": "The fragments and inscriptions: what survives of the Antikythera mechanism",
+   "title": "The fragments and inscriptions: what survives",
    "description": "An explainer page on the surviving fragments of the Antikythera mechanism and the inscriptions they carry: the 82 fragments, the large and small pieces...",
    "word_count": 2238,
    "section_count": 10,
@@ -174,7 +174,7 @@
   },
   {
    "url": "/further-reading-books-papers/",
-   "title": "Further reading: books, papers and websites on the Antikythera mechanism",
+   "title": "Further reading: books, papers and websites",
    "description": "A curated further-reading list for the Antikythera mechanism: the core scientific papers, books, museum and project websites, documentaries and talks...",
    "word_count": 2280,
    "section_count": 9,
@@ -226,7 +226,7 @@
   },
   {
    "url": "/the-gear-train-in-numbers-tooth-counts/",
-   "title": "The gear train in numbers: tooth counts, ratios and a data chart",
+   "title": "The gear train in numbers: tooth counts and ratios",
    "description": "A data-rich explainer page on the Antikythera gear train: the confirmed gear tooth counts, the ratios they produce, a data table and a chart comparing...",
    "word_count": 2341,
    "section_count": 10,
@@ -284,50 +284,50 @@
   },
   {
    "url": "/the-gearing-and-dials-metonic-saros/",
-   "title": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles",
+   "title": "The gearing and dials: Metonic, Saros and Olympiad",
    "description": "An explainer page on the Antikythera mechanism's gearing and dials: the main drive wheel, the Metonic calendar, the Saros eclipse cycle, the Callippic cycle,...",
-   "word_count": 2285,
+   "word_count": 2392,
    "section_count": 10,
    "sections": [
     {
      "level": 2,
-     "text": "Introduction {#introduction}"
+     "text": "Introduction"
     },
     {
      "level": 2,
-     "text": "The short answer: five cycles, two spirals and a set of subsidiary dials {#the-short-answer-five-cycles-two-spirals-and-a-set-of-subsidiary-dials}"
+     "text": "The short answer: five cycles, two spirals and a set of subsidiary dials"
     },
     {
      "level": 2,
-     "text": "The main drive and the calendar: how one crank drives everything {#the-main-drive-and-the-calendar-how-one-crank-drives-everything}"
+     "text": "The main drive and the calendar: how one crank drives everything"
     },
     {
      "level": 2,
-     "text": "The Metonic dial: 235 months squeezed into five turns {#the-metonic-dial-235-months-squeezed-into-five-turns}"
+     "text": "The Metonic dial: 235 months squeezed into five turns"
     },
     {
      "level": 2,
-     "text": "The Saros and Exeligmos dials: predicting eclipses from a repeating pattern {#the-saros-and-exeligmos-dials-predicting-eclipses-from-a-repeating-pattern}"
+     "text": "The Saros and Exeligmos dials: predicting eclipses from a repeating pattern"
     },
     {
      "level": 2,
-     "text": "The Callippic and Olympiad dials: a correction and a reinterpretation {#the-callippic-and-olympiad-dials-a-correction-and-a-reinterpretation}"
+     "text": "The Callippic and Olympiad dials: a correction and a reinterpretation"
     },
     {
      "level": 2,
-     "text": "The Games dial and why effective years are in the machine {#the-games-dial-and-why-effective-years-are-in-the-machine}"
+     "text": "The Games dial and why effective years are in the machine"
     },
     {
      "level": 2,
-     "text": "Worked example: how the ratios produce the cycles {#worked-example-how-the-ratios-produce-the-cycles}"
+     "text": "Worked example: how the ratios produce the cycles"
     },
     {
      "level": 2,
-     "text": "What the dials were for\u2014and where the evidence stops {#what-the-dials-were-forand-where-the-evidence-stops}"
+     "text": "What the dials were for\u2014and where the evidence stops"
     },
     {
      "level": 2,
-     "text": "Endnotes {#endnotes}"
+     "text": "Endnotes"
     }
    ],
    "citation_count": 105,
@@ -343,36 +343,36 @@
    "url": "/glossary-antikythera-mechanism-terms/",
    "title": "Glossary: Antikythera mechanism terms, gears and astronomy",
    "description": "A glossary of the key terms needed to understand the Antikythera mechanism: gears and mechanics, calendars and cycles, astronomy, and archaeology and imaging.",
-   "word_count": 1287,
+   "word_count": 1342,
    "section_count": 7,
    "sections": [
     {
      "level": 2,
-     "text": "Introduction {#introduction}"
+     "text": "Introduction"
     },
     {
      "level": 2,
-     "text": "How to use this glossary {#how-to-use-this-glossary}"
+     "text": "How to use this glossary"
     },
     {
      "level": 2,
-     "text": "Gears and mechanics {#gears-and-mechanics}"
+     "text": "Gears and mechanics"
     },
     {
      "level": 2,
-     "text": "Calendars and cycles {#calendars-and-cycles}"
+     "text": "Calendars and cycles"
     },
     {
      "level": 2,
-     "text": "Astronomy {#astronomy}"
+     "text": "Astronomy"
     },
     {
      "level": 2,
-     "text": "Archaeology and imaging {#archaeology-and-imaging}"
+     "text": "Archaeology and imaging"
     },
     {
      "level": 2,
-     "text": "Endnotes {#endnotes}"
+     "text": "Endnotes"
     }
    ],
    "citation_count": 55,
@@ -386,50 +386,50 @@
   },
   {
    "url": "/hellenistic-astronomy-and-technology/",
-   "title": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology",
+   "title": "The mechanism in Hellenistic astronomy and technology",
    "description": "An explainer page on the wider significance of the Antikythera mechanism for Hellenistic astronomy and technology: the astronomical knowledge it embodies,...",
-   "word_count": 1831,
+   "word_count": 1911,
    "section_count": 10,
    "sections": [
     {
      "level": 2,
-     "text": "Introduction {#introduction}"
+     "text": "Introduction"
     },
     {
      "level": 2,
-     "text": "Learning objectives {#learning-objectives}"
+     "text": "Learning objectives"
     },
     {
      "level": 2,
-     "text": "What Hellenistic astronomy the mechanism encodes {#what-hellenistic-astronomy-the-mechanism-encodes}"
+     "text": "What Hellenistic astronomy the mechanism encodes"
     },
     {
      "level": 2,
-     "text": "The mechanism as a working model of the heavens {#the-mechanism-as-a-working-model-of-the-heavens}"
+     "text": "The mechanism as a working model of the heavens"
     },
     {
      "level": 2,
-     "text": "Greek mechanical technology: a culture of precision {#greek-mechanical-technology-a-culture-of-precision}"
+     "text": "Greek mechanical technology: a culture of precision"
     },
     {
      "level": 2,
-     "text": "Who made it, where, and when? {#who-made-it-where-and-when}"
+     "text": "Who made it, where, and when?"
     },
     {
      "level": 2,
-     "text": "Literary evidence for Greek planetaria {#literary-evidence-for-greek-planetaria}"
+     "text": "Literary evidence for Greek planetaria"
     },
     {
      "level": 2,
-     "text": "Why it changes the history of science {#why-it-changes-the-history-of-science}"
+     "text": "Why it changes the history of science"
     },
     {
      "level": 2,
-     "text": "What remains open {#what-remains-open}"
+     "text": "What remains open"
     },
     {
      "level": 2,
-     "text": "Endnotes {#endnotes}"
+     "text": "Endnotes"
     }
    ],
    "citation_count": 80,
@@ -444,46 +444,46 @@
   },
   {
    "url": "/how-the-antikythera-mechanism-was-found/",
-   "title": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers",
+   "title": "How the Antikythera mechanism was found in 1901",
    "description": "An explainer page on the discovery of the Antikythera mechanism: the Antikythera wreck between Crete and the Peloponnese, the Symian sponge divers who found...",
-   "word_count": 1410,
+   "word_count": 1496,
    "section_count": 9,
    "sections": [
     {
      "level": 2,
-     "text": "Introduction {#introduction}"
+     "text": "Introduction"
     },
     {
      "level": 2,
-     "text": "Learning objectives {#learning-objectives}"
+     "text": "Learning objectives"
     },
     {
      "level": 2,
-     "text": "The Antikythera wreck and its cargo {#the-antikythera-wreck-and-its-cargo}"
+     "text": "The Antikythera wreck and its cargo"
     },
     {
      "level": 2,
-     "text": "The sponge divers' discovery, 1900\u20131901 {#the-sponge-divers-discovery-19001901}"
+     "text": "The sponge divers' discovery, 1900\u20131901"
     },
     {
      "level": 2,
-     "text": "Recognising the mechanism {#recognising-the-mechanism}"
+     "text": "Recognising the mechanism"
     },
     {
      "level": 2,
-     "text": "The National Archaeological Museum, Athens {#the-national-archaeological-museum-athens}"
+     "text": "The National Archaeological Museum, Athens"
     },
     {
      "level": 2,
-     "text": "Later excavations and the wreck today {#later-excavations-and-the-wreck-today}"
+     "text": "Later excavations and the wreck today"
     },
     {
      "level": 2,
-     "text": "Why the discovery story changes how you read the mechanism {#why-the-discovery-story-changes-how-you-read-the-mechanism}"
+     "text": "Why the discovery story changes how you read the mechanism"
     },
     {
      "level": 2,
-     "text": "Endnotes {#endnotes}"
+     "text": "Endnotes"
     }
    ],
    "citation_count": 86,
@@ -495,8 +495,8 @@
    }
   },
   {
-   "url": "/primary-sources-the-antikythera/",
-   "title": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records",
+   "url": "/primary-sources-inscriptions-papers/",
+   "title": "Primary sources: inscriptions, papers and museum records",
    "description": "A guide to the primary sources for the Antikythera mechanism: the mechanism's own inscriptions, the museum and excavation records, the 2006 and 2008 Nature...",
    "word_count": 1997,
    "section_count": 9,
@@ -548,7 +548,7 @@
   },
   {
    "url": "/reconstructions-compared/",
-   "title": "Reconstructing the Antikythera mechanism: competing models compared",
+   "title": "Reconstructing the Antikythera mechanism: models compared",
    "description": "A comparison page on the competing reconstructions of the Antikythera mechanism: Price, Wright, Freeth et al.",
    "word_count": 2152,
    "section_count": 10,
@@ -605,8 +605,8 @@
    }
   },
   {
-   "url": "/check-your-understanding/",
-   "title": "Check your understanding: Antikythera mechanism self test with explained answers",
+   "url": "/check-your-understanding-antikythera/",
+   "title": "Check your understanding: Antikythera mechanism self test",
    "description": "A retrieval-practice self-test on the Antikythera mechanism with at least 12 questions and explained answers, covering the discovery, the fragments...",
    "word_count": 2292,
    "section_count": 8,
@@ -656,54 +656,54 @@
   },
   {
    "url": "/the-sun-moon-and-planets-epicyclic/",
-   "title": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction",
+   "title": "The sun, moon and planets: epicyclic gearing and the 2021 model",
    "description": "An explainer page on how the Antikythera mechanism modelled the sun, moon and the five planets: the front display, the sun and moon pointers, the lunar...",
-   "word_count": 1993,
+   "word_count": 2059,
    "section_count": 11,
    "sections": [
     {
      "level": 2,
-     "text": "Introduction {#introduction}"
+     "text": "Introduction"
     },
     {
      "level": 2,
-     "text": "The front display: a moving cosmos {#the-front-display-a-moving-cosmos}"
+     "text": "The front display: a moving cosmos"
     },
     {
      "level": 2,
-     "text": "The Sun and Moon: a pointer, and a clever fix for an awkward orbit {#the-sun-and-moon-a-pointer-and-a-clever-fix-for-an-awkward-orbit}"
+     "text": "The Sun and Moon: a pointer, and a clever fix for an awkward orbit"
     },
     {
      "level": 3,
-     "text": "The pin-and-slot in plain terms {#the-pin-and-slot-in-plain-terms}"
+     "text": "The pin-and-slot in plain terms"
     },
     {
      "level": 2,
-     "text": "The five planets: what the machine says, and what cannot be checked {#the-five-planets-what-the-machine-says-and-what-cannot-be-checked}"
+     "text": "The five planets: what the machine says, and what cannot be checked"
     },
     {
      "level": 2,
-     "text": "Epicyclic gearing explained {#epicyclic-gearing-explained}"
+     "text": "Epicyclic gearing explained"
     },
     {
      "level": 3,
-     "text": "In engineering {#in-engineering}"
+     "text": "In engineering"
     },
     {
      "level": 3,
-     "text": "In ancient astronomy {#in-ancient-astronomy}"
+     "text": "In ancient astronomy"
     },
     {
      "level": 2,
-     "text": "The 2021 UCL reconstruction {#the-2021-ucl-reconstruction}"
+     "text": "The 2021 UCL reconstruction"
     },
     {
      "level": 2,
-     "text": "What remains uncertain {#what-remains-uncertain}"
+     "text": "What remains uncertain"
     },
     {
      "level": 2,
-     "text": "Endnotes {#endnotes}"
+     "text": "Endnotes"
     }
    ],
    "citation_count": 66,
@@ -718,46 +718,46 @@
   },
   {
    "url": "/timeline-the-antikythera-mechanism/",
-   "title": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction",
+   "title": "Timeline: the Antikythera mechanism from antiquity to 2021",
    "description": "A dated chronology of the Antikythera mechanism from its construction in antiquity through the shipwreck, the 1901 discovery, the early studies, the 2005 CT...",
-   "word_count": 2020,
+   "word_count": 2098,
    "section_count": 9,
    "sections": [
     {
      "level": 2,
-     "text": "Introduction {#introduction}"
+     "text": "Introduction"
     },
     {
      "level": 2,
-     "text": "Timeline at a glance {#timeline-at-a-glance}"
+     "text": "Timeline at a glance"
     },
     {
      "level": 2,
-     "text": "The ancient world: construction and use {#the-ancient-world-construction-and-use}"
+     "text": "The ancient world: construction and use"
     },
     {
      "level": 2,
-     "text": "The shipwreck {#the-shipwreck}"
+     "text": "The shipwreck"
     },
     {
      "level": 2,
-     "text": "Rediscovery and early study, 1900\u20131976 {#rediscovery-and-early-study-19001976}"
+     "text": "Rediscovery and early study, 1900\u20131976"
     },
     {
      "level": 2,
-     "text": "The CT era, 2005\u20132018 {#the-ct-era-20052018}"
+     "text": "The CT era, 2005\u20132018"
     },
     {
      "level": 2,
-     "text": "The 2021 reconstruction and after {#the-2021-reconstruction-and-after}"
+     "text": "The 2021 reconstruction and after"
     },
     {
      "level": 2,
-     "text": "Reading the timeline {#reading-the-timeline}"
+     "text": "Reading the timeline"
     },
     {
      "level": 2,
-     "text": "Endnotes {#endnotes}"
+     "text": "Endnotes"
     }
    ],
    "citation_count": 78,
@@ -9059,7 +9059,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "The single most important source is the mechanism, because its own inscriptions function as dial labels and an explanatory text, closer to the maker's own account than anything a modern scholar has written .",
    "modality": "statement",
    "markers": [
@@ -9082,7 +9082,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "The inscriptions are what identify dials, name cycles and describe displays, and the mechanism would be a set of anonymous gears without them .",
    "modality": "statement",
    "markers": [
@@ -9098,7 +9098,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "They are engraved on the plates and dials and survive in a damaged, partial state, and their reading has been one of the main projects of modern scholarship .",
    "modality": "statement",
    "markers": [
@@ -9114,7 +9114,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "They fall into recognisable classes: labels naming dials and cells; names of months and festivals; a star calendar, or parapegma, listing observable astronomical events; and longer explanatory passages describing what the displays represent .",
    "modality": "statement",
    "markers": [
@@ -9137,7 +9137,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "| Source | Date | Author or institution | Where held or published | What it shows | |---|---|---|---|---| | The inscriptions of the Antikythera mechanism | Ancient, on the object | Unknown maker | National Archaeological Museum, Athens | Dial labels, month names, parapegma entries, explanatory text about the displays | | The parapegma (star calendar) | Ancient, on the object | Unknown maker | National Archaeological Museum, Athens | A list of astronomical events tied to the calendar year |",
    "modality": "inference",
    "markers": [
@@ -9167,7 +9167,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "Second, the inscriptions were the target of the 2005 surface-imaging campaign precisely because they could not be read from the surviving metal by ordinary inspection .",
    "modality": "statement",
    "markers": [
@@ -9183,7 +9183,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "The Antikythera Mechanism Research Project maintains a published catalogue of the fragments and a research record of the imaging campaign .",
    "modality": "reported_fact",
    "markers": [
@@ -9206,7 +9206,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "The fragments are held at the National Archaeological Museum in Athens .",
    "modality": "statement",
    "markers": [
@@ -9222,7 +9222,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "| Source | Date | Author or institution | Where held or published | What it shows | |---|---|---|---|---| | Fragment catalogue | 2005 catalogue, online | Antikythera Mechanism Research Project | antikythera-mechanism.gr | The numbering scheme for the 82 fragments: seven large pieces lettered A to G, and small fragments numbered | | Project research record | Ongoing | Antikythera Mechanism Research Project | antikythera-mechanism.gr | Imaging data, publications and models behind the reconstruction | | Museum record and display | Ongoing | National Archaeological Museum, Athens | namuseum.gr | The object's legal home, conservation state and public exhibition |",
    "modality": "reported_fact",
    "markers": [
@@ -9252,7 +9252,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "And the scheme distinguishes the seven major fragments from the smaller numbered pieces, some of which may come from other parts of the device .",
    "modality": "statement",
    "markers": [
@@ -9268,7 +9268,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "| Source | Date | Authors | Published | What it shows | |---|---|---|---|---| | \"Gears from the Greeks\" | 1974 | Derek de Solla Price | Transactions of the American Philosophical Society 64/7 | The founding reconstruction of the gearwork from the first X-ray work | | \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism\" | 2006 | Freeth et al. | Nature 444, 587\u2013591 | The decoded calculator and gearwork as read from the computed tomography data | | \"Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism\" | 2008 | Freeth et al. | Nature 454, 614\u2013617 | The calendar month names, the Olympiad display and the eclipse prediction scheme | | \"Eclipse Prediction on the Ancient Greek Astronomical Calculating Machine\u2026\" | 2014 | Tony Freeth | PLOS ONE 9(7) | A dedicated analysis of the eclipse prediction mechanism | | \"A Model of the Cosmos in the ancient Greek Antikythera Mechanism\" | 2021 | Freeth et al. | Scientific Reports 11, 5821 | The computational model of the front cosmos display | | Improved X-ray computed tomography of the largest fragment | 2018 | Pakzad et al. | PLOS ONE 13(11) | A refined CT reconstruction of Fragment A | | \"The Astronomical Events of the Parapegma of the Antikythera Mechanism\" | 2013 | Anastasiou et al. | Journal for the History of Astronomy 40, 173\u2013186 | The content and astronomical events of the inscribed star calendar | | \"Solar Anomaly and Planetary Displays in the Antikythera Mechanism\" | 2010 | Evans, Carman and Thorndike | Journal for the History of Astronomy 41, 1\u201339 | An independent analysis of the front face and its irregular motions | | \"The Saga of the Antikythera Mechanism\" | 2009 | James Evans | Journal for the History of Astronomy 40, 362\u2013364 | A review essay on the state of the reconstruction debate | | \"Mechanical Astronomy: A Route to the Ancient Discovery of Epicycles and Eccentrics\" | 2014 | Evans and Carman | In From Alexandria, Through Baghdad, Springer, 145\u2013174 | The intellectual history behind mechanical models of irregular motion | | Conference proceedings on the Antikythera mechanism and the Square Kilometre Array | 2013 | Multiple authors | Proceedings of Science, vol.",
    "modality": "reported_fact",
    "markers": [
@@ -9340,7 +9340,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "170 | Individual papers on the X-ray tomography, the parapegma, the reconstruction, and the public face of Hellenistic science |",
    "modality": "statement",
    "markers": [
@@ -9377,7 +9377,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "The UCL news announcement of March 2021 is the originating institution's own statement of the 2021 model and its claims, and is useful for what the team said publicly at the time .",
    "modality": "statement",
    "markers": [
@@ -9393,7 +9393,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "And the proceedings volume contains papers that did not appear in the journals, including one on the parapegma as a matter of positional astronomy and one asking whether modern computer simulations can substitute for physical models in this case .",
    "modality": "statement",
    "markers": [
@@ -9423,7 +9423,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "It establishes that Greeks and Romans knew of devices reproducing the motions of the sun, moon and planets .",
    "modality": "statement",
    "markers": [
@@ -9439,7 +9439,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "It establishes a context of portable sundials and calendrical instruments .",
    "modality": "statement",
    "markers": [
@@ -9455,7 +9455,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "And it establishes that geared mechanisms were not confined to Greek antiquity, since comparable devices are attested in the Byzantine period .",
    "modality": "statement",
    "markers": [
@@ -9478,7 +9478,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "The 1974 reconstruction preceded the computed tomography; the 2006 reading established the gearwork; the 2008 paper added the calendar and Games display; the 2021 paper proposed the front cosmos display .",
    "modality": "statement",
    "markers": [
@@ -9515,7 +9515,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "Use the project's catalogue before comparing claims about \"the largest fragment\" or \"the main drive\", because numbering conventions have changed over more than a century of publication .",
    "modality": "inference",
    "markers": [
@@ -9531,7 +9531,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "A figure taken from a scan is evidence; a total gear count that includes wheels nobody has found is a model .",
    "modality": "reported_fact",
    "markers": [
@@ -9554,7 +9554,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "Press announcements are good pointers to the underlying papers and poor substitutes for them .",
    "modality": "statement",
    "markers": [
@@ -9570,7 +9570,7 @@
    ]
   },
   {
-   "page": "/primary-sources-the-antikythera/",
+   "page": "/primary-sources-inscriptions-papers/",
    "text": "Readers wanting an edition of the inscriptions themselves should consult the specialised epigraphic literature represented here by the parapegma study .",
    "modality": "statement",
    "markers": [
@@ -10636,7 +10636,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: The wreck lies in the first century BC, generally placed around 70\u201360 BC , and studies of coins and ceramics from the site put the foundering between about 70 and 50 BC .",
    "modality": "inference",
    "markers": [
@@ -10659,7 +10659,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "The astronomy the machine embodies is of the third to second century BC, and analysis of the inscriptions links the device to the Corinthian sphere of influence and suggests a date between 129 and 75 BC .",
    "modality": "inference",
    "markers": [
@@ -10675,7 +10675,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: The prevailing view of the early twentieth century held that the Greeks were brilliant mathematicians but modest engineers .",
    "modality": "statement",
    "markers": [
@@ -10686,12 +10686,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Precise gears of that kind were thought not to exist until many centuries after the wreck , which made dismissal tempting.",
    "modality": "statement",
    "markers": [
@@ -10702,12 +10702,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "The scepticism was reasonable caution rather than bad faith, and it was answered only by imaging evidence from the 1970s onwards .",
    "modality": "statement",
    "markers": [
@@ -10718,12 +10718,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: As the science writer Jo Marchant summarised the evidence, there is a calendar, an eclipse prediction dial, and inscriptions giving information about what the stars are doing .",
    "modality": "inference",
    "markers": [
@@ -10739,7 +10739,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Imaging in 2005 made legible thousands of Greek characters inscribed on the plates, in effect a partial instruction manual hidden inside the corrosion for two millennia .",
    "modality": "statement",
    "markers": [
@@ -10750,12 +10750,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "The inscriptions also include a star calendar, or parapegma, which is itself the subject of research papers .",
    "modality": "statement",
    "markers": [
@@ -10771,7 +10771,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: A survey notes that at least thirty gear wheels remain in the fragments, hand-cut from sheet bronze with triangular teeth, the largest about thirteen centimetres across .",
    "modality": "inference",
    "markers": [
@@ -10782,12 +10782,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "A separate technical analysis, reasoning from the machine's outputs rather than from recovered wheels, concluded that more than thirty-nine cooperating gears were rotated simultaneously, turning seven pointers with eight indications on several scientific scales .",
    "modality": "reported_fact",
    "markers": [
@@ -10803,7 +10803,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: The rear of the case carried spiral dials that turned astronomy into prediction; one of them displayed the 19-year Metonic cycle, a period of 235 lunar months .",
    "modality": "statement",
    "markers": [
@@ -10819,7 +10819,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "A spiral scale lets a long run of months fit into a small dial, and the pointer follows the groove turn by turn .",
    "modality": "statement",
    "markers": [
@@ -10835,7 +10835,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: The Moon's apparent motion is irregular, a problem studied in the second century BC by Hipparchus of Rhodes , and a uniform circular pointer would drift ahead of the real Moon for part of each month .",
    "modality": "statement",
    "markers": [
@@ -10858,7 +10858,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "The mechanism used an ingenious arrangement of gears and a pin-and-slot system to approximate that irregularity .",
    "modality": "statement",
    "markers": [
@@ -10874,7 +10874,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: On the front the device tracked the Sun and Moon against the zodiac, and it followed lunar phases through a small black-and-white sphere whose changing appearance represented the Moon's cycle .",
    "modality": "statement",
    "markers": [
@@ -10890,7 +10890,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: One comparison test puts the point neatly: the similarity to modern clock designs lies in hands that turn round in a circle, not in measuring elapsed minutes and hours .",
    "modality": "statement",
    "markers": [
@@ -10906,7 +10906,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "It is a hand-powered mechanical calculator of astronomical cycles, and the label \"world's first computer\" means an analogue calculator, not anything electronic .",
    "modality": "statement",
    "markers": [
@@ -10922,7 +10922,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: Price argued that a dial on the front showed the movements of the planets, but he could read too little of the inscriptions to prove it .",
    "modality": "statement",
    "markers": [
@@ -10933,12 +10933,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Later work still describes planetary calculation as speculation resting on the possibility that a portion of the mechanism is missing and that it calculated the positions of the five classical planets .",
    "modality": "speculation",
    "markers": [
@@ -10954,7 +10954,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: That \"probably\" is doing real work, and it comes from the technical analysis itself rather than from popular retellings .",
    "modality": "inference",
    "markers": [
@@ -10970,7 +10970,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: Researchers at the University of Glasgow applied advanced statistical analysis, including techniques from gravitational-wave detection and Bayesian analysis, to the problem .",
    "modality": "statement",
    "markers": [
@@ -10986,7 +10986,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: In 1971 the historian of science Derek de Solla Price had the fragments examined with X-ray and gamma-ray radiography, which revealed some thirty interlocking gears and allowed him to argue the object was a mechanical astronomical calculator .",
    "modality": "statement",
    "markers": [
@@ -10997,12 +10997,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "In the 1990s Michael Wright made his own X-ray images .",
    "modality": "statement",
    "markers": [
@@ -11013,12 +11013,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "The 2005 campaign scanned all 82 surviving fragments with a purpose-built microfocus X-ray computed tomography scanner weighing roughly eight tons, and the results were presented in the project's proceedings as well as in journals .",
    "modality": "inference",
    "markers": [
@@ -11030,7 +11030,7 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     },
     {
      "marker": 9,
@@ -11041,7 +11041,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: Price examined the fragments in the 1950s and published a detailed account in 1974, counting teeth from X-ray photographs .",
    "modality": "reported_fact",
    "markers": [
@@ -11052,12 +11052,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "His conclusions were greeted with scepticism by scholars who found it hard to accept that so complex a mechanism could have existed in the ancient world .",
    "modality": "reported_fact",
    "markers": [
@@ -11068,12 +11068,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Later scholarship has set the device against Hellenistic astronomy and astrology, and treats its reconstruction as an ongoing research question .",
    "modality": "statement",
    "markers": [
@@ -11089,7 +11089,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "The inscriptions themselves have been the subject of their own dedicated project and review .",
    "modality": "statement",
    "markers": [
@@ -11105,7 +11105,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: Two engineers at the National University of Mar del Plata concluded that it could only be cranked about four months into the future before jamming or disengaging, after which the user would have to reset everything .",
    "modality": "inference",
    "markers": [
@@ -11121,7 +11121,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "That challenges idealised working models, not the machine's purpose or its astronomical content .",
    "modality": "statement",
    "markers": [
@@ -11137,7 +11137,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: The exact maker, workshop and original owner remain unknown .",
    "modality": "statement",
    "markers": [
@@ -11153,7 +11153,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Researchers have identified many of the device's functions through imaging, inscriptions and mechanical reconstruction, but significant questions remain about its original design and intended use .",
    "modality": "inference",
    "markers": [
@@ -11164,12 +11164,12 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "Explanation: One archaeological assessment notes that the device has no known precursor and is more complicated than any surviving mechanism from the following millennium, then argues that its apparent uniqueness stems from a failure to embed it in its society, economy and technology .",
    "modality": "disputed",
    "markers": [
@@ -11185,7 +11185,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "The same study points out that relatives exist in the literary and material record of astronomical devices and geared machinery, and encourages archaeologists to recover more evidence of the tradition the mechanism represents .",
    "modality": "statement",
    "markers": [
@@ -11201,7 +11201,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-antikythera/",
    "text": "No comparable object has yet been excavated, and no ancient text describes one in technical detail , but absence of evidence is not evidence of absence.",
    "modality": "statement",
    "markers": [
@@ -11212,7 +11212,7 @@
      "marker": 1,
      "href": "https://www.nature.com/articles/nature05357",
      "domain": "nature.com",
-     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
+     "label": "Freeth, T., et al., \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism ,\" Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026"
     }
    ]
   },

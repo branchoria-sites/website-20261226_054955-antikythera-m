@@ -33,12 +33,12 @@ permalink: /reconstructions-compared/
 sidebar_expanded_urls:
 - /the-antikythera-mechanism/
 nav_short_title: Reconstructions compared
-title: 'Reconstructing the Antikythera mechanism: competing models compared'
-title_full: 'Reconstructing the Antikythera mechanism: competing models compared'
+title: 'Reconstructing the Antikythera mechanism: models compared'
+title_full: 'Reconstructing the Antikythera mechanism: models compared'
 display_title_short: Reconstructions compared
 display_title: Reconstructions compared
-heading_title: 'Reconstructing the Antikythera mechanism: competing models compared'
-page_heading_title: 'Reconstructing the Antikythera mechanism: competing models compared'
+heading_title: 'Reconstructing the Antikythera mechanism: models compared'
+page_heading_title: 'Reconstructing the Antikythera mechanism: models compared'
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -417,88 +417,88 @@ last_modified_at: '2026-12-26 04:30:45'
 parent_title: The Antikythera Mechanism
 parent_permalink: /the-antikythera-mechanism/
 parent_nav_short_title: The Antikythera Mechanism
-parent_heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+parent_heading_title: 'The Antikythera Mechanism: an evidence led guide'
 ancestor_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0
   title: The Antikythera Mechanism
   permalink: /the-antikythera-mechanism/
   short_title: The Antikythera Mechanism
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 breadcrumb_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0
   title: The Antikythera Mechanism
   permalink: /the-antikythera-mechanism/
   short_title: The Antikythera Mechanism
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 sibling_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e
-  title: 'Check your understanding | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: Antikythera mechanism self test with explained answers'
+  title: 'Check your understanding: Antikythera mechanism self... | The Antikythera Mechanism: an evidence led guide'
+  permalink: /check-your-understanding-antikythera/
+  short_title: 'Check your understanding: Antikythera mechanism self...'
+  heading_title: 'Check your understanding: Antikythera mechanism self test'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a
-  title: 'Further reading: books, papers and websites on the Antikythera... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Further reading: books, papers and websites | The Antikythera Mechanism: an evidence led guide'
   permalink: /further-reading-books-papers/
-  short_title: 'Further reading: books, papers and websites on the Antikythera...'
-  heading_title: 'Further reading: books, papers and websites on the Antikythera mechanism'
+  short_title: 'Further reading: books, papers and websites'
+  heading_title: 'Further reading: books, papers and websites'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257
-  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Glossary: Antikythera mechanism terms, gears and astronomy | The Antikythera Mechanism: an evidence led guide'
   permalink: /glossary-antikythera-mechanism-terms/
-  short_title: 'Glossary: Antikythera mechanism terms, gears...'
+  short_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
   heading_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745
-  title: 'Hellenistic astronomy and technology | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Hellenistic astronomy and technology | The Antikythera Mechanism: an evidence led guide'
   permalink: /hellenistic-astronomy-and-technology/
   short_title: Hellenistic astronomy and technology
-  heading_title: What the Antikythera mechanism tells Us about Hellenistic astronomy and technology
+  heading_title: The mechanism in Hellenistic astronomy and technology
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29
-  title: 'How the Antikythera mechanism was found | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'How the Antikythera mechanism was found in 1901 | The Antikythera Mechanism: an evidence led guide'
   permalink: /how-the-antikythera-mechanism-was-found/
-  short_title: How the Antikythera mechanism was found
-  heading_title: 'How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers'
+  short_title: How the Antikythera mechanism was found in 1901
+  heading_title: How the Antikythera mechanism was found in 1901
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073
-  title: 'Primary sources | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /primary-sources-the-antikythera/
-  short_title: Primary sources
-  heading_title: 'Primary sources: the Antikythera mechanism''s inscriptions, papers and museum records'
+  title: 'Primary sources: inscriptions, papers and museum records | The Antikythera Mechanism: an evidence led guide'
+  permalink: /primary-sources-inscriptions-papers/
+  short_title: 'Primary sources: inscriptions, papers and museum records'
+  heading_title: 'Primary sources: inscriptions, papers and museum records'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859
-  title: 'Sun, moon and planets | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Sun, moon and planets | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-sun-moon-and-planets-epicyclic/
   short_title: Sun, moon and planets
-  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction'
+  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 model'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7
-  title: 'The 2005 CT scans | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The 2005 CT scans | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-2005-ct-scans-how-x-ray-imaging/
   short_title: The 2005 CT scans
   heading_title: 'The 2005 CT scans: how X ray imaging revealed the hidden gears'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126
-  title: 'The fragments and inscriptions | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The fragments and inscriptions: what survives | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-fragments-and-inscriptions/
-  short_title: The fragments and inscriptions
-  heading_title: 'The fragments and inscriptions: what survives of the Antikythera mechanism'
+  short_title: 'The fragments and inscriptions: what survives'
+  heading_title: 'The fragments and inscriptions: what survives'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc
-  title: 'The gear train in numbers: tooth counts, ratios and a data chart | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The gear train in numbers: tooth counts and ratios | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-gear-train-in-numbers-tooth-counts/
-  short_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
-  heading_title: 'The gear train in numbers: tooth counts, ratios and a data chart'
+  short_title: 'The gear train in numbers: tooth counts and ratios'
+  heading_title: 'The gear train in numbers: tooth counts and ratios'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672
-  title: 'The gearing and dials: Metonic, Saros, Callippic... | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'The gearing and dials: Metonic, Saros and Olympiad | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-gearing-and-dials-metonic-saros/
-  short_title: 'The gearing and dials: Metonic, Saros, Callippic...'
-  heading_title: 'The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles'
+  short_title: 'The gearing and dials: Metonic, Saros and Olympiad'
+  heading_title: 'The gearing and dials: Metonic, Saros and Olympiad'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004
-  title: 'Timeline | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Timeline: the Antikythera mechanism from antiquity to 2021 | The Antikythera Mechanism: an evidence led guide'
   permalink: /timeline-the-antikythera-mechanism/
-  short_title: Timeline
-  heading_title: 'Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction'
+  short_title: 'Timeline: the Antikythera mechanism from antiquity to 2021'
+  heading_title: 'Timeline: the Antikythera mechanism from antiquity to 2021'
 branch_preview_limit: 8
 parent_contents_permalink: /the-antikythera-mechanism-what-the-surviving-fragm/contents/
 up_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0
-  title: 'The Antikythera Mechanism: The Ancient Greek...'
+  title: 'The Antikythera Mechanism: an evidence led guide'
   permalink: /the-antikythera-mechanism/
-  short_title: 'The Antikythera Mechanism: The Ancient Greek...'
-  heading_title: 'The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  short_title: 'The Antikythera Mechanism: an evidence led guide'
+  heading_title: 'The Antikythera Mechanism: an evidence led guide'
 toc_items:
 - level: 2
   text: Introduction
@@ -534,26 +534,26 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073
-  title: 'Primary sources | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
-  permalink: /primary-sources-the-antikythera/
-  short_title: Primary sources
-  heading_title: 'Primary sources: the Antikythera mechanism''s inscriptions, papers and museum records'
+  title: 'Primary sources: inscriptions, papers and museum records | The Antikythera Mechanism: an evidence led guide'
+  permalink: /primary-sources-inscriptions-papers/
+  short_title: 'Primary sources: inscriptions, papers and museum records'
+  heading_title: 'Primary sources: inscriptions, papers and museum records'
 next_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859
-  title: 'Sun, moon and planets | The Antikythera Mechanism: The Ancient Greek Astronomical Calculator'
+  title: 'Sun, moon and planets | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-sun-moon-and-planets-epicyclic/
   short_title: Sun, moon and planets
-  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction'
+  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 model'
 header:
-  og_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-overview-social-d8769dfcba.jpg
+  og_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-overview-social-0b0416e1ab.jpg
   preview_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-overview-social-d8769dfcba.jpg
+image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-overview-social-0b0416e1ab.jpg
 share_hook: 'A comparison page on the competing reconstructions of the Antikythera mechanism: Price, Wright, Freeth et al.'
 social_card_layout: image
-social_image_alt: 'Preview card for "Reconstructing the Antikythera mechanism: competing models compared", with the selected article image beside the title.'
+social_image_alt: 'Preview card for "Reconstructing the Antikythera mechanism: models compared", with the selected article image beside the title.'
 overview_data:
   key_facts:
   - 'Price (1974). The founding reconstruction, built from the first systematic radiographs: a geared calendrical calculator with a main train and a proposed gearing layout.'
@@ -563,7 +563,7 @@ overview_data:
   - Alternative readings (recent).
   summary: If you want the reconstruction that currently fits the most evidence, it is the Freeth et al. model published in stages in Nature in 2006 and 2008 and in Scientific Reports in 2021, and specifically its 2021 account of the front “cosmos” display. Its authors claim it is “the first model that conforms to all the physical evidence and matches the descriptions in the scientific inscriptions engraved on the Mechanism itself”.
   intro: If you want the reconstruction that currently fits the most evidence, it is the Freeth et al. model published in stages in Nature in 2006 and 2008 and in Scientific Reports in 2021, and specifically its 2021 account of the front “cosmos” display. Its authors claim it is “the first model that conforms to all the physical evidence and matches the descriptions in the scientific inscriptions engraved on the Mechanism itself”.
-  heading: 'Reconstructing the Antikythera mechanism: competing models compared'
+  heading: 'Reconstructing the Antikythera mechanism: models compared'
 role_data:
   objectives:
   - 'Price (1974). The founding reconstruction, built from the first systematic radiographs: a geared calendrical calculator with a main train and a proposed gearing layout. Superseded on the mechanism’s internal layout by Wright’s later X-ray tomography, but still the source of the field’s basic question—whether the machine was also a planetarium.'
@@ -586,7 +586,7 @@ role_data:
   - 'Freeth et al. 2006/2008. The computed-tomography generation: CT-supported reconstruction with 35 meshing gears, of which 30 are visible, plus the decoded back dials and the lunar mechanism.'
   - Freeth et al. 2021 (UCL). A full computational model of the front cosmos display, with marker beads moving on rings as described in the back-cover inscriptions, and a physical replica built alongside.
   - Alternative readings (recent).
-  heading: 'Reconstructing the Antikythera mechanism: competing models compared'
+  heading: 'Reconstructing the Antikythera mechanism: models compared'
 source_count: 13
 site_identity:
   version: 1
@@ -602,7 +602,7 @@ site_identity:
   heading: Course contents
   position_label: Lesson 3 of 8
   steps:
-  - title: 'The Antikythera Mechanism: The Ancient Greek...'
+  - title: 'The Antikythera Mechanism: an evidence led guide'
     permalink: /the-antikythera-mechanism/
     role: overview
     current: false
@@ -610,7 +610,7 @@ site_identity:
     permalink: /hellenistic-astronomy-and-technology/
     role: lesson
     current: false
-  - title: How the Antikythera mechanism was found
+  - title: How the Antikythera mechanism was found in 1901
     permalink: /how-the-antikythera-mechanism-was-found/
     role: lesson
     current: false
@@ -626,32 +626,32 @@ site_identity:
     permalink: /the-2005-ct-scans-how-x-ray-imaging/
     role: lesson
     current: false
-  - title: The fragments and inscriptions
+  - title: 'The fragments and inscriptions: what survives'
     permalink: /the-fragments-and-inscriptions/
     role: lesson
     current: false
-  - title: 'The gear train in numbers: tooth counts, ratios and a...'
+  - title: 'The gear train in numbers: tooth counts and ratios'
     permalink: /the-gear-train-in-numbers-tooth-counts/
     role: lesson
     current: false
-  - title: 'The gearing and dials: Metonic, Saros, Callippic...'
+  - title: 'The gearing and dials: Metonic, Saros and Olympiad'
     permalink: /the-gearing-and-dials-metonic-saros/
     role: lesson
     current: false
-  - title: Check your understanding
-    permalink: /check-your-understanding/
+  - title: 'Check your understanding: Antikythera mechanism self...'
+    permalink: /check-your-understanding-antikythera/
     role: check_understanding
     current: false
   - title: 'Glossary: Antikythera mechanism terms, gears...'
     permalink: /glossary-antikythera-mechanism-terms/
     role: glossary
     current: false
-  - title: 'Further reading: books, papers and websites on...'
+  - title: 'Further reading: books, papers and websites'
     permalink: /further-reading-books-papers/
     role: further_reading
     current: false
   previous:
-    title: How the Antikythera mechanism was found
+    title: How the Antikythera mechanism was found in 1901
     permalink: /how-the-antikythera-mechanism-was-found/
   next:
     title: Sun, moon and planets
@@ -661,7 +661,7 @@ site_identity:
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=24 grounding=retrieved citations=from-retrieved-sources -->
 
-Next in the course: [Glossary]({{ 'glossary-antikythera-mechanism-terms/' | relative_url }}) and [Self-test]({{ 'check-your-understanding/' | relative_url }}).
+Next in the course: [Glossary]({{ 'glossary-antikythera-mechanism-terms/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-antikythera/' | relative_url }}).
 
 
 
@@ -681,11 +681,11 @@ If you want the reconstruction that currently fits the most evidence, it is the 
 <section class="related-reports-section related-reports-section-closest">
 <h3>Other lessons in this course</h3>
 <ul>
-<li><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How the Antikythera mechanism was found</span><span class="article-branch-link-heading">How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers</span></a></li>
-<li><a href="{{ '/hellenistic-astronomy-and-technology/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hellenistic astronomy and technology</span><span class="article-branch-link-heading">What the Antikythera mechanism tells Us about Hellenistic astronomy and technology</span></a></li>
-<li><a href="{{ '/check-your-understanding/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding</span><span class="article-branch-link-heading">Check your understanding: Antikythera mechanism self test with explained answers</span></a></li>
-<li><a href="{{ '/the-sun-moon-and-planets-epicyclic/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sun, moon and planets</span><span class="article-branch-link-heading">The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction</span></a></li>
-<li><a href="{{ '/the-gearing-and-dials-metonic-saros/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The gearing and dials</span><span class="article-branch-link-heading">The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles</span></a></li>
+<li><a href="{{ '/check-your-understanding-antikythera/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: Antikythera mechanism self test</span></a></li>
+<li><a href="{{ '/primary-sources-inscriptions-papers/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Primary sources: inscriptions, papers and museum records</span></a></li>
+<li><a href="{{ '/the-sun-moon-and-planets-epicyclic/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sun, moon and planets</span><span class="article-branch-link-heading">The sun, moon and planets: epicyclic gearing and the 2021 model</span></a></li>
+<li><a href="{{ '/the-antikythera-mechanism/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">the Antikythera mechanism what the surviving fragm</span><span class="article-branch-link-heading">The Antikythera Mechanism: an evidence led guide</span></a></li>
+<li><a href="{{ '/glossary-antikythera-mechanism-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: Antikythera mechanism terms, gears and astronomy</span></a></li>
 </ul>
 </section>
 </div>
@@ -724,15 +724,14 @@ Price’s limitation was technological. Radiographs project through the thicknes
 
 Two things about Wright’s work matter for comparison. First, it was demonstrably possible engineering: he built working models, which is a strong form of argument. Second, it was inferred from partial imagery rather than from a complete gear train, so its planetary assignments were proposals about what could have been there<span class="citation-chip-wrap"><a class="citation-chip" href="http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Nature Documentaries, “Virtual Reconstruction of the Antikythera Mechanism – Michael Wright &amp; Mogi Vicentini (2009).” http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/ (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature Documentaries, “Virtual Reconstruction of the Antikythera Mechanism – Michael Wright &amp; Mogi Vicentini (2009).” http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>.
 
+
+
+
 ## The 2006–2008 Freeth models {#the-20062008-freeth-models}
 
 The 2005 imaging campaign changed the evidence base, and the papers that followed are the reference reconstruction on the back face. The 2006 *Nature* analysis read [the gear train]({{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}) and inscriptions from the computed tomography data and reported the lunar pin-and-slot mechanism, the Metonic and Saros cycles, and the eclipse prediction scheme<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.co.uk/programmes/m0024x0g" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: BBC, “In Our Time: The Antikythera Mechanism.” https://www.bbc.co.uk/programmes/m0024x0g (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">BBC, “In Our Time: The Antikythera Mechanism.” https://www.bbc.co.uk/programmes/m0024x0g (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>. The 2008 *Nature* paper added the month names of the Metonic dial and the four-year Games cycle<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.co.uk/programmes/m0024x0g" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: BBC, “In Our Time: The Antikythera Mechanism.” https://www.bbc.co.uk/programmes/m0024x0g (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">BBC, “In Our Time: The Antikythera Mechanism.” https://www.bbc.co.uk/programmes/m0024x0g (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>.
 
 The 2005 scans supported a reconstruction of 35 meshing bronze gears, 30 of which are visible in the surviving fragments, enabling the device to follow the Moon and Sun through the zodiac and predict eclipses<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>. That figure—35 meshing gears, 30 visible—remains the most quoted statement of the machine’s gearwork. It is worth being precise about what it means: 35 is a count for the reconstructed machine, while the roughly 30 wheels are physical survivors<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>. The 2005 work also made readable inscriptions that had not been seen since antiquity, including a reported 3,500-word explanatory text on the main plate<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>.
-
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-2-dark.svg" | relative_url }}" alt="Front Face Interpretations" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Front Face Interpretations</span></figcaption></figure>
 
 ## The 2021 UCL model {#the-2021-ucl-model}
 
@@ -741,6 +740,10 @@ The 2021 paper tackled what everyone agreed was unsolved: the lost front display
 The claim is deliberately strong. Freeth: “Ours is the first model that conforms to all the physical evidence and matches the descriptions in the scientific inscriptions engraved on the Mechanism itself”<span class="citation-chip-wrap"><a class="citation-chip" href="https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Ars Technica, “Scientists solve another piece of the puzzling Antikythera mechanism.” https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/ (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ars Technica, “Scientists solve another piece of the puzzling Antikythera mechanism.” https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: UCL News, &quot;Experts recreate a mechanical Cosmos for the world&#x27;s first computer&quot; (11 March 2021). https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer (accessed 26 December 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UCL News, &quot;Experts recreate a mechanical Cosmos for the world&#x27;s first computer&quot; (11 March 2021). https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 6.</span></span></span>. Co-author Adam Wojcik: “We believe that our reconstruction fits all the evidence that scientists have gleaned from the extant remains to date”<span class="citation-chip-wrap"><a class="citation-chip" href="https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Ars Technica, “Scientists solve another piece of the puzzling Antikythera mechanism.” https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/ (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ars Technica, “Scientists solve another piece of the puzzling Antikythera mechanism.” https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span>. The team also began building a replica with moving parts to test the arrangement<span class="citation-chip-wrap"><a class="citation-chip" href="https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Ars Technica, “Scientists solve another piece of the puzzling Antikythera mechanism.” https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/ (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ars Technica, “Scientists solve another piece of the puzzling Antikythera mechanism.” https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span>.
 
 What makes the 2021 model different from Wright’s is where the numbers come from. Wright’s planetarium was an engineering demonstration that such a machine could work; the 2021 model derives its ratios from inscribed planetary periods read off the mechanism itself<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: UCL News, &quot;Experts recreate a mechanical Cosmos for the world&#x27;s first computer&quot; (11 March 2021). https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer (accessed 26 December 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UCL News, &quot;Experts recreate a mechanical Cosmos for the world&#x27;s first computer&quot; (11 March 2021). https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 6.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Nature Documentaries, “Virtual Reconstruction of the Antikythera Mechanism – Michael Wright &amp; Mogi Vicentini (2009).” http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/ (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature Documentaries, “Virtual Reconstruction of the Antikythera Mechanism – Michael Wright &amp; Mogi Vicentini (2009).” http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>. What keeps it a model rather than a recovery is that the surviving physical pieces are sparse: the largest fragment, Fragment A, has bearings, pillars and a block. And Fragment D has a disk, a 63-tooth gear and a plate, but the front trains themselves are gone<span class="citation-chip-wrap"><a class="citation-chip" href="https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Ars Technica, “Scientists solve another piece of the puzzling Antikythera mechanism.” https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/ (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ars Technica, “Scientists solve another piece of the puzzling Antikythera mechanism.” https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: UCL News, &quot;Experts recreate a mechanical Cosmos for the world&#x27;s first computer&quot; (11 March 2021). https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer (accessed 26 December 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UCL News, &quot;Experts recreate a mechanical Cosmos for the world&#x27;s first computer&quot; (11 March 2021). https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 6.</span></span></span>.
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-2-dark.svg" | relative_url }}" alt="Front Face Interpretations" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Front Face Interpretations</span></figcaption></figure>
 
 ## Alternative models and critiques {#alternative-models-and-critiques}
 
@@ -752,11 +755,10 @@ The literature includes several kinds of criticism, and they are not all the sam
 
 **On the inscriptions and the star calendar.** The same research tradition has continued to produce new readings—of the parapegma’s astronomical events, of the staging of the cosmos display. And Of the engineering of the reconstruction itself<span class="citation-chip-wrap"><a class="citation-chip" href="https://pos.sissa.it/170/029" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: PoS Proceedings, “Positional Astronomy: The Parapegma of the Antikythera Mechanism.” https://pos.sissa.it/170/029 (accessed December 26, 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">PoS Proceedings, “Positional Astronomy: The Parapegma of the Antikythera Mechanism.” https://pos.sissa.it/170/029 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 12.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://pos.sissa.it/170/018" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: PoS Proceedings, “Building the Cosmos in the Antikythera Mechanism.” https://pos.sissa.it/170/018 (accessed December 26, 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">PoS Proceedings, “Building the Cosmos in the Antikythera Mechanism.” https://pos.sissa.it/170/018 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 10.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://pos.sissa.it/170/034" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: PoS Proceedings, “The Reconstruction of the Antikythera Mechanism (poster).” https://pos.sissa.it/170/034 (accessed December 26, 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">PoS Proceedings, “The Reconstruction of the Antikythera Mechanism (poster).” https://pos.sissa.it/170/034 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 13.</span></span></span>. These are incremental revisions rather than rival machines, and they are where most current disagreement actually lives.
 
-**On the date and place.** Estimates differ because different evidence is being used. An end-of-second-century date and a probable Rhodian origin have been repeated in popular coverage<span class="citation-chip-wrap"><a class="citation-chip" href="https://metro.co.uk/2017/05/17/what-is-the-antikythera-mechanism-where-to-see-the-replica-of-the-worlds-first-computer-6642737/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: Metro, “What is the Antikythera mechanism? Where to see the replica of the ‘world’s first computer’.” https://metro.co.uk/2017/05/17/what-is-the-antikythera-mechanism-where-to-see-the-replica-of-the-worlds-first-computer-6642737/ (accessed December 26, 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Metro, “What is the Antikythera mechanism? Where to see the replica of the ‘world’s first computer’.” https://metro.co.uk/2017/05/17/what-is-the-antikythera-mechanism-where-to-see-the-replica-of-the-worlds-first-computer-6642737/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 9.</span></span></span> A 150–100 BC range is given elsewhere<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 8.</span></span></span> One museum exhibition refers to about 200 BCE<span class="citation-chip-wrap"><a class="citation-chip" href="https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Western Australian Museum, “Reconstructing the Antikythera Mechanism.” https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism (accessed December 26, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Western Australian Museum, “Reconstructing the Antikythera Mechanism.” https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. And the front-cover text has been described as observational astronomy from around 180 BC<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.researchsquare.com/article/rs-10333250/v1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Research Square preprint, “Reconstructing the Antikythera Mechanism’s Front Cover Plate Text and Predicting Planetary Positions and Phases.” https://www.researchsquare.com/article/rs-10333250/v1 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Research Square preprint, “Reconstructing the Antikythera Mechanism’s Front Cover Plate Text and Predicting Planetary Positions and Phases.” https://www.researchsquare.com/article/rs-10333250/v1 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>. A frequently cited hypothesis, set out in the Antikythera Mechanism Research Project, links the device to the Corinthian colonies, possibly Syracuse and the school of Archimedes, though the exact authorship remains unconfirmed<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 8.</span></span></span>.
+**On the date and place.** Estimates differ because different evidence is being used. An end-of-second-century date and a probable Rhodian origin have been repeated in popular coverage<span class="citation-chip-wrap"><a class="citation-chip" href="https://metro.co.uk/2017/05/17/what-is-the-antikythera-mechanism-where-to-see-the-replica-of-the-worlds-first-computer-6642737/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: Metro, “What is the Antikythera mechanism? Where to see the replica of the ‘world’s first computer’.” https://metro.co.uk/2017/05/17/what-is-the-antikythera-mechanism-where-to-see-the-replica-of-the-worlds-first-computer-6642737/ (accessed December 26, 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Metro, “What is the Antikythera mechanism? Where to see the replica of the ‘world’s first computer’.” https://metro.co.uk/2017/05/17/what-is-the-antikythera-mechanism-where-to-see-the-replica-of-the-worlds-first-computer-6642737/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 9.</span></span></span> A 150–100 BC range is given elsewhere<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 8.</span></span></span> One museum exhibition refers to about 200 BCE<span class="citation-chip-wrap"><a class="citation-chip" href="https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Western Australian Museum, “Reconstructing the Antikythera Mechanism.” https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism (accessed December 26, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Western Australian Museum, “Reconstructing the Antikythera Mechanism.” https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. And the front-cover text has been described as observational astronomy from around 180 BC<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.researchsquare.com/article/rs-10333250/v1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Research Square preprint, “Reconstructing the Antikythera Mechanism’s Front Cover Plate Text and Predicting Planetary Positions and Phases.” https://www.researchsquare.com/article/rs-10333250/v1 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Research Square preprint, “Reconstructing the Antikythera Mechanism’s Front Cover Plate Text and Predicting Planetary Positions and Phases.” https://www.researchsquare.com/article/rs-10333250/v1 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>. A frequently cited hypothesis, set out in [the Antikythera Mechanism]({{ 'the-antikythera-mechanism/' | relative_url }}) Research Project, links the device to the Corinthian colonies, possibly Syracuse and the school of Archimedes, though the exact authorship remains unconfirmed<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 8.</span></span></span>.
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-3-dark.svg" | relative_url }}" alt="Mechanism Physical Specifications" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Mechanism Physical Specifications</span></figcaption></figure>
 
 ## Comparing the models {#comparing-the-models}
 
@@ -769,13 +771,20 @@ The literature includes several kinds of criticism, and they are not all the sam
 | Back dials | Calendar | Calendar and eclipse prediction | Metonic, Saros, Games decoded<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.co.uk/programmes/m0024x0g" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: BBC, “In Our Time: The Antikythera Mechanism.” https://www.bbc.co.uk/programmes/m0024x0g (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">BBC, “In Our Time: The Antikythera Mechanism.” https://www.bbc.co.uk/programmes/m0024x0g (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span> | Taken as established, used as constraints |
 | Date | c. 80 BC (title of 1974 monograph) | Working model | Second century BCE | Linked to inscribed planetary cycles |
 
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-3-dark.svg" | relative_url }}" alt="Mechanism Physical Specifications" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Mechanism Physical Specifications</span></figcaption></figure>
+
 ## What is settled and what is not {#what-is-settled-and-what-is-not}
 
 **Settled.** The mechanism is a hand-powered geared astronomical calculator recovered from a first-century BCE shipwreck and held in the National Archaeological Museum in Athens<span class="citation-chip-wrap"><a class="citation-chip" href="https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Ars Technica, “Scientists solve another piece of the puzzling Antikythera mechanism.” https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/ (accessed December 26, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ars Technica, “Scientists solve another piece of the puzzling Antikythera mechanism.” https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 3.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>. It displayed and predicted astronomical cycles, including the Metonic and Saros cycles and the Games cycle, and it modelled the Moon’s irregular motion mechanically<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.co.uk/programmes/m0024x0g" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: BBC, “In Our Time: The Antikythera Mechanism.” https://www.bbc.co.uk/programmes/m0024x0g (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">BBC, “In Our Time: The Antikythera Mechanism.” https://www.bbc.co.uk/programmes/m0024x0g (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>. The 2005 imaging campaign was the turning point in understanding it<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>. It is the only device of its kind to survive from the period, in part because bronze objects were so often melted down<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.co.uk/programmes/m0024x0g" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: BBC, “In Our Time: The Antikythera Mechanism.” https://www.bbc.co.uk/programmes/m0024x0g (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">BBC, “In Our Time: The Antikythera Mechanism.” https://www.bbc.co.uk/programmes/m0024x0g (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>.
 
 **Not settled.** The planetary mechanism. The 2021 model is the most detailed proposal and the only one that claims to derive its ratios from the inscribed cycles, but it competes with readings in which the planetary information was textual rather than mechanical<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.researchsquare.com/article/rs-10333250/v1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Research Square preprint, “Reconstructing the Antikythera Mechanism’s Front Cover Plate Text and Predicting Planetary Positions and Phases.” https://www.researchsquare.com/article/rs-10333250/v1 (accessed December 26, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Research Square preprint, “Reconstructing the Antikythera Mechanism’s Front Cover Plate Text and Predicting Planetary Positions and Phases.” https://www.researchsquare.com/article/rs-10333250/v1 (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>. The total gear count is model-dependent, ranging from 35 for the CT-based machine to an estimated 69 for the fullest reconstructions<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591 (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Western Australian Museum, “Reconstructing the Antikythera Mechanism.” https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism (accessed December 26, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Western Australian Museum, “Reconstructing the Antikythera Mechanism.” https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. The date and place of manufacture remain open, with plausible arguments clustering in the late second and early first centuries BCE<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 8.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Western Australian Museum, “Reconstructing the Antikythera Mechanism.” https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism (accessed December 26, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Western Australian Museum, “Reconstructing the Antikythera Mechanism.” https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. And the authorship is unknown, with Syracuse and Archimedes a hypothesis rather than a finding<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Intellectual Background of the Antikythera Mechanism, in The Construction of Time in Antiquity, Cambridge University Press (2017). https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 8.</span></span></span>.
 
-For readers who want to weigh these models themselves, the companion pages on the Sun, Moon and planets and on [the 2005 CT scans]({{ 'the-2005-ct-scans-how-x-ray-imaging/' | relative_url }}) carry the detail behind this comparison. The [primary sources]({{ 'primary-sources-the-antikythera/' | relative_url }}) page points to the papers and inscriptions, the glossary handles terms such as pin-and-slot, spiral dial and marker bead, and the self-test checks that you can keep what the fragments show apart from what a model needs.
+For readers who want to weigh these models themselves, the companion pages on the Sun, Moon and planets and on [the 2005 CT scans]({{ 'the-2005-ct-scans-how-x-ray-imaging/' | relative_url }}) carry the detail behind this comparison. The [primary sources]({{ 'primary-sources-inscriptions-papers/' | relative_url }}) page points to the papers and inscriptions, the glossary handles terms such as pin-and-slot, spiral dial and marker bead, and the self-test checks that you can keep what the fragments show apart from what a model needs.
+
+
+
 
 ## Endnotes {#endnotes}
 

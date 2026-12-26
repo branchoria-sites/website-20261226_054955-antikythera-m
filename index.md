@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator"
-page_heading_title: "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator"
-heading_title: "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator"
+title: "The Antikythera Mechanism: an evidence led guide"
+page_heading_title: "The Antikythera Mechanism: an evidence led guide"
+heading_title: "The Antikythera Mechanism: an evidence led guide"
 permalink: /
 home: true
-last_modified_at: "2026-12-26 06:54:52"
+last_modified_at: "2026-12-26 08:46:10"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -370,10 +370,10 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-3acb550e13.jpg
-  preview_image: /assets/images/social-preview-social-3acb550e13.jpg
-image: /assets/images/social-preview-social-3acb550e13.jpg
-social_image_alt: 'Preview card for "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator", with the article title in The Antikythera Mechanism branding.'
+  og_image: /assets/images/social-preview-social-88d65364ed.jpg
+  preview_image: /assets/images/social-preview-social-88d65364ed.jpg
+image: /assets/images/social-preview-social-88d65364ed.jpg
+social_image_alt: 'Preview card for "The Antikythera Mechanism: an evidence led guide", with the article title in The Antikythera Mechanism branding.'
 social_card_layout: image
 site_identity:
   version: 1
@@ -385,7 +385,7 @@ site_identity:
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-index" data-home-public-intro>
 <div class="home-structure-intro-copy">
 <p class="home-structure-intro-kicker">Course</p>
-<h1 class="home-structure-intro-title">The Antikythera Mechanism: The Ancient Greek Astronomical Calculator</h1>
+<h1 class="home-structure-intro-title">The Antikythera Mechanism: an evidence led guide</h1>
 <p class="home-structure-intro-summary">A free, evidence-led educational guide to the Antikythera mechanism: the 1901 shipwreck discovery, the fragments...</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
 <a class="home-structure-action home-structure-action-primary" href="{{ '/the-antikythera-mechanism/' | relative_url }}">Start here</a>
@@ -394,10 +394,10 @@ site_identity:
 </div>
 <nav class="home-structure-start-links" aria-label="Recommended starts">
 <span class="home-structure-start-label">Recommended starts</span>
+<a class="home-structure-start-link" href="{{ 'further-reading-books-papers/' | relative_url }}"><span>Further reading: books, papers and websites</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'hellenistic-astronomy-and-technology/' | relative_url }}"><span>Hellenistic astronomy and technology</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'how-the-antikythera-mechanism-was-found/' | relative_url }}"><span>How the Antikythera mechanism was found in 1901</span><small>1 page</small></a>
 <a class="home-structure-start-link" href="{{ 'reconstructions-compared/' | relative_url }}"><span>Reconstructions compared</span><small>1 page</small></a>
-<a class="home-structure-start-link" href="{{ 'glossary-antikythera-mechanism-terms/' | relative_url }}"><span>Glossary: Antikythera mechanism terms, gears and astronomy</span><small>1 page</small></a>
-<a class="home-structure-start-link" href="{{ 'the-2005-ct-scans-how-x-ray-imaging/' | relative_url }}"><span>The 2005 CT scans: how X ray imaging revealed the hidden gears</span><small>1 page</small></a>
-<a class="home-structure-start-link" href="{{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}"><span>The gear train in numbers: tooth counts, ratios and a data chart</span><small>1 page</small></a>
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
@@ -440,7 +440,7 @@ site_identity:
 </figure>
 <div class="ed-home-card-body">
 <p class="ed-home-step-meta"><span class="ed-home-step-role">Lesson</span></p>
-<h3 class="ed-home-card-title"><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}">How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers</a></h3>
+<h3 class="ed-home-card-title"><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}">How the Antikythera mechanism was found in 1901</a></h3>
 <p class="ed-home-card-summary">An explainer page on the discovery of the Antikythera mechanism: the Antikythera wreck between Crete and the Peloponnese, the Symian sponge divers who found it in 1900-1901, the recovery of the mechanism, its recognition as a geared…</p>
 </div>
 </article>
@@ -452,7 +452,7 @@ site_identity:
 </figure>
 <div class="ed-home-card-body">
 <p class="ed-home-step-meta"><span class="ed-home-step-role">Check your understanding</span></p>
-<h3 class="ed-home-card-title"><a href="{{ '/check-your-understanding/' | relative_url }}">Check your understanding: Antikythera mechanism self test with explained answers</a></h3>
+<h3 class="ed-home-card-title"><a href="{{ '/check-your-understanding-antikythera/' | relative_url }}">Check your understanding: Antikythera mechanism self test</a></h3>
 <p class="ed-home-card-summary">A retrieval-practice self-test on the Antikythera mechanism with at least 12 questions and explained answers, covering the discovery, the fragments and inscriptions, the gearing and dials, the sun, moon and planets, the 2005 CT scans…</p>
 </div>
 </article>
@@ -476,7 +476,7 @@ site_identity:
 </figure>
 <div class="ed-home-card-body">
 <p class="ed-home-step-meta"><span class="ed-home-step-role">Further reading</span></p>
-<h3 class="ed-home-card-title"><a href="{{ '/further-reading-books-papers/' | relative_url }}">Further reading: books, papers and websites on the Antikythera mechanism</a></h3>
+<h3 class="ed-home-card-title"><a href="{{ '/further-reading-books-papers/' | relative_url }}">Further reading: books, papers and websites</a></h3>
 <p class="ed-home-card-summary">A curated further-reading list for the Antikythera mechanism: the core scientific papers, books, museum and project websites, documentaries and talks, and resources for students and teachers.</p>
 </div>
 </article>
@@ -501,7 +501,7 @@ site_identity:
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">The Antikythera Mechanism</span>
-<span class="ct-node-title-full">The Antikythera Mechanism: The Ancient Greek Astronomical Calculator</span>
+<span class="ct-node-title-full">The Antikythera Mechanism: an evidence led guide</span>
 <span class="ct-node-summary">The single most important thing to understand about the Antikythera mechanism is that it is not a myth, a clockwork toy or an isolated freak. It is a surviving bronze geared calculator from the Hellenistic world that modelled the Sun, Moon and planets, tracked several calendars and predicted eclipses.</span>
 </span>
 </a>
@@ -516,18 +516,18 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-self-test-e87b9e" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'check-your-understanding/' | relative_url }}" title="Check your understanding: Antikythera mechanism self test with explained answers | The Antikythera Mechanism">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'check-your-understanding-antikythera/' | relative_url }}" title="Check your understanding: Antikythera mechanism self test | The Antikythera Mechanism">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">Check your understanding</span>
-<span class="ct-node-title-full">Check your understanding: Antikythera mechanism self test with explained answers</span>
+<span class="ct-node-label">Check your understanding: Antikythera mechanism...</span>
+<span class="ct-node-title-full">Check your understanding: Antikythera mechanism self test</span>
 <span class="ct-node-summary">A retrieval-practice self-test on the Antikythera mechanism with at least 12 questions and explained answers, covering the discovery, the fragments...</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'check-your-understanding/' | relative_url }}" title="Check your understanding: Antikythera mechanism self test with explained answers | The Antikythera Mechanism" aria-label="See everything in Check your understanding">See everything in Check your understanding</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'check-your-understanding-antikythera/' | relative_url }}" title="Check your understanding: Antikythera mechanism self test | The Antikythera Mechanism" aria-label="See everything in Check your understanding: Antikythera mechanism self test">See everything in Check your understanding…</a>
 </div>
 </div>
 </div>
@@ -536,18 +536,17 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-further-reading-e99a0a" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'further-reading-books-papers/' | relative_url }}" title="Further reading: books, papers and websites on the Antikythera mechanism">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'further-reading-books-papers/' | relative_url }}" title="Further reading: books, papers and websites | The Antikythera Mechanism">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">Further reading: books, papers and websites on...</span>
-<span class="ct-node-title-full">Further reading: books, papers and websites on the Antikythera mechanism</span>
+<span class="ct-node-label">Further reading: books, papers and websites</span>
 <span class="ct-node-summary">A curated further-reading list for the Antikythera mechanism: the core scientific papers, books, museum and project websites, documentaries...</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'further-reading-books-papers/' | relative_url }}" title="Further reading: books, papers and websites on the Antikythera mechanism" aria-label="See everything in Further reading: books, papers and websites on the Antikythera mechanism">See everything in Further reading: books…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'further-reading-books-papers/' | relative_url }}" title="Further reading: books, papers and websites | The Antikythera Mechanism" aria-label="See everything in Further reading: books, papers and websites">See everything in Further reading: books…</a>
 </div>
 </div>
 </div>
@@ -576,18 +575,18 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-hellenistic-astronomy-and-technolo-964745" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'hellenistic-astronomy-and-technology/' | relative_url }}" title="What the Antikythera mechanism tells Us about Hellenistic astronomy and technology">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'hellenistic-astronomy-and-technology/' | relative_url }}" title="The mechanism in Hellenistic astronomy and technology | The Antikythera Mechanism">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Hellenistic astronomy and technology</span>
-<span class="ct-node-title-full">What the Antikythera mechanism tells Us about Hellenistic astronomy and technology</span>
+<span class="ct-node-title-full">The mechanism in Hellenistic astronomy and technology</span>
 <span class="ct-node-summary">An explainer page on the wider significance of the Antikythera mechanism for Hellenistic astronomy and technology: the astronomical knowledge it...</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'hellenistic-astronomy-and-technology/' | relative_url }}" title="What the Antikythera mechanism tells Us about Hellenistic astronomy and technology" aria-label="See everything in Hellenistic astronomy and technology">See everything in Hellenistic astronomy…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'hellenistic-astronomy-and-technology/' | relative_url }}" title="The mechanism in Hellenistic astronomy and technology | The Antikythera Mechanism" aria-label="See everything in Hellenistic astronomy and technology">See everything in Hellenistic astronomy…</a>
 </div>
 </div>
 </div>
@@ -596,18 +595,18 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-how-it-was-found-325f29" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'how-the-antikythera-mechanism-was-found/' | relative_url }}" title="How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'how-the-antikythera-mechanism-was-found/' | relative_url }}" title="How the Antikythera mechanism was found in 1901">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">How the Antikythera mechanism was found</span>
-<span class="ct-node-title-full">How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers</span>
+<span class="ct-node-label">How the Antikythera mechanism was...</span>
+<span class="ct-node-title-full">How the Antikythera mechanism was found in 1901</span>
 <span class="ct-node-summary">An explainer page on the discovery of the Antikythera mechanism: the Antikythera wreck between Crete and the Peloponnese, the Symian sponge divers...</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'how-the-antikythera-mechanism-was-found/' | relative_url }}" title="How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers" aria-label="See everything in How the Antikythera mechanism was found">See everything in How the Antikythera…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'how-the-antikythera-mechanism-was-found/' | relative_url }}" title="How the Antikythera mechanism was found in 1901" aria-label="See everything in How the Antikythera mechanism was found in 1901">See everything in How the Antikythera…</a>
 </div>
 </div>
 </div>
@@ -616,18 +615,18 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-primary-sources-4ab073" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'primary-sources-the-antikythera/' | relative_url }}" title="Primary sources: the Antikythera mechanism&#x27;s inscriptions, papers and museum records">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'primary-sources-inscriptions-papers/' | relative_url }}" title="Primary sources: inscriptions, papers and museum records | The Antikythera Mechanism">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">Primary sources</span>
-<span class="ct-node-title-full">Primary sources: the Antikythera mechanism&#x27;s inscriptions, papers and museum records</span>
+<span class="ct-node-label">Primary sources: inscriptions, papers and museum...</span>
+<span class="ct-node-title-full">Primary sources: inscriptions, papers and museum records</span>
 <span class="ct-node-summary">A guide to the primary sources for the Antikythera mechanism: the mechanism&#x27;s own inscriptions, the museum and excavation records, the 2006...</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'primary-sources-the-antikythera/' | relative_url }}" title="Primary sources: the Antikythera mechanism&#x27;s inscriptions, papers and museum records" aria-label="See everything in Primary sources">See everything in Primary sources</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'primary-sources-inscriptions-papers/' | relative_url }}" title="Primary sources: inscriptions, papers and museum records | The Antikythera Mechanism" aria-label="See everything in Primary sources: inscriptions, papers and museum records">See everything in Primary sources…</a>
 </div>
 </div>
 </div>
@@ -636,18 +635,18 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-reconstructions-and-debates-3e9b83" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'reconstructions-compared/' | relative_url }}" title="Reconstructing the Antikythera mechanism: competing models compared">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'reconstructions-compared/' | relative_url }}" title="Reconstructing the Antikythera mechanism: models compared">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Reconstructions compared</span>
-<span class="ct-node-title-full">Reconstructing the Antikythera mechanism: competing models compared</span>
+<span class="ct-node-title-full">Reconstructing the Antikythera mechanism: models compared</span>
 <span class="ct-node-summary">A comparison page on the competing reconstructions of the Antikythera mechanism: Price, Wright, Freeth et al.</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'reconstructions-compared/' | relative_url }}" title="Reconstructing the Antikythera mechanism: competing models compared" aria-label="See everything in Reconstructions compared">See everything in Reconstructions compared</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'reconstructions-compared/' | relative_url }}" title="Reconstructing the Antikythera mechanism: models compared" aria-label="See everything in Reconstructions compared">See everything in Reconstructions compared</a>
 </div>
 </div>
 </div>
@@ -656,18 +655,18 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-sun-moon-and-planets-ae4859" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-sun-moon-and-planets-epicyclic/' | relative_url }}" title="The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction | The Antikythera Mechanism">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-sun-moon-and-planets-epicyclic/' | relative_url }}" title="The sun, moon and planets: epicyclic gearing and the 2021 model | The Antikythera Mechanism">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Sun, moon and planets</span>
-<span class="ct-node-title-full">The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction</span>
+<span class="ct-node-title-full">The sun, moon and planets: epicyclic gearing and the 2021 model</span>
 <span class="ct-node-summary">An explainer page on how the Antikythera mechanism modelled the sun, moon and the five planets: the front display, the sun and moon pointers...</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'the-sun-moon-and-planets-epicyclic/' | relative_url }}" title="The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction | The Antikythera Mechanism" aria-label="See everything in Sun, moon and planets">See everything in Sun, moon and planets</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'the-sun-moon-and-planets-epicyclic/' | relative_url }}" title="The sun, moon and planets: epicyclic gearing and the 2021 model | The Antikythera Mechanism" aria-label="See everything in Sun, moon and planets">See everything in Sun, moon and planets</a>
 </div>
 </div>
 </div>
@@ -696,18 +695,17 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-fragments-and-inscriptions-354126" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-fragments-and-inscriptions/' | relative_url }}" title="The fragments and inscriptions: what survives of the Antikythera mechanism">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-fragments-and-inscriptions/' | relative_url }}" title="The fragments and inscriptions: what survives | The Antikythera Mechanism">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">The fragments and inscriptions</span>
-<span class="ct-node-title-full">The fragments and inscriptions: what survives of the Antikythera mechanism</span>
+<span class="ct-node-label">The fragments and inscriptions: what survives</span>
 <span class="ct-node-summary">An explainer page on the surviving fragments of the Antikythera mechanism and the inscriptions they carry: the 82 fragments, the large and small...</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'the-fragments-and-inscriptions/' | relative_url }}" title="The fragments and inscriptions: what survives of the Antikythera mechanism" aria-label="See everything in The fragments and inscriptions">See everything in The fragments and inscriptions</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'the-fragments-and-inscriptions/' | relative_url }}" title="The fragments and inscriptions: what survives | The Antikythera Mechanism" aria-label="See everything in The fragments and inscriptions: what survives">See everything in The fragments…</a>
 </div>
 </div>
 </div>
@@ -716,18 +714,17 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-gear-train-in-numbers-dbb4cc" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}" title="The gear train in numbers: tooth counts, ratios and a data chart | The Antikythera Mechanism">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}" title="The gear train in numbers: tooth counts and ratios | The Antikythera Mechanism">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">The gear train in numbers: tooth counts, ratios...</span>
-<span class="ct-node-title-full">The gear train in numbers: tooth counts, ratios and a data chart</span>
+<span class="ct-node-label">The gear train in numbers: tooth counts and ratios</span>
 <span class="ct-node-summary">A data-rich explainer page on the Antikythera gear train: the confirmed gear tooth counts, the ratios they produce, a data table and a chart...</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}" title="The gear train in numbers: tooth counts, ratios and a data chart | The Antikythera Mechanism" aria-label="See everything in The gear train in numbers: tooth counts, ratios and a data chart">See everything in The gear train in numbers…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}" title="The gear train in numbers: tooth counts and ratios | The Antikythera Mechanism" aria-label="See everything in The gear train in numbers: tooth counts and ratios">See everything in The gear train in numbers…</a>
 </div>
 </div>
 </div>
@@ -736,18 +733,17 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-gearing-and-dials-d96672" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-gearing-and-dials-metonic-saros/' | relative_url }}" title="The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles | The Antikythera Mechanism">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-gearing-and-dials-metonic-saros/' | relative_url }}" title="The gearing and dials: Metonic, Saros and Olympiad | The Antikythera Mechanism">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">The gearing and dials: Metonic, Saros, Callippic...</span>
-<span class="ct-node-title-full">The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles</span>
+<span class="ct-node-label">The gearing and dials: Metonic, Saros and Olympiad</span>
 <span class="ct-node-summary">An explainer page on the Antikythera mechanism&#x27;s gearing and dials: the main drive wheel, the Metonic calendar, the Saros eclipse cycle...</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'the-gearing-and-dials-metonic-saros/' | relative_url }}" title="The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles | The Antikythera Mechanism" aria-label="See everything in The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles">See everything in The gearing and dials…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'the-gearing-and-dials-metonic-saros/' | relative_url }}" title="The gearing and dials: Metonic, Saros and Olympiad | The Antikythera Mechanism" aria-label="See everything in The gearing and dials: Metonic, Saros and Olympiad">See everything in The gearing and dials…</a>
 </div>
 </div>
 </div>
@@ -756,18 +752,18 @@ site_identity:
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-antikythera-mechanism-what-the-7dc9c0-timeline-16c004" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'timeline-the-antikythera-mechanism/' | relative_url }}" title="Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'timeline-the-antikythera-mechanism/' | relative_url }}" title="Timeline: the Antikythera mechanism from antiquity to 2021">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">Timeline</span>
-<span class="ct-node-title-full">Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction</span>
+<span class="ct-node-label">Timeline: the Antikythera mechanism...</span>
+<span class="ct-node-title-full">Timeline: the Antikythera mechanism from antiquity to 2021</span>
 <span class="ct-node-summary">A dated chronology of the Antikythera mechanism from its construction in antiquity through the shipwreck, the 1901 discovery, the early studies,...</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'timeline-the-antikythera-mechanism/' | relative_url }}" title="Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction" aria-label="See everything in Timeline">See everything in Timeline</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'timeline-the-antikythera-mechanism/' | relative_url }}" title="Timeline: the Antikythera mechanism from antiquity to 2021" aria-label="See everything in Timeline: the Antikythera mechanism from antiquity to 2021">See everything in Timeline: the Antikythera…</a>
 </div>
 </div>
 </div>
@@ -775,7 +771,7 @@ site_identity:
 </div>
 </div>
 </div>
-<script type="application/json" data-home-vertical-data>{"mode": "cluster-diagram", "nodes": [{"id": "node-the-antikythera-mechanism-what-the-7dc9c0", "kind": "root", "depth": 0, "level": 1, "basename": "the_Antikythera_mechanism_what_the_7dc9c0", "label": "The Antikythera Mechanism", "display_label": "The Antikythera Mechanism", "full_label": "The Antikythera Mechanism", "catchy_title": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator", "url": "{{ 'the-antikythera-mechanism/' | relative_url }}", "parent_id": "", "count": 14, "semantic_level": "root", "child_total": 13, "level_label": "Overview", "summary": "The single most important thing to understand about the Antikythera mechanism is that it is not a myth, a clockwork toy or an isolated freak. It is a surviving bronze geared calculator from the Hellenistic world that modelled the Sun, Moon", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The Antikythera Mechanism"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-self-test-e87b9e", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e", "label": "Check your understanding", "display_label": "Check your understanding", "full_label": "Check your understanding: Antikythera mechanism self test with explained answers | The Antikythera Mechanism", "catchy_title": "Check your understanding: Antikythera mechanism self test with explained answers", "url": "{{ 'check-your-understanding/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "A retrieval-practice self-test on the Antikythera mechanism with at least 12 questions and explained answers, covering the discovery, the fragments...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Check your understanding"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-further-reading-e99a0a", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a", "label": "Further reading: books, papers and websites on...", "display_label": "Further reading: books, papers and websites on...", "full_label": "Further reading: books, papers and websites on the Antikythera mechanism", "catchy_title": "Further reading: books, papers and websites on the Antikythera mechanism", "url": "{{ 'further-reading-books-papers/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "A curated further-reading list for the Antikythera mechanism: the core scientific papers, books, museum and project websites, documentaries...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Further reading: books…", "cta_aria": "See everything in Further reading: books, papers and websites on the Antikythera mechanism"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-glossary-407257", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257", "label": "Glossary: Antikythera mechanism terms, gears...", "display_label": "Glossary: Antikythera mechanism terms, gears...", "full_label": "Glossary: Antikythera mechanism terms, gears and astronomy | The Antikythera Mechanism", "catchy_title": "Glossary: Antikythera mechanism terms, gears and astronomy", "url": "{{ 'glossary-antikythera-mechanism-terms/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "A glossary of the key terms needed to understand the Antikythera mechanism: gears and mechanics, calendars and cycles, astronomy, and archaeology...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Glossary: Antikythera…", "cta_aria": "See everything in Glossary: Antikythera mechanism terms, gears and astronomy"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-hellenistic-astronomy-and-technolo-964745", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745", "label": "Hellenistic astronomy and technology", "display_label": "Hellenistic astronomy and technology", "full_label": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology", "catchy_title": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology", "url": "{{ 'hellenistic-astronomy-and-technology/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "An explainer page on the wider significance of the Antikythera mechanism for Hellenistic astronomy and technology: the astronomical knowledge it...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Hellenistic astronomy…", "cta_aria": "See everything in Hellenistic astronomy and technology"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-how-it-was-found-325f29", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29", "label": "How the Antikythera mechanism was found", "display_label": "How the Antikythera mechanism was found", "full_label": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers", "catchy_title": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers", "url": "{{ 'how-the-antikythera-mechanism-was-found/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "An explainer page on the discovery of the Antikythera mechanism: the Antikythera wreck between Crete and the Peloponnese, the Symian sponge divers...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in How the Antikythera…", "cta_aria": "See everything in How the Antikythera mechanism was found"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-primary-sources-4ab073", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073", "label": "Primary sources", "display_label": "Primary sources", "full_label": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records", "catchy_title": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records", "url": "{{ 'primary-sources-the-antikythera/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "A guide to the primary sources for the Antikythera mechanism: the mechanism's own inscriptions, the museum and excavation records, the 2006...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Primary sources"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-reconstructions-and-debates-3e9b83", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83", "label": "Reconstructions compared", "display_label": "Reconstructions compared", "full_label": "Reconstructing the Antikythera mechanism: competing models compared", "catchy_title": "Reconstructing the Antikythera mechanism: competing models compared", "url": "{{ 'reconstructions-compared/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 6, "summary": "A comparison page on the competing reconstructions of the Antikythera mechanism: Price, Wright, Freeth et al.", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Reconstructions compared"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-sun-moon-and-planets-ae4859", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859", "label": "Sun, moon and planets", "display_label": "Sun, moon and planets", "full_label": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction | The Antikythera Mechanism", "catchy_title": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction", "url": "{{ 'the-sun-moon-and-planets-epicyclic/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 7, "summary": "An explainer page on how the Antikythera mechanism modelled the sun, moon and the five planets: the front display, the sun and moon pointers...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Sun, moon and planets"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-ct-scans-2005-4af8f7", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7", "label": "The 2005 CT scans", "display_label": "The 2005 CT scans", "full_label": "The 2005 CT scans: how X ray imaging revealed the hidden gears | The Antikythera Mechanism", "catchy_title": "The 2005 CT scans: how X ray imaging revealed the hidden gears", "url": "{{ 'the-2005-ct-scans-how-x-ray-imaging/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 8, "summary": "An explainer page on the 2005 X-ray CT scans of the Antikythera mechanism and later imaging: the X-Tek Blade scanner, the PTM inscription imaging,...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The 2005 CT scans"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-fragments-and-inscriptions-354126", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126", "label": "The fragments and inscriptions", "display_label": "The fragments and inscriptions", "full_label": "The fragments and inscriptions: what survives of the Antikythera mechanism", "catchy_title": "The fragments and inscriptions: what survives of the Antikythera mechanism", "url": "{{ 'the-fragments-and-inscriptions/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 9, "summary": "An explainer page on the surviving fragments of the Antikythera mechanism and the inscriptions they carry: the 82 fragments, the large and small...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The fragments and inscriptions"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-gear-train-in-numbers-dbb4cc", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc", "label": "The gear train in numbers: tooth counts, ratios...", "display_label": "The gear train in numbers: tooth counts, ratios...", "full_label": "The gear train in numbers: tooth counts, ratios and a data chart | The Antikythera Mechanism", "catchy_title": "The gear train in numbers: tooth counts, ratios and a data chart", "url": "{{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 10, "summary": "A data-rich explainer page on the Antikythera gear train: the confirmed gear tooth counts, the ratios they produce, a data table and a chart...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The gear train in numbers…", "cta_aria": "See everything in The gear train in numbers: tooth counts, ratios and a data chart"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-gearing-and-dials-d96672", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672", "label": "The gearing and dials: Metonic, Saros, Callippic...", "display_label": "The gearing and dials: Metonic, Saros, Callippic...", "full_label": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles | The Antikythera Mechanism", "catchy_title": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles", "url": "{{ 'the-gearing-and-dials-metonic-saros/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 11, "summary": "An explainer page on the Antikythera mechanism's gearing and dials: the main drive wheel, the Metonic calendar, the Saros eclipse cycle...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The gearing and dials…", "cta_aria": "See everything in The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-timeline-16c004", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004", "label": "Timeline", "display_label": "Timeline", "full_label": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction", "catchy_title": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction", "url": "{{ 'timeline-the-antikythera-mechanism/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 12, "summary": "A dated chronology of the Antikythera mechanism from its construction in antiquity through the shipwreck, the 1901 discovery, the early studies,...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Timeline"}]}</script>
+<script type="application/json" data-home-vertical-data>{"mode": "cluster-diagram", "nodes": [{"id": "node-the-antikythera-mechanism-what-the-7dc9c0", "kind": "root", "depth": 0, "level": 1, "basename": "the_Antikythera_mechanism_what_the_7dc9c0", "label": "The Antikythera Mechanism", "display_label": "The Antikythera Mechanism", "full_label": "The Antikythera Mechanism", "catchy_title": "The Antikythera Mechanism: an evidence led guide", "url": "{{ 'the-antikythera-mechanism/' | relative_url }}", "parent_id": "", "count": 14, "semantic_level": "root", "child_total": 13, "level_label": "Overview", "summary": "The single most important thing to understand about the Antikythera mechanism is that it is not a myth, a clockwork toy or an isolated freak. It is a surviving bronze geared calculator from the Hellenistic world that modelled the Sun, Moon", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The Antikythera Mechanism"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-self-test-e87b9e", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e", "label": "Check your understanding: Antikythera mechanism...", "display_label": "Check your understanding: Antikythera mechanism...", "full_label": "Check your understanding: Antikythera mechanism self test | The Antikythera Mechanism", "catchy_title": "Check your understanding: Antikythera mechanism self test", "url": "{{ 'check-your-understanding-antikythera/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "A retrieval-practice self-test on the Antikythera mechanism with at least 12 questions and explained answers, covering the discovery, the fragments...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Check your understanding…", "cta_aria": "See everything in Check your understanding: Antikythera mechanism self test"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-further-reading-e99a0a", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a", "label": "Further reading: books, papers and websites", "display_label": "Further reading: books, papers and websites", "full_label": "Further reading: books, papers and websites | The Antikythera Mechanism", "catchy_title": "Further reading: books, papers and websites", "url": "{{ 'further-reading-books-papers/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "A curated further-reading list for the Antikythera mechanism: the core scientific papers, books, museum and project websites, documentaries...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Further reading: books…", "cta_aria": "See everything in Further reading: books, papers and websites"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-glossary-407257", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257", "label": "Glossary: Antikythera mechanism terms, gears...", "display_label": "Glossary: Antikythera mechanism terms, gears...", "full_label": "Glossary: Antikythera mechanism terms, gears and astronomy | The Antikythera Mechanism", "catchy_title": "Glossary: Antikythera mechanism terms, gears and astronomy", "url": "{{ 'glossary-antikythera-mechanism-terms/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "A glossary of the key terms needed to understand the Antikythera mechanism: gears and mechanics, calendars and cycles, astronomy, and archaeology...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Glossary: Antikythera…", "cta_aria": "See everything in Glossary: Antikythera mechanism terms, gears and astronomy"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-hellenistic-astronomy-and-technolo-964745", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745", "label": "Hellenistic astronomy and technology", "display_label": "Hellenistic astronomy and technology", "full_label": "The mechanism in Hellenistic astronomy and technology | The Antikythera Mechanism", "catchy_title": "The mechanism in Hellenistic astronomy and technology", "url": "{{ 'hellenistic-astronomy-and-technology/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "An explainer page on the wider significance of the Antikythera mechanism for Hellenistic astronomy and technology: the astronomical knowledge it...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Hellenistic astronomy…", "cta_aria": "See everything in Hellenistic astronomy and technology"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-how-it-was-found-325f29", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29", "label": "How the Antikythera mechanism was...", "display_label": "How the Antikythera mechanism was...", "full_label": "How the Antikythera mechanism was found in 1901", "catchy_title": "How the Antikythera mechanism was found in 1901", "url": "{{ 'how-the-antikythera-mechanism-was-found/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "An explainer page on the discovery of the Antikythera mechanism: the Antikythera wreck between Crete and the Peloponnese, the Symian sponge divers...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in How the Antikythera…", "cta_aria": "See everything in How the Antikythera mechanism was found in 1901"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-primary-sources-4ab073", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073", "label": "Primary sources: inscriptions, papers and museum...", "display_label": "Primary sources: inscriptions, papers and museum...", "full_label": "Primary sources: inscriptions, papers and museum records | The Antikythera Mechanism", "catchy_title": "Primary sources: inscriptions, papers and museum records", "url": "{{ 'primary-sources-inscriptions-papers/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "A guide to the primary sources for the Antikythera mechanism: the mechanism's own inscriptions, the museum and excavation records, the 2006...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Primary sources…", "cta_aria": "See everything in Primary sources: inscriptions, papers and museum records"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-reconstructions-and-debates-3e9b83", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83", "label": "Reconstructions compared", "display_label": "Reconstructions compared", "full_label": "Reconstructing the Antikythera mechanism: models compared", "catchy_title": "Reconstructing the Antikythera mechanism: models compared", "url": "{{ 'reconstructions-compared/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 6, "summary": "A comparison page on the competing reconstructions of the Antikythera mechanism: Price, Wright, Freeth et al.", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Reconstructions compared"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-sun-moon-and-planets-ae4859", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859", "label": "Sun, moon and planets", "display_label": "Sun, moon and planets", "full_label": "The sun, moon and planets: epicyclic gearing and the 2021 model | The Antikythera Mechanism", "catchy_title": "The sun, moon and planets: epicyclic gearing and the 2021 model", "url": "{{ 'the-sun-moon-and-planets-epicyclic/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 7, "summary": "An explainer page on how the Antikythera mechanism modelled the sun, moon and the five planets: the front display, the sun and moon pointers...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Sun, moon and planets"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-ct-scans-2005-4af8f7", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7", "label": "The 2005 CT scans", "display_label": "The 2005 CT scans", "full_label": "The 2005 CT scans: how X ray imaging revealed the hidden gears | The Antikythera Mechanism", "catchy_title": "The 2005 CT scans: how X ray imaging revealed the hidden gears", "url": "{{ 'the-2005-ct-scans-how-x-ray-imaging/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 8, "summary": "An explainer page on the 2005 X-ray CT scans of the Antikythera mechanism and later imaging: the X-Tek Blade scanner, the PTM inscription imaging,...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The 2005 CT scans"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-fragments-and-inscriptions-354126", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126", "label": "The fragments and inscriptions: what survives", "display_label": "The fragments and inscriptions: what survives", "full_label": "The fragments and inscriptions: what survives | The Antikythera Mechanism", "catchy_title": "The fragments and inscriptions: what survives", "url": "{{ 'the-fragments-and-inscriptions/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 9, "summary": "An explainer page on the surviving fragments of the Antikythera mechanism and the inscriptions they carry: the 82 fragments, the large and small...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The fragments…", "cta_aria": "See everything in The fragments and inscriptions: what survives"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-gear-train-in-numbers-dbb4cc", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc", "label": "The gear train in numbers: tooth counts and ratios", "display_label": "The gear train in numbers: tooth counts and ratios", "full_label": "The gear train in numbers: tooth counts and ratios | The Antikythera Mechanism", "catchy_title": "The gear train in numbers: tooth counts and ratios", "url": "{{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 10, "summary": "A data-rich explainer page on the Antikythera gear train: the confirmed gear tooth counts, the ratios they produce, a data table and a chart...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The gear train in numbers…", "cta_aria": "See everything in The gear train in numbers: tooth counts and ratios"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-gearing-and-dials-d96672", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672", "label": "The gearing and dials: Metonic, Saros and Olympiad", "display_label": "The gearing and dials: Metonic, Saros and Olympiad", "full_label": "The gearing and dials: Metonic, Saros and Olympiad | The Antikythera Mechanism", "catchy_title": "The gearing and dials: Metonic, Saros and Olympiad", "url": "{{ 'the-gearing-and-dials-metonic-saros/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 11, "summary": "An explainer page on the Antikythera mechanism's gearing and dials: the main drive wheel, the Metonic calendar, the Saros eclipse cycle...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The gearing and dials…", "cta_aria": "See everything in The gearing and dials: Metonic, Saros and Olympiad"}, {"id": "node-the-antikythera-mechanism-what-the-7dc9c0-timeline-16c004", "kind": "branch", "depth": 1, "level": 2, "basename": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004", "label": "Timeline: the Antikythera mechanism...", "display_label": "Timeline: the Antikythera mechanism...", "full_label": "Timeline: the Antikythera mechanism from antiquity to 2021", "catchy_title": "Timeline: the Antikythera mechanism from antiquity to 2021", "url": "{{ 'timeline-the-antikythera-mechanism/' | relative_url }}", "parent_id": "node-the-antikythera-mechanism-what-the-7dc9c0", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 12, "summary": "A dated chronology of the Antikythera mechanism from its construction in antiquity through the shipwreck, the 1901 discovery, the early studies,...", "image": "{{ 'assets/images/the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Timeline: the Antikythera…", "cta_aria": "See everything in Timeline: the Antikythera mechanism from antiquity to 2021"}]}</script>
 </section>
 </section>
 <div class="home-adaptive-utility home-adaptive-utility--full">

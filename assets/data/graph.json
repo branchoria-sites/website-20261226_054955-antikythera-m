@@ -2,9 +2,9 @@
  "nodes": [
   {
    "id": "/the-antikythera-mechanism/",
-   "label": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator",
+   "label": "The Antikythera Mechanism: an evidence led guide",
    "kind": "page",
-   "words": 1415
+   "words": 1486
   },
   {
    "id": "/the-2005-ct-scans-how-x-ray-imaging/",
@@ -14,81 +14,81 @@
   },
   {
    "id": "/the-fragments-and-inscriptions/",
-   "label": "The fragments and inscriptions: what survives of the Antikythera mechanism",
+   "label": "The fragments and inscriptions: what survives",
    "kind": "page",
    "words": 2238
   },
   {
    "id": "/further-reading-books-papers/",
-   "label": "Further reading: books, papers and websites on the Antikythera mechanism",
+   "label": "Further reading: books, papers and websites",
    "kind": "page",
    "words": 2280
   },
   {
    "id": "/the-gear-train-in-numbers-tooth-counts/",
-   "label": "The gear train in numbers: tooth counts, ratios and a data chart",
+   "label": "The gear train in numbers: tooth counts and ratios",
    "kind": "page",
    "words": 2341
   },
   {
    "id": "/the-gearing-and-dials-metonic-saros/",
-   "label": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles",
+   "label": "The gearing and dials: Metonic, Saros and Olympiad",
    "kind": "page",
-   "words": 2285
+   "words": 2392
   },
   {
    "id": "/glossary-antikythera-mechanism-terms/",
    "label": "Glossary: Antikythera mechanism terms, gears and astronomy",
    "kind": "page",
-   "words": 1287
+   "words": 1342
   },
   {
    "id": "/hellenistic-astronomy-and-technology/",
-   "label": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology",
+   "label": "The mechanism in Hellenistic astronomy and technology",
    "kind": "page",
-   "words": 1831
+   "words": 1911
   },
   {
    "id": "/how-the-antikythera-mechanism-was-found/",
-   "label": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers",
+   "label": "How the Antikythera mechanism was found in 1901",
    "kind": "page",
-   "words": 1410
+   "words": 1496
   },
   {
-   "id": "/primary-sources-the-antikythera/",
-   "label": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records",
+   "id": "/primary-sources-inscriptions-papers/",
+   "label": "Primary sources: inscriptions, papers and museum records",
    "kind": "page",
    "words": 1997
   },
   {
    "id": "/reconstructions-compared/",
-   "label": "Reconstructing the Antikythera mechanism: competing models compared",
+   "label": "Reconstructing the Antikythera mechanism: models compared",
    "kind": "page",
    "words": 2152
   },
   {
-   "id": "/check-your-understanding/",
-   "label": "Check your understanding: Antikythera mechanism self test with explained answers",
+   "id": "/check-your-understanding-antikythera/",
+   "label": "Check your understanding: Antikythera mechanism self test",
    "kind": "page",
    "words": 2292
   },
   {
    "id": "/the-sun-moon-and-planets-epicyclic/",
-   "label": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction",
+   "label": "The sun, moon and planets: epicyclic gearing and the 2021 model",
    "kind": "page",
-   "words": 1993
+   "words": 2059
   },
   {
    "id": "/timeline-the-antikythera-mechanism/",
-   "label": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction",
+   "label": "Timeline: the Antikythera mechanism from antiquity to 2021",
    "kind": "page",
-   "words": 2020
+   "words": 2098
   }
  ],
  "edges": [
   {
    "source": "/the-antikythera-mechanism/",
-   "target": "/further-reading-books-papers/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -488,7 +488,7 @@
   },
   {
    "source": "/the-2005-ct-scans-how-x-ray-imaging/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -503,12 +503,17 @@
   },
   {
    "source": "/the-2005-ct-scans-how-x-ray-imaging/",
-   "target": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/primary-sources-inscriptions-papers/",
    "kind": "links_to"
   },
   {
    "source": "/the-2005-ct-scans-how-x-ray-imaging/",
    "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
@@ -519,16 +524,6 @@
   {
    "source": "/the-2005-ct-scans-how-x-ray-imaging/",
    "target": "/the-gear-train-in-numbers-tooth-counts/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
-   "target": "/the-gearing-and-dials-metonic-saros/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
-   "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {
@@ -863,7 +858,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -878,12 +873,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "/hellenistic-astronomy-and-technology/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/the-fragments-and-inscriptions/",
-   "target": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/primary-sources-inscriptions-papers/",
    "kind": "links_to"
   },
   {
@@ -898,6 +888,11 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
+   "target": "/the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
    "target": "/the-gear-train-in-numbers-tooth-counts/",
    "kind": "links_to"
   },
@@ -908,7 +903,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/timeline-the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
@@ -1403,7 +1398,7 @@
   },
   {
    "source": "/further-reading-books-papers/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -1413,17 +1408,12 @@
   },
   {
    "source": "/further-reading-books-papers/",
-   "target": "/hellenistic-astronomy-and-technology/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/further-reading-books-papers/",
    "target": "/how-the-antikythera-mechanism-was-found/",
    "kind": "links_to"
   },
   {
    "source": "/further-reading-books-papers/",
-   "target": "/primary-sources-the-antikythera/",
+   "target": "/primary-sources-inscriptions-papers/",
    "kind": "links_to"
   },
   {
@@ -1448,27 +1438,17 @@
   },
   {
    "source": "/further-reading-books-papers/",
-   "target": "/the-sun-moon-and-planets-epicyclic/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/further-reading-books-papers/",
    "target": "/timeline-the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
    "target": "/glossary-antikythera-mechanism-terms/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "/hellenistic-astronomy-and-technology/",
    "kind": "links_to"
   },
   {
@@ -1488,12 +1468,12 @@
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
    "kind": "links_to"
   },
   {
@@ -1798,7 +1778,7 @@
   },
   {
    "source": "/the-gearing-and-dials-metonic-saros/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -1814,6 +1794,11 @@
   {
    "source": "/the-gearing-and-dials-metonic-saros/",
    "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
@@ -2358,17 +2343,7 @@
   },
   {
    "source": "/glossary-antikythera-mechanism-terms/",
-   "target": "/check-your-understanding/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/glossary-antikythera-mechanism-terms/",
-   "target": "/further-reading-books-papers/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/glossary-antikythera-mechanism-terms/",
-   "target": "/hellenistic-astronomy-and-technology/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -2378,7 +2353,7 @@
   },
   {
    "source": "/glossary-antikythera-mechanism-terms/",
-   "target": "/primary-sources-the-antikythera/",
+   "target": "/primary-sources-inscriptions-papers/",
    "kind": "links_to"
   },
   {
@@ -2404,6 +2379,11 @@
   {
    "source": "/glossary-antikythera-mechanism-terms/",
    "target": "/the-sun-moon-and-planets-epicyclic/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/timeline-the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
@@ -2683,7 +2663,7 @@
   },
   {
    "source": "/hellenistic-astronomy-and-technology/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -2704,6 +2684,11 @@
   {
    "source": "/hellenistic-astronomy-and-technology/",
    "target": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "/the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
@@ -3123,7 +3108,7 @@
   },
   {
    "source": "/how-the-antikythera-mechanism-was-found/",
-   "target": "/further-reading-books-papers/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -3597,328 +3582,323 @@
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
-   "target": "/check-your-understanding/",
+   "source": "/primary-sources-inscriptions-papers/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "/further-reading-books-papers/",
    "kind": "links_to"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "/glossary-antikythera-mechanism-terms/",
    "kind": "links_to"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "/hellenistic-astronomy-and-technology/",
    "kind": "links_to"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
-   "target": "/how-the-antikythera-mechanism-was-found/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "/reconstructions-compared/",
    "kind": "links_to"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
+   "target": "/the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "/the-fragments-and-inscriptions/",
    "kind": "links_to"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
-   "target": "/the-gearing-and-dials-metonic-saros/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "/timeline-the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://arxiv.org/abs/2403.00040",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://openalex.org/works/W30611748",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://openalex.org/works/W30611748",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://openalex.org/works/W30611748",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://pos.sissa.it/170/029",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.antikythera-mechanism.gr/data/fragments",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.antikythera-mechanism.gr/",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.namuseum.gr/",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.antikythera-mechanism.gr/data/fragments",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.antikythera-mechanism.gr/",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.namuseum.gr/",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.antikythera-mechanism.gr/data/fragments",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.antikythera-mechanism.gr/",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://arxiv.org/abs/2403.00040",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103275",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://openalex.org/works/W30611748",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://arxiv.org/abs/2403.00040",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://arxiv.org/abs/2403.00040",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://arxiv.org/abs/2403.00040",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://arxiv.org/abs/2403.00040",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://pos.sissa.it/170/022",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://pos.sissa.it/170/029",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://pos.sissa.it/170/034",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://pos.sissa.it/170/038",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://pos.sissa.it/170/029",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://pos.sissa.it/170/034",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://pos.sissa.it/170/038",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://arxiv.org/abs/2403.00040",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.antikythera-mechanism.gr/",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.antikythera-mechanism.gr/data/fragments",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
-   "source": "/primary-sources-the-antikythera/",
+   "source": "/primary-sources-inscriptions-papers/",
    "target": "https://openalex.org/works/W30611748",
    "kind": "cites"
   },
   {
    "source": "/reconstructions-compared/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -3928,17 +3908,7 @@
   },
   {
    "source": "/reconstructions-compared/",
-   "target": "/hellenistic-astronomy-and-technology/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/reconstructions-compared/",
-   "target": "/how-the-antikythera-mechanism-was-found/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/reconstructions-compared/",
-   "target": "/primary-sources-the-antikythera/",
+   "target": "/primary-sources-inscriptions-papers/",
    "kind": "links_to"
   },
   {
@@ -3948,12 +3918,12 @@
   },
   {
    "source": "/reconstructions-compared/",
-   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "/the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
    "source": "/reconstructions-compared/",
-   "target": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
    "kind": "links_to"
   },
   {
@@ -4397,258 +4367,258 @@
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "/glossary-antikythera-mechanism-terms/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "/hellenistic-astronomy-and-technology/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "/how-the-antikythera-mechanism-was-found/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
-   "target": "/primary-sources-the-antikythera/",
+   "source": "/check-your-understanding-antikythera/",
+   "target": "/primary-sources-inscriptions-papers/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "/reconstructions-compared/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
+   "target": "/the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding-antikythera/",
    "target": "/the-fragments-and-inscriptions/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "/the-gear-train-in-numbers-tooth-counts/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "/the-gearing-and-dials-metonic-saros/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "/timeline-the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://journal.equinoxpub.com/JMA/article/view/974",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://journal.equinoxpub.com/JMA/article/view/974",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://pos.sissa.it/170/029",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.mdpi.com/2571-9408/4/4/211",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.mdpi.com/2571-9408/4/4/211",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.popularmechanics.com/science/archaeology/a70963756/hidden-computer-roman-empire-secret-study/",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://pos.sissa.it/170/022",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://jps.library.utoronto.ca/index.php/aestimatio/article/view/29828",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://journal.equinoxpub.com/JMA/article/view/974",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://journal.equinoxpub.com/JMA/article/view/974",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://journal.equinoxpub.com/JMA/article/view/974",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-antikythera/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
    "source": "/the-sun-moon-and-planets-epicyclic/",
-   "target": "/check-your-understanding/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/the-sun-moon-and-planets-epicyclic/",
-   "target": "/further-reading-books-papers/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -4658,7 +4628,7 @@
   },
   {
    "source": "/the-sun-moon-and-planets-epicyclic/",
-   "target": "/primary-sources-the-antikythera/",
+   "target": "/primary-sources-inscriptions-papers/",
    "kind": "links_to"
   },
   {
@@ -5023,12 +4993,7 @@
   },
   {
    "source": "/timeline-the-antikythera-mechanism/",
-   "target": "/check-your-understanding/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/timeline-the-antikythera-mechanism/",
-   "target": "/further-reading-books-papers/",
+   "target": "/check-your-understanding-antikythera/",
    "kind": "links_to"
   },
   {
@@ -5048,7 +5013,17 @@
   },
   {
    "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/primary-sources-inscriptions-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
    "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
@@ -5059,11 +5034,6 @@
   {
    "source": "/timeline-the-antikythera-mechanism/",
    "target": "/the-gear-train-in-numbers-tooth-counts/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/timeline-the-antikythera-mechanism/",
-   "target": "/the-gearing-and-dials-metonic-saros/",
    "kind": "links_to"
   },
   {
