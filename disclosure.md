@@ -3,7 +3,7 @@ layout: default
 title: "Affiliate & AI Disclosure"
 permalink: /disclosure/
 description: "How this site uses AI assistance and affiliate links."
-last_modified_at: "2026-12-26 10:07:58"
+last_modified_at: "2026-12-26 11:31:13"
 structured_data_article: false
 toc_items:
   - level: 2

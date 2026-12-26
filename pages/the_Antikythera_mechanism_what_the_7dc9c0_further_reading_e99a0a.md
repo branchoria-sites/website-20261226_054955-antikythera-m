@@ -432,14 +432,14 @@ breadcrumb_links:
   heading_title: 'The Antikythera Mechanism: an evidence led guide'
 sibling_links:
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e
-  title: 'Check your understanding: Antikythera mechanism self... | The Antikythera Mechanism: an evidence led guide'
+  title: 'Check your understanding: Antikythera mechanism self test | The Antikythera Mechanism: an evidence led guide'
   permalink: /check-your-understanding-antikythera/
-  short_title: 'Check your understanding: Antikythera mechanism self...'
+  short_title: 'Check your understanding: Antikythera mechanism self test'
   heading_title: 'Check your understanding: Antikythera mechanism self test'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257
-  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: an evidence led guide'
+  title: 'Glossary: Antikythera mechanism terms, gears and astronomy | The Antikythera Mechanism: an evidence led guide'
   permalink: /glossary-antikythera-mechanism-terms/
-  short_title: 'Glossary: Antikythera mechanism terms, gears...'
+  short_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
   heading_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745
   title: 'Hellenistic astronomy and technology | The Antikythera Mechanism: an evidence led guide'
@@ -495,9 +495,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /the-antikythera-mechanism-what-the-surviving-fragm/contents/
 up_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0
-  title: 'The Antikythera Mechanism: an evidence led guide'
+  title: the Antikythera mechanism what the surviving fragm
   permalink: /the-antikythera-mechanism/
-  short_title: 'The Antikythera Mechanism: an evidence led guide'
+  short_title: the Antikythera mechanism what the surviving fragm
   heading_title: 'The Antikythera Mechanism: an evidence led guide'
 toc_items:
 - level: 2
@@ -531,15 +531,15 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e
-  title: 'Check your understanding: Antikythera mechanism self... | The Antikythera Mechanism: an evidence led guide'
+  title: 'Check your understanding: Antikythera mechanism self test | The Antikythera Mechanism: an evidence led guide'
   permalink: /check-your-understanding-antikythera/
-  short_title: 'Check your understanding: Antikythera mechanism self...'
+  short_title: 'Check your understanding: Antikythera mechanism self test'
   heading_title: 'Check your understanding: Antikythera mechanism self test'
 next_link:
   basename: the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257
-  title: 'Glossary: Antikythera mechanism terms, gears... | The Antikythera Mechanism: an evidence led guide'
+  title: 'Glossary: Antikythera mechanism terms, gears and astronomy | The Antikythera Mechanism: an evidence led guide'
   permalink: /glossary-antikythera-mechanism-terms/
-  short_title: 'Glossary: Antikythera mechanism terms, gears...'
+  short_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
   heading_title: 'Glossary: Antikythera mechanism terms, gears and astronomy'
 header:
   og_image: /assets/images/the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a-overview-social-c0aa0931cb.jpg
@@ -553,11 +553,11 @@ social_card_layout: image
 social_image_alt: 'Preview card for "Further reading: books, papers and websites", with the selected article image beside the title.'
 overview_data:
   key_facts:
-  - Freeth et al., "Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism," Nature 454, 614–617 (2008) — adds the calendar month names and the four-year Games display, completing the account of the back face. For readers who want the calendar and civic-time story.
-  - Freeth, "Eclipse Prediction on the Ancient Greek Astronomical Calculating Machine Known as the Antikythera Mechanism," PLOS ONE 9(7) (2014) — a dedicated, open-access treatment of the eclipse prediction machinery. Useful for students because it is freely readable and self-contained.
-  - Freeth et al., "A Model of the Cosmos in the ancient Greek Antikythera Mechanism," Scientific Reports 11, 5821 (2021) — the computational model of the front display, and the paper to read critically if you want to understand where reconstruction ends and evidence begins.
-  - Pakzad et al., "Improved X-ray computed tomography reconstruction of the largest fragment," PLOS ONE 13(11) (2018) — the technical methods paper behind refined imaging of Fragment A. Suits readers who want to know how the evidence is produced.
-  - Price, "Gears from the Greeks," Transactions of the American Philosophical Society 64/7 (1974) — the founding reconstruction. Historically important and now superseded on the internal layout, but valuable for understanding how the field started.
+  - Freeth et al., "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism," Nature 444, 587–591 (2006) — the paper that established the modern reconstruction from computed tomography and surface imaging. Best first stop for anyone with a science background.
+  - Freeth et al., "Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism," Nature 454, 614–617 (2008) — adds the calendar month names and the four-year Games display.
+  - Freeth, "Eclipse Prediction on the Ancient Greek Astronomical Calculating Machine Known as the Antikythera Mechanism," PLOS ONE 9(7) (2014) — a dedicated, open-access treatment of the eclipse prediction machinery.
+  - Freeth et al., "A Model of the Cosmos in the ancient Greek Antikythera Mechanism," Scientific Reports 11, 5821 (2021) — the computational model of the front display; read it critically.
+  - Pakzad et al., "Improved X-ray computed tomography reconstruction of the largest fragment," PLOS ONE 13(11) (2018) — the technical methods paper behind refined imaging of Fragment A.
   summary: This page is a curated route into the literature rather than a bibliography. Ten to twenty works that will take a curious reader from a general understanding to the research frontier, each with a note on why it is worth reading and who it suits. The Antikythera mechanism has an unusually clean reading path, because the field's core evidence is concentrated in a handful of peer-reviewed papers plus three or four books and one official project website.
   intro: This page is a curated route into the literature rather than a bibliography. Ten to twenty works that will take a curious reader from a general understanding to the research frontier, each with a note on why it is worth reading and who it suits. The Antikythera mechanism has an unusually clean reading path, because the field's core evidence is concentrated in a handful of peer-reviewed papers plus three or four books and one official project website.
   heading: 'Further reading: books, papers and websites'
@@ -703,11 +703,11 @@ role_data:
     url: ''
   count: 23
   key_facts:
-  - Freeth et al., "Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism," Nature 454, 614–617 (2008) — adds the calendar month names and the four-year Games display, completing the account of the back face. For readers who want the calendar and civic-time story.
-  - Freeth, "Eclipse Prediction on the Ancient Greek Astronomical Calculating Machine Known as the Antikythera Mechanism," PLOS ONE 9(7) (2014) — a dedicated, open-access treatment of the eclipse prediction machinery. Useful for students because it is freely readable and self-contained.
-  - Freeth et al., "A Model of the Cosmos in the ancient Greek Antikythera Mechanism," Scientific Reports 11, 5821 (2021) — the computational model of the front display, and the paper to read critically if you want to understand where reconstruction ends and evidence begins.
-  - Pakzad et al., "Improved X-ray computed tomography reconstruction of the largest fragment," PLOS ONE 13(11) (2018) — the technical methods paper behind refined imaging of Fragment A. Suits readers who want to know how the evidence is produced.
-  - Price, "Gears from the Greeks," Transactions of the American Philosophical Society 64/7 (1974) — the founding reconstruction. Historically important and now superseded on the internal layout, but valuable for understanding how the field started.
+  - Freeth et al., "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism," Nature 444, 587–591 (2006) — the paper that established the modern reconstruction from computed tomography and surface imaging. Best first stop for anyone with a science background.
+  - Freeth et al., "Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism," Nature 454, 614–617 (2008) — adds the calendar month names and the four-year Games display.
+  - Freeth, "Eclipse Prediction on the Ancient Greek Astronomical Calculating Machine Known as the Antikythera Mechanism," PLOS ONE 9(7) (2014) — a dedicated, open-access treatment of the eclipse prediction machinery.
+  - Freeth et al., "A Model of the Cosmos in the ancient Greek Antikythera Mechanism," Scientific Reports 11, 5821 (2021) — the computational model of the front display; read it critically.
+  - Pakzad et al., "Improved X-ray computed tomography reconstruction of the largest fragment," PLOS ONE 13(11) (2018) — the technical methods paper behind refined imaging of Fragment A.
   heading: 'Further reading: books, papers and websites'
 source_count: 16
 site_identity:
@@ -788,7 +788,7 @@ Next in the course: [Reconstructions compared]({{ 'reconstructions-compared/' | 
 
 ## Introduction {#introduction}
 
-This page is a curated route into the literature rather than a bibliography. Ten to twenty works that will take a curious reader from a general understanding to the research frontier, each with a note on why it is worth reading and who it suits. [The Antikythera mechanism]({{ 'the-antikythera-mechanism/' | relative_url }}) has an unusually clean reading path, because the field's core evidence is concentrated in a handful of peer-reviewed papers plus three or four books and one official project website. The core of that evidence is the 2006 and 2008 Nature papers<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth et al., *Freeth et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591* (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth et al., *Freeth et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591* (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature07130" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Freeth et al., *Freeth et al., &quot;Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism,&quot; Nature 454, 614-617* (2008). https://www.nature.com/articles/nature07130 (accessed 26 December 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth et al., *Freeth et al., &quot;Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism,&quot; Nature 454, 614-617* (2008). https://www.nature.com/articles/nature07130 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>, the 2021 Scientific Reports model<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/s41598-021-84310-w" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Freeth et al., *Freeth et al., &quot;A Model of the Cosmos in the ancient Greek Antikythera Mechanism,&quot; Scientific Reports 11, 5821* (2021). https://www.nature.com/articles/s41598-021-84310-w (accessed 26 December 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth et al., *Freeth et al., &quot;A Model of the Cosmos in the ancient Greek Antikythera Mechanism,&quot; Scientific Reports 11, 5821* (2021). https://www.nature.com/articles/s41598-021-84310-w (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span> and the official project website<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.antikythera-mechanism.gr/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Antikythera Mechanism Research Project, project website (ongoing). https://www.antikythera-mechanism.gr/ (accessed 26 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Antikythera Mechanism Research Project, project website (ongoing). https://www.antikythera-mechanism.gr/ (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>. There is, however, an honest caveat to state at the outset: the source material retrieved for this page turned out to be generic "further reading" chapters from unrelated books. It does not contain the primary or publisher records for the works recommended below. The list is therefore given as a starting point, with titles and authors named, and readers should confirm availability and editions against library catalogues and publisher pages.
+This page is a curated route into the literature rather than a bibliography. Ten to twenty works that will take a curious reader from a general understanding to the research frontier, each with a note on why it is worth reading and who it suits. [The Antikythera mechanism]({{ 'the-antikythera-mechanism/' | relative_url }}) has an unusually clean reading path, because the field's core evidence is concentrated in a handful of peer-reviewed papers plus three or four books and one official project website. The core of that evidence is the 2006 and 2008 Nature papers<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature05357" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Freeth et al., *Freeth et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591* (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth et al., *Freeth et al., &quot;Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism,&quot; Nature 444, 587-591* (2006). https://www.nature.com/articles/nature05357 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature07130" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Freeth et al., *Freeth et al., &quot;Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism,&quot; Nature 454, 614-617* (2008). https://www.nature.com/articles/nature07130 (accessed 26 December 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth et al., *Freeth et al., &quot;Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism,&quot; Nature 454, 614-617* (2008). https://www.nature.com/articles/nature07130 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>, the 2021 Scientific Reports model<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/s41598-021-84310-w" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Freeth et al., *Freeth et al., &quot;A Model of the Cosmos in the ancient Greek Antikythera Mechanism,&quot; Scientific Reports 11, 5821* (2021). https://www.nature.com/articles/s41598-021-84310-w (accessed 26 December 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth et al., *Freeth et al., &quot;A Model of the Cosmos in the ancient Greek Antikythera Mechanism,&quot; Scientific Reports 11, 5821* (2021). https://www.nature.com/articles/s41598-021-84310-w (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span> and the official project website<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.antikythera-mechanism.gr/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Antikythera Mechanism Research Project, project website (ongoing). https://www.antikythera-mechanism.gr/ (accessed 26 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Antikythera Mechanism Research Project, project website (ongoing). https://www.antikythera-mechanism.gr/ (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>.
 
 
 
@@ -800,16 +800,18 @@ This page is a curated route into the literature rather than a bibliography. Ten
 <section class="related-reports-section related-reports-section-closest">
 <h3>Other lessons in this course</h3>
 <ul>
+<li><a href="{{ '/the-sun-moon-and-planets-epicyclic/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sun, moon and planets</span><span class="article-branch-link-heading">The sun, moon and planets: epicyclic gearing and 2021 model</span></a></li>
+<li><a href="{{ '/timeline-the-antikythera-mechanism/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Timeline: the Antikythera mechanism from antiquity to 2021</span></a></li>
 <li><a href="{{ '/reconstructions-compared/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Reconstructions compared</span><span class="article-branch-link-heading">Reconstructing the Antikythera mechanism: models compared</span></a></li>
-<li><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">How the Antikythera mechanism was found in 1901</span></a></li>
-<li><a href="{{ '/hellenistic-astronomy-and-technology/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hellenistic astronomy and technology</span><span class="article-branch-link-heading">The mechanism in Hellenistic astronomy and technology</span></a></li>
-<li><a href="{{ '/the-fragments-and-inscriptions/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The fragments and inscriptions</span><span class="article-branch-link-heading">The fragments and inscriptions: what survives</span></a></li>
-<li><a href="{{ '/the-gear-train-in-numbers-tooth-counts/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The gear train in numbers</span><span class="article-branch-link-heading">The gear train in numbers: tooth counts and ratios</span></a></li>
+<li><a href="{{ '/primary-sources-inscriptions-papers/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Primary sources: inscriptions, papers and museum records</span></a></li>
+<li><a href="{{ '/glossary-antikythera-mechanism-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: Antikythera mechanism terms, gears and astronomy</span></a></li>
 </ul>
 </section>
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
+
+There is, however, an honest caveat to state at the outset: the source material retrieved for this page turned out to be generic "further reading" chapters from unrelated books. It does not contain the primary or publisher records for the works recommended below. The list is therefore given as a starting point, with titles and authors named, and readers should confirm availability and editions against library catalogues and publisher pages.
 
 ## How to use this list {#how-to-use-this-list}
 
@@ -821,15 +823,15 @@ Two habits make the list more useful. First, note the year of anything you read:
 
 The scientific literature on the mechanism is unusual in how much of its essential content sits in a small number of accessible articles. These are the ones to read in order.
 
-- **Freeth et al., "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism," *Nature* 444, 587–591 (2006)** — the paper that established the modern reconstruction from computed tomography and surface imaging, including the lunar mechanism, the Metonic and Saros cycles and the eclipse prediction scheme. Best first stop for anyone with a science background.
-- **Freeth et al., "Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism," *Nature* 454, 614–617 (2008)** — adds the calendar month names and the four-year Games display, completing the account of the back face. For readers who want the calendar and civic-time story.
-- **Freeth, "Eclipse Prediction on the Ancient Greek Astronomical Calculating Machine Known as the Antikythera Mechanism," *PLOS ONE* 9(7) (2014)** — a dedicated, open-access treatment of the eclipse prediction machinery. Useful for students because it is freely readable and self-contained.
-- **Freeth et al., "A Model of the Cosmos in the ancient Greek Antikythera Mechanism," *Scientific Reports* 11, 5821 (2021)** — the computational model of the front display, and the paper to read critically if you want to understand where reconstruction ends and evidence begins. Essential for advanced readers.
+- **Freeth et al., "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism," *Nature* 444, 587–591 (2006)** — the paper that established the modern reconstruction from computed tomography and surface imaging. Best first stop for anyone with a science background.
+- **Freeth et al., "Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism," *Nature* 454, 614–617 (2008)** — adds the calendar month names and the four-year Games display.
 
 <div class="content-enhancement content-enhancement--insight-grid" markdown="1">
 
-- **Pakzad et al., "Improved X-ray computed tomography reconstruction of the largest fragment," *PLOS ONE* 13(11) (2018)** — the technical methods paper behind refined imaging of Fragment A. Suits readers who want to know how the evidence is produced.
-- **Price, "Gears from the Greeks," *Transactions of the American Philosophical Society* 64/7 (1974)** — the founding reconstruction. Historically important and now superseded on the internal layout, but valuable for understanding how the field started.
+- **Freeth, "Eclipse Prediction on the Ancient Greek Astronomical Calculating Machine Known as the Antikythera Mechanism," *PLOS ONE* 9(7) (2014)** — a dedicated, open-access treatment of the eclipse prediction machinery.
+- **Freeth et al., "A Model of the Cosmos in the ancient Greek Antikythera Mechanism," *Scientific Reports* 11, 5821 (2021)** — the computational model of the front display; read it critically.
+- **Pakzad et al., "Improved X-ray computed tomography reconstruction of the largest fragment," *PLOS ONE* 13(11) (2018)** — the technical methods paper behind refined imaging of Fragment A.
+- **Price, "Gears from the Greeks," *Transactions of the American Philosophical Society* 64/7 (1974)** — the founding reconstruction; historically important but superseded on the internal layout.
 - **Anastasiou, Seiradakis, Evans, Drougou and Efstathiou, "The Astronomical Events of the Parapegma of the Antikythera Mechanism," *Journal for the History of Astronomy* (2013)** — a careful study of the inscribed star calendar. Best for readers interested in the textual evidence.
 - **Evans, Carman and Thorndike, "Solar Anomaly and Planetary Displays in the Antikythera Mechanism," *Journal for the History of Astronomy* (2010)** — an independent analysis of the front face. Worth reading alongside the 2021 model to see the disagreement.
 - **Seiradakis and Edmunds, "Our current knowledge of the Antikythera Mechanism," *Nature Astronomy* 2 (2018)** — a compact review. The single best article to give a class.

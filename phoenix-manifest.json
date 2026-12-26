@@ -14,7 +14,7 @@
   },
   "release_id": "release-1aacbe352b5aa7f6d40b",
   "previous_release_id": "release-1aacbe352b5aa7f6d40b",
-  "generated_at": "2026-12-26T10:07:56Z",
+  "generated_at": "2026-12-26T11:31:08Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -288,7 +288,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:df6cf0813e81c2ad0ba40fe8bab5c83de63106cd2d9de15482324d00b2b36a22",
       "reconciliation_fingerprint": "sha256:28e0940d0525c0dd70741f22404bd92fbab95baa7caf5d5e9b7ea4f2775a1b16",
-      "updated_at": "2026-12-26T10:07:30Z",
+      "updated_at": "2026-12-26T11:22:26Z",
       "aliases": [
         "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-antikythera-mechanism-what-the-surviving-fragm/contents/"
       ]

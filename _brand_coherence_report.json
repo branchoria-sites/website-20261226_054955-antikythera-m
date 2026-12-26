@@ -6,7 +6,7 @@
   "mechanism"
  ],
  "full_phrase_match_count": 16,
- "generated_at": "2026-12-26T10:08:15",
+ "generated_at": "2026-12-26T11:33:21",
  "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...<h1 class=\"home-structure-intro-title\">the antikythera mechanism: an evidence led guide</h1> <p clas...\"; pages/the_Antikythera_mechanism_what_the_7dc9c0.md: \"...ost important thing to understand about the antikythera mechanism is that it is not a myth, a clockwork t...\"; pages/the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7.md: \"...iner page on the 2005 x-ray ct scans of the antikythera mechanism and later imaging: the x-tek blade scan...\"; pages/the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126.md: \"...iner page on the surviving fragments of the antikythera mechanism and the inscriptions they carry: the 82...\"; pages/the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a.md: \"...alt=\"a curated further-reading list for the antikythera mechanism: the core scientific papers, books, mus...\"; +11 more",
  "page_sources_scanned": 16,
  "page_sources_unread": 0,

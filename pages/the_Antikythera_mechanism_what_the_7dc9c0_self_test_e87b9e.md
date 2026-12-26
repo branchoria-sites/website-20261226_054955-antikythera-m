@@ -465,7 +465,7 @@ sibling_links:
   title: 'Sun, moon and planets | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-sun-moon-and-planets-epicyclic/
   short_title: Sun, moon and planets
-  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 model'
+  heading_title: 'The sun, moon and planets: epicyclic gearing and 2021 model'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7
   title: 'The 2005 CT scans | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-2005-ct-scans-how-x-ray-imaging/
@@ -722,10 +722,10 @@ Read each question, write or say your answer aloud, and only then read the answe
 <h3>Other lessons in this course</h3>
 <ul>
 <li><a href="{{ '/the-antikythera-mechanism/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">the Antikythera mechanism what the surviving fragm</span><span class="article-branch-link-heading">The Antikythera Mechanism: an evidence led guide</span></a></li>
+<li><a href="{{ '/the-sun-moon-and-planets-epicyclic/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sun, moon and planets</span><span class="article-branch-link-heading">The sun, moon and planets: epicyclic gearing and 2021 model</span></a></li>
 <li><a href="{{ '/reconstructions-compared/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Reconstructions compared</span><span class="article-branch-link-heading">Reconstructing the Antikythera mechanism: models compared</span></a></li>
 <li><a href="{{ '/glossary-antikythera-mechanism-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: Antikythera mechanism terms, gears and astronomy</span></a></li>
 <li><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">How the Antikythera mechanism was found in 1901</span></a></li>
-<li><a href="{{ '/timeline-the-antikythera-mechanism/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Timeline: the Antikythera mechanism from antiquity to 2021</span></a></li>
 </ul>
 </section>
 </div>
@@ -733,9 +733,6 @@ Read each question, write or say your answer aloud, and only then read the answe
 <!-- HIERARCHY_NAV_END -->
 
 Two practical notes. First, several answers are ranges rather than single figures, because that is the honest state of the evidence. Second, some answers describe claims that are still contested; where that happens, the answer says so rather than picking a side.
-
-
-
 
 ## Questions on discovery and evidence {#questions-on-discovery-and-evidence}
 
@@ -779,6 +776,7 @@ Two practical notes. First, several answers are ranges rather than single figure
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-2-dark.svg" | relative_url }}" alt="Mechanical Evidence vs Reconstruction" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Mechanical Evidence vs Reconstruction</span></figcaption></figure>
 
 ## Questions on the sun, moon and planets {#questions-on-the-sun-moon-and-planets}
 
@@ -793,10 +791,6 @@ Two practical notes. First, several answers are ranges rather than single figure
 **11. What did the 2024 statistical study add, and why was its method unusual?**
 **Answer:** It lent credence to the theory that the device calculates a lunar calendar, using statistics developed to analyse gravitational-wave signals from merging black holes and neutron stars.
 **Explanation:** Researchers at the University of Glasgow applied advanced statistical analysis, including techniques from gravitational-wave detection and Bayesian analysis, to the problem<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.popularmechanics.com/science/archaeology/a70963756/hidden-computer-roman-empire-secret-study/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: Popular Mechanics, “The Mystery of the Antikythera Mechanism Is Solved.” https://www.popularmechanics.com/science/archaeology/a70963756/hidden-computer-roman-empire-secret-study/ (accessed December 26, 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Popular Mechanics, “The Mystery of the Antikythera Mechanism Is Solved.” https://www.popularmechanics.com/science/archaeology/a70963756/hidden-computer-roman-empire-secret-study/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 8.</span></span></span>. The method matters because it shows how far the evidence has travelled from visual inspection: the question being settled is a count of holes on a broken ring, not a reading of a pointer.
-
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-2-dark.svg" | relative_url }}" alt="Mechanical Evidence vs Reconstruction" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Mechanical Evidence vs Reconstruction</span></figcaption></figure>
 
 ## Questions on reconstructions and significance {#questions-on-reconstructions-and-significance}
 
@@ -822,6 +816,7 @@ Two practical notes. First, several answers are ranges rather than single figure
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-3-dark.svg" | relative_url }}" alt="Antikythera Mechanism Technical Specs" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Antikythera Mechanism Technical Specs</span></figcaption></figure>
 
 ## Answers and explanations at a glance {#answers-and-explanations-at-a-glance}
 
@@ -850,10 +845,6 @@ For a quick check before reading the explanations in full, the short answers are
 </div>
 
 If you got fewer than eleven right, go back to the page on the fragments and inscriptions and the page on the gearing and dials; those two cover most of what this test assumes. If you got them all right but found question 4 or question 10 hard, read [the gear-train]({{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}) page in numbers, which is where the counting conventions are set out. The comparison of reconstructions is the best next stop for anyone who wants to weigh the competing models, and the [glossary]({{ 'glossary-antikythera-mechanism-terms/' | relative_url }}) will clear up any term that blocked you.
-
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-3-dark.svg" | relative_url }}" alt="Antikythera Mechanism Technical Specs" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Antikythera Mechanism Technical Specs</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 

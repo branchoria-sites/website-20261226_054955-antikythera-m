@@ -4,85 +4,85 @@
    "id": "/the-antikythera-mechanism/",
    "label": "The Antikythera Mechanism: an evidence led guide",
    "kind": "page",
-   "words": 1415
+   "words": 1486
   },
   {
    "id": "/the-2005-ct-scans-how-x-ray-imaging/",
    "label": "The 2005 CT scans: how X ray imaging revealed the hidden gears",
    "kind": "page",
-   "words": 1808
+   "words": 1874
   },
   {
    "id": "/the-fragments-and-inscriptions/",
    "label": "The fragments and inscriptions: what survives",
    "kind": "page",
-   "words": 2138
+   "words": 2238
   },
   {
    "id": "/further-reading-books-papers/",
    "label": "Further reading: books, papers and websites",
    "kind": "page",
-   "words": 2300
+   "words": 2222
   },
   {
    "id": "/the-gear-train-in-numbers-tooth-counts/",
    "label": "The gear train in numbers: tooth counts and ratios",
    "kind": "page",
-   "words": 2281
+   "words": 2341
   },
   {
    "id": "/the-gearing-and-dials-metonic-saros/",
    "label": "The gearing and dials: Metonic, Saros and Olympiad",
    "kind": "page",
-   "words": 2285
+   "words": 2392
   },
   {
    "id": "/glossary-antikythera-mechanism-terms/",
    "label": "Glossary: Antikythera mechanism terms, gears and astronomy",
    "kind": "page",
-   "words": 1287
+   "words": 1342
   },
   {
    "id": "/hellenistic-astronomy-and-technology/",
    "label": "The mechanism in Hellenistic astronomy and technology",
    "kind": "page",
-   "words": 1831
+   "words": 1911
   },
   {
    "id": "/how-the-antikythera-mechanism-was-found/",
    "label": "How the Antikythera mechanism was found in 1901",
    "kind": "page",
-   "words": 1410
+   "words": 1496
   },
   {
    "id": "/primary-sources-inscriptions-papers/",
    "label": "Primary sources: inscriptions, papers and museum records",
    "kind": "page",
-   "words": 1934
+   "words": 1997
   },
   {
    "id": "/reconstructions-compared/",
    "label": "Reconstructing the Antikythera mechanism: models compared",
    "kind": "page",
-   "words": 2065
+   "words": 2152
   },
   {
    "id": "/check-your-understanding-antikythera/",
    "label": "Check your understanding: Antikythera mechanism self test",
    "kind": "page",
-   "words": 2253
+   "words": 2292
   },
   {
    "id": "/the-sun-moon-and-planets-epicyclic/",
    "label": "The sun, moon and planets: epicyclic gearing and 2021 model",
    "kind": "page",
-   "words": 2059
+   "words": 1993
   },
   {
    "id": "/timeline-the-antikythera-mechanism/",
    "label": "Timeline: the Antikythera mechanism from antiquity to 2021",
    "kind": "page",
-   "words": 2020
+   "words": 2098
   }
  ],
  "edges": [
@@ -124,6 +124,11 @@
   {
    "source": "/the-antikythera-mechanism/",
    "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {
@@ -528,6 +533,11 @@
   },
   {
    "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
    "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
@@ -873,11 +883,6 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "/primary-sources-inscriptions-papers/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/the-fragments-and-inscriptions/",
    "target": "/reconstructions-compared/",
    "kind": "links_to"
   },
@@ -899,6 +904,11 @@
   {
    "source": "/the-fragments-and-inscriptions/",
    "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {
@@ -1408,11 +1418,6 @@
   },
   {
    "source": "/further-reading-books-papers/",
-   "target": "/hellenistic-astronomy-and-technology/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/further-reading-books-papers/",
    "target": "/how-the-antikythera-mechanism-was-found/",
    "kind": "links_to"
   },
@@ -1433,17 +1438,17 @@
   },
   {
    "source": "/further-reading-books-papers/",
-   "target": "/the-fragments-and-inscriptions/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/further-reading-books-papers/",
    "target": "/the-gear-train-in-numbers-tooth-counts/",
    "kind": "links_to"
   },
   {
    "source": "/further-reading-books-papers/",
    "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {
@@ -1504,6 +1509,11 @@
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
    "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {
@@ -1839,6 +1849,11 @@
   {
    "source": "/the-gearing-and-dials-metonic-saros/",
    "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {
@@ -2409,11 +2424,6 @@
   {
    "source": "/glossary-antikythera-mechanism-terms/",
    "target": "/the-sun-moon-and-planets-epicyclic/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/glossary-antikythera-mechanism-terms/",
-   "target": "/timeline-the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
@@ -3174,6 +3184,11 @@
   {
    "source": "/how-the-antikythera-mechanism-was-found/",
    "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {

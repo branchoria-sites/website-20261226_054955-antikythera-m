@@ -13,8 +13,8 @@ description: 'Guide to sub-topic pages of the Antikythera mechanism what the sur
   fragm, covering The 2005 CT scans, The fragments and inscriptions: what survives
   and Further reading: books, papers and websites and more.'
 breadcrumb_title: 'the Antikythera mechanism what the surviving fragm: All Topics'
-date: '2026-12-26 10:07:30'
-last_modified_at: '2026-12-26 10:07:30'
+date: '2026-12-26 11:22:26'
+last_modified_at: '2026-12-26 11:22:26'
 media_optional: true
 layout: default
 is_topic_index: true

@@ -470,7 +470,7 @@ sibling_links:
   title: 'Sun, moon and planets | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-sun-moon-and-planets-epicyclic/
   short_title: Sun, moon and planets
-  heading_title: 'The sun, moon and planets: epicyclic gearing and the 2021 model'
+  heading_title: 'The sun, moon and planets: epicyclic gearing and 2021 model'
 - basename: the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7
   title: 'The 2005 CT scans | The Antikythera Mechanism: an evidence led guide'
   permalink: /the-2005-ct-scans-how-x-ray-imaging/
@@ -678,9 +678,9 @@ Next in the course: [Reconstructions compared]({{ 'reconstructions-compared/' | 
 <ul>
 <li><a href="{{ '/glossary-antikythera-mechanism-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: Antikythera mechanism terms, gears and astronomy</span></a></li>
 <li><a href="{{ '/how-the-antikythera-mechanism-was-found/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">How the Antikythera mechanism was found in 1901</span></a></li>
+<li><a href="{{ '/the-sun-moon-and-planets-epicyclic/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sun, moon and planets</span><span class="article-branch-link-heading">The sun, moon and planets: epicyclic gearing and 2021 model</span></a></li>
 <li><a href="{{ '/the-2005-ct-scans-how-x-ray-imaging/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The 2005 CT scans</span><span class="article-branch-link-heading">The 2005 CT scans: how X ray imaging revealed the hidden gears</span></a></li>
 <li><a href="{{ '/reconstructions-compared/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Reconstructions compared</span><span class="article-branch-link-heading">Reconstructing the Antikythera mechanism: models compared</span></a></li>
-<li><a href="{{ '/check-your-understanding-antikythera/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: Antikythera mechanism self test</span></a></li>
 </ul>
 </section>
 </div>
@@ -735,6 +735,7 @@ Two practical notes on reading tooth counts. Below about 17 teeth, a modern 20°
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-dark.svg" | relative_url }}" alt="Astronomical Cycle Dial Types" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Astronomical Cycle Dial Types</span></figcaption></figure>
 
 ## From tooth counts to cycle ratios {#from-tooth-counts-to-cycle-ratios}
 
@@ -756,10 +757,6 @@ That fraction, 940/4237, is the kind of expression that appears in published rec
 
 Two cautions apply to all four derivations. The *turn rates* follow from the dial geometry and the cycle definitions; the *wheel choices* that implement them are reconstruction. And a given rate can be implemented by many different sets of tooth counts. For example, 1/4 could be 16 driving 64, or 20 driving 80, or two 2:1 stages. So the existence of a correct ratio does not by itself identify the ancient builder's wheels<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>. That is precisely where competing reconstructions diverge.
 
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-dark.svg" | relative_url }}" alt="Astronomical Cycle Dial Types" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Astronomical Cycle Dial Types</span></figcaption></figure>
-
 ## How closely the numbers match the sky {#how-closely-the-numbers-match-the-sky}
 
 A mechanical calendar built from whole numbers of teeth cannot reproduce the sky exactly, and the mechanism does not try to. Two kinds of error have to be distinguished.
@@ -772,6 +769,7 @@ A third, subtler issue is **which ratio you compare against**. The Metonic dial 
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-dark.svg" | relative_url }}" alt="Calculating Gear Train Ratios" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Calculating Gear Train Ratios</span></figcaption></figure>
 
 ## What the 2021 reconstruction adds {#what-the-2021-reconstruction-adds}
 
@@ -784,9 +782,6 @@ This has three consequences for anyone reading the numbers.
 - **The reconstructions agree on method and disagree on wheels.** All serious reconstructions use the same physics—fractions multiplied across meshes<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">KHK Gears, “Number of Teeth &#124; Gear Nomenclature.” https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 5.</span></span></span>—and the same broad astronomy. What they disagree about is which tooth counts achieve the required ratios within the physical space available.
 
 For readers who want to compare proposals side by side, the companion page on competing reconstructions is the natural place. The page on [the gearing and dials]({{ 'the-gearing-and-dials-metonic-saros/' | relative_url }}) covers what each dial displayed, and the 2005 CT scans page explains how the internal layout was imaged.
-
-
-
 
 ## Data chart: cycles compared {#data-chart-cycles-compared}
 
@@ -803,10 +798,6 @@ The table below sets out the cycles the mechanism tracked, the ratio each requir
 Read as a chart of relative speeds, the pointer rates make the design logic plain. The Games pointer is the fastest of the slow dials at a quarter-turn per year. The Metonic pointer is slightly faster still, because the calendar spiral is wound five times. The Saros pointer is slower, and the Callippic and Exeligmos pointers crawl. Everything is driven from the same crank, so the whole back face is a fan-out of fractions from one input rotation<span class="citation-chip-wrap"><a class="citation-chip" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Bartlett, H. L., and Goldfarb, M., “On the design of power gear trains: Insight regarding number of stages and their respective ratios,” PLOS ONE (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/ (accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature07130" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Freeth, T., et al., &quot;Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism,&quot; Nature 454, 614-617 (2008). https://www.nature.com/articles/nature07130 (accessed 26 December 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Freeth, T., et al., &quot;Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism,&quot; Nature 454, 614-617 (2008). https://www.nature.com/articles/nature07130 (accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 2.</span></span></span>.
 
 There is a second way to chart the same data, comparing the implied year-length of each cycle with the number of lunar months it contains. The pattern is that the mechanism pairs a short, easy cycle (four years) for civic use with progressively longer cycles for astronomical precision—19, 76 and 223 months and multiples. That layering is not evidence of a single designer's plan; it reflects the fact that different users needed different answers from the same machine.
-
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-dark.svg" | relative_url }}" alt="Calculating Gear Train Ratios" data-theme-src-dark="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Calculating Gear Train Ratios</span></figcaption></figure>
 
 ## What a reader should take away about the numbers {#what-a-reader-should-take-away-about-the-numbers}
 

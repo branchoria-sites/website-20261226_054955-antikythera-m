@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "links_scanned": 187,
-  "unreadable_destination_total": 121,
+  "links_scanned": 188,
+  "unreadable_destination_total": 120,
   "links": [
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0.md",
@@ -266,6 +266,13 @@
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126.md",
       "anchor": "https://new.antikythera-mechanism.gr/",
       "target": "https://new.antikythera-mechanism.gr/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126.md",
+      "anchor": "Reconstructing the Antikythera Mechanism",
+      "target": "/reconstructions-compared/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1027,6 +1034,13 @@
     },
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
+      "anchor": "the Antikythera Mechanism",
+      "target": "/the-antikythera-mechanism/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
       "anchor": "https://www.nature.com/articles/nature05357",
       "target": "https://www.nature.com/articles/nature05357",
       "generic": false,
@@ -1148,13 +1162,6 @@
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859.md",
       "anchor": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
       "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859.md",
-      "anchor": "Reconstructing the Antikythera Mechanism",
-      "target": "/reconstructions-compared/",
       "generic": false,
       "probable_mismatch": false
     },
