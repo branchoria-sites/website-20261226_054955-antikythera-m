@@ -1,0 +1,391 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "captain-20261226-antikythera-mechanism",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "The Antikythera Mechanism",
+    "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m",
+    "description": "Practical guides on The Antikythera Mechanism, organized for fast browsing and comparison.",
+    "primary_focus_id": "",
+    "focus_ids": [],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-d8d5c09b065e604c85b3",
+  "previous_release_id": "release-d8d5c09b065e604c85b3",
+  "generated_at": "2026-12-26T05:42:50Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e",
+      "logical_id": "the-antikythera-mechanism-what-the-7dc9c0",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-antikythera-mechanism/",
+      "title": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator",
+      "summary": "The single most important thing to understand about the Antikythera mechanism is that it is not a myth, a clockwork toy or an isolated freak. It is a surviving bronze geared calculator from the Hellenistic world that modelled the Sun, Moon and planets, tracked several calendars and predicted eclipses.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:fa3bbb8ab55be995ecae73c0be49f56c06b7d90e2cdc336a31423d17d07b6e38",
+      "reconciliation_fingerprint": "sha256:bcf81ee56e8054ca68cc9d36f613ed906cb304bbd9558a1c54512eef990c99bb",
+      "updated_at": "2026-12-26T04:30:00Z"
+    },
+    {
+      "id": "page:ct-scans-2005",
+      "logical_id": "page:ct-scans-2005",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-2005-ct-scans-how-x-ray-imaging/",
+      "title": "The 2005 CT scans: how X ray imaging revealed the hidden gears",
+      "summary": "An explainer page on the 2005 X-ray CT scans of the Antikythera mechanism and later imaging: the X-Tek Blade scanner, the PTM inscription imaging, what the scans revealed about hidden gears, tooth counts and inscriptions, and how the scans changed the reconstruction.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "the-2005-ct-scans"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:ee8ad63c3b705be22e961acfe89c8017150002bc4194842308904285b23b408e",
+      "reconciliation_fingerprint": "sha256:e6ddec82d2461671d9ad56fb3bb736e4cfdf1634a5533283045b5147840ef159",
+      "updated_at": "2026-12-26T04:30:08Z"
+    },
+    {
+      "id": "page:fragments-and-inscriptions",
+      "logical_id": "page:fragments-and-inscriptions",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-fragments-and-inscriptions/",
+      "title": "The fragments and inscriptions: what survives of the Antikythera mechanism",
+      "summary": "An explainer page on the surviving fragments of the Antikythera mechanism and the inscriptions they carry: the 82 fragments, the large and small pieces, the user manual and dial labels, what the inscriptions reveal about the mechanism's purpose, and what has been lost.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "fragments-and-inscriptions"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:b915d19bc8c44dcdaecab6acbb10cdf397a3f571398119ed8098a1a82e2e0679",
+      "reconciliation_fingerprint": "sha256:d2904d60a010b550fe452dce69d42712d1026ca2976c754e0e8d3031cd2a127d",
+      "updated_at": "2026-12-26T04:30:41Z"
+    },
+    {
+      "id": "page:further-reading",
+      "logical_id": "page:further-reading",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/further-reading-books-papers/",
+      "title": "Further reading: books, papers and websites on the Antikythera mechanism",
+      "summary": "A curated further-reading list for the Antikythera mechanism: the core scientific papers, books, museum and project websites, documentaries and talks, and resources for students and teachers.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "further-reading"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a42b5bff1a34c4d7a73b1c007841504f0f1109a528905dbf258a6d90f5183165",
+      "reconciliation_fingerprint": "sha256:5b307c7ed110e0c4bd75922901c57272b1ff5ee98f97471914a227619fc601ff",
+      "updated_at": "2026-12-26T04:30:13Z"
+    },
+    {
+      "id": "page:gear-train-in-numbers",
+      "logical_id": "page:gear-train-in-numbers",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-gear-train-in-numbers-tooth-counts/",
+      "title": "The gear train in numbers: tooth counts, ratios and a data chart",
+      "summary": "A data-rich explainer page on the Antikythera gear train: the confirmed gear tooth counts, the ratios they produce, a data table and a chart comparing the Metonic, Saros, Callippic, Olympiad and Exeligmos cycles, and how the numbers match the astronomy.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "gear-train-in-numbers"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:4c2b86e0648b608b82fd6103ee2fbb5990b7c7560b8195044dc2aaba1bc87898",
+      "reconciliation_fingerprint": "sha256:4049508e2cec77eb7d2bf3f219ff432395d524f9f4fe7604a2952d875ead203b",
+      "updated_at": "2026-12-26T04:30:35Z"
+    },
+    {
+      "id": "page:gearing-and-dials",
+      "logical_id": "page:gearing-and-dials",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-gearing-and-dials-metonic-saros/",
+      "title": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles",
+      "summary": "An explainer page on the Antikythera mechanism's gearing and dials: the main drive wheel, the Metonic calendar, the Saros eclipse cycle, the Callippic cycle, the Olympiad and Games dials, the Exeligmos dial and the Egyptian calendar, with a worked explanation of how the gear ratios produce the cycles.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "gearing-and-dials"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:8fb09212e716a34a73ea7335d9396b5681fe69200f6f587f8aed3fced4f19b57",
+      "reconciliation_fingerprint": "sha256:149ea5b4cb38e10fc78295c45acc84acf282ae37e4f34b6112caf2a8720b51a7",
+      "updated_at": "2026-12-26T04:30:27Z"
+    },
+    {
+      "id": "page:glossary",
+      "logical_id": "page:glossary",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/glossary-antikythera-mechanism-terms/",
+      "title": "Glossary: Antikythera mechanism terms, gears and astronomy",
+      "summary": "A glossary of the key terms needed to understand the Antikythera mechanism: gears and mechanics, calendars and cycles, astronomy, and archaeology and imaging.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "glossary"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:d37d38a95ca0a6fe8e59efe7094a850d1bcfc685c39fc198cc0b710fa8ced281",
+      "reconciliation_fingerprint": "sha256:6c3ee00f524144110d8352e298a09fb1143db0133a6357ec615c8aa0770c72d8",
+      "updated_at": "2026-12-26T04:29:56Z"
+    },
+    {
+      "id": "page:hellenistic-astronomy-and-technology",
+      "logical_id": "page:hellenistic-astronomy-and-technology",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/hellenistic-astronomy-and-technology/",
+      "title": "Hellenistic astronomy and technology",
+      "summary": "An explainer page on the wider significance of the Antikythera mechanism for Hellenistic astronomy and technology: the astronomical knowledge it embodies, the Greek mechanical tradition, who may have made it and where, and why it matters for the history of science.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "hellenistic-astronomy-and-technology"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:b3f3b1b624a19c97dadfa090526e061733d09e2d295250686a5adb84528a20cd",
+      "reconciliation_fingerprint": "sha256:79d8a2cac1ccdbac22d24d732a7834026fc610bbcf14ce0c470c02f47ef9257c",
+      "updated_at": "2026-12-26T04:30:48Z"
+    },
+    {
+      "id": "page:how-it-was-found",
+      "logical_id": "page:how-it-was-found",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/how-the-antikythera-mechanism-was-found/",
+      "title": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers",
+      "summary": "An explainer page on the discovery of the Antikythera mechanism: the Antikythera wreck between Crete and the Peloponnese, the Symian sponge divers who found it in 1900-1901, the recovery of the mechanism, its recognition as a geared astronomical device, and its home in the National Archaeological Museum, Athens.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "how-it-was-found"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:6b4ec8d6c1f97ba8b3a4b369524f2a7e470e548f9833bac73f0e1cc428e4befd",
+      "reconciliation_fingerprint": "sha256:2cadaaa3f289eb166a4c10db07d055c694082c0fd3c31d15e536d0bd3a983643",
+      "updated_at": "2026-12-26T04:30:22Z"
+    },
+    {
+      "id": "captain-20261226-antikythera-mechanism:page:909f7415b5a1e3b74706f8c1",
+      "logical_id": "the-antikythera-mechanism-what-the-7dc9c0:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-antikythera-mechanism-what-the-surviving-fragm/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of the Antikythera mechanism what the surviving fragm, covering The 2005 CT scans, The fragments and inscriptions and Further reading: books, papers and websites on the Antikythera... and more.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:3b12726b35978941101c88a94021f86c1db1bda43a89980215051591721f6653",
+      "reconciliation_fingerprint": "sha256:0c090d54229feb946e0de8f0a540b5492f5825cefc1e559a527ea12a253327db",
+      "updated_at": "2026-12-26T05:41:35Z"
+    },
+    {
+      "id": "page:primary-sources",
+      "logical_id": "page:primary-sources",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/primary-sources-the-antikythera/",
+      "title": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records",
+      "summary": "A guide to the primary sources for the Antikythera mechanism: the mechanism's own inscriptions, the museum and excavation records, the 2006 and 2008 Nature papers, the 2021 Scientific Reports paper, the Antikythera Mechanism Research Project reports, and ancient literary evidence such as Cicero.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "primary-sources"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:1181601dbb6c259e0e4b726ec998f6ff014f2b8ee9227ebf7218d9b5a5a6b2b4",
+      "reconciliation_fingerprint": "sha256:be8648bd44fc62b4022b0e82fa3148e0400ea68d67d7d09f549c3ad582f4b4e1",
+      "updated_at": "2026-12-26T04:30:19Z"
+    },
+    {
+      "id": "page:reconstructions-and-debates",
+      "logical_id": "page:reconstructions-and-debates",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/reconstructions-compared/",
+      "title": "Reconstructions compared",
+      "summary": "A comparison page on the competing reconstructions of the Antikythera mechanism: Price, Wright, Freeth et al. (2006, 2008, 2021), Carman and Evans and others, comparing their gear schemes, planetary models, dates and evidence, with a comparison table and a clear account of what is settled and what is debated.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "reconstructions-compared"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:27118797a7228856dfa29512fc0133a6cf12cb746986f788336350d98104459e",
+      "reconciliation_fingerprint": "sha256:6529675caad8ef668e38e10c3dfd4d573b19c561d6970427aedb6f87417c5d9f",
+      "updated_at": "2026-12-26T04:30:45Z"
+    },
+    {
+      "id": "page:self-test",
+      "logical_id": "page:self-test",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/check-your-understanding/",
+      "title": "Check your understanding: Antikythera mechanism self test with explained answers",
+      "summary": "A retrieval-practice self-test on the Antikythera mechanism with at least 12 questions and explained answers, covering the discovery, the fragments and inscriptions, the gearing and dials, the sun, moon and planets, the 2005 CT scans, Hellenistic astronomy and the reconstructions.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "self-test"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:5d776c4c8ab4c8a3bfb87235c1d4bd9deca11e58166aee1ae13c8dab82976be5",
+      "reconciliation_fingerprint": "sha256:5ad24451923a7f417369f81faf772dde1f5534818acb62c17477f02f60106b44",
+      "updated_at": "2026-12-26T04:30:06Z"
+    },
+    {
+      "id": "page:sun-moon-and-planets",
+      "logical_id": "page:sun-moon-and-planets",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-sun-moon-and-planets-epicyclic/",
+      "title": "Sun, moon and planets",
+      "summary": "An explainer page on how the Antikythera mechanism modelled the sun, moon and the five planets: the front display, the sun and moon pointers, the lunar anomaly mechanism, epicyclic gearing, the 2021 UCL reconstruction in Scientific Reports, and what remains uncertain.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:16fa3c1f1be3a8716be2a03882e18feda60d68fc5eb59454739ceee34ed1f7bb",
+      "reconciliation_fingerprint": "sha256:745d1d11512cbf335c9677a406c38423be7b36ddd9f2bf907506696cf1aefc2e",
+      "updated_at": "2026-12-26T04:30:32Z"
+    },
+    {
+      "id": "page:timeline",
+      "logical_id": "page:timeline",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/timeline-the-antikythera-mechanism/",
+      "title": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction",
+      "summary": "A dated chronology of the Antikythera mechanism from its construction in antiquity through the shipwreck, the 1901 discovery, the early studies, the 2005 CT scans, the 2006 and 2008 Nature papers and the 2021 Scientific Reports reconstruction.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261226-antikythera-mechanism:page:b86d3e9cb3d3de7955f79e6e"
+      },
+      "tags": [
+        "the-antikythera-mechanism-what-the-surviving-fragm",
+        "timeline"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:d9043b84b3bd2d1484957604d9f5cc175e97bb6d95cf32df5dbcca2431dd0419",
+      "reconciliation_fingerprint": "sha256:633a5dc0d936424a2931a646460c88ad0009659ad782e5af033ca9409c5bbec2",
+      "updated_at": "2026-12-26T04:29:54Z"
+    }
+  ]
+}

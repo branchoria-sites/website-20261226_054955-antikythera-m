@@ -1,0 +1,364 @@
+{
+  "generated_at_utc": "2026-12-26T05:44:11.778599Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 14,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_index",
+      "title": "the Antikythera mechanism what the surviving fragm: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0",
+      "title": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "process_steps",
+        "cards_grid"
+      ],
+      "roles": [
+        "chronology",
+        "process",
+        "summary"
+      ],
+      "titles": [
+        "Antikythera Shipwreck Recovery Time line",
+        "Hellenistic Calendar Cycles on Antikythera",
+        "Reconstructing the Antikythera Cosmos Display"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7",
+      "title": "The 2005 CT scans: how X ray imaging revealed the hidden gears",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_snake",
+        "versus",
+        "orbital_rings"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "other"
+      ],
+      "titles": [
+        "2005 Antikythera Imaging Workflow",
+        "CT Scanning vs Surface Imaging",
+        "Antikythera Mechanism Physical Evidence"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126",
+      "title": "The fragments and inscriptions: what survives of the Antikythera mechanism",
+      "infographic_count": 3,
+      "templates": [
+        "cards_grid",
+        "geode",
+        "quadrant"
+      ],
+      "roles": [
+        "summary",
+        "other",
+        "comparison"
+      ],
+      "titles": [
+        "Antikythera Mechanism Fragment Inventory",
+        "Layers of Archaeological Evidence",
+        "Antikythera Mechanism Functionality"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.4,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a",
+      "title": "Further reading: books, papers and websites on the Antikythera mechanism",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_vertical",
+        "tree_map",
+        "quadrant"
+      ],
+      "roles": [
+        "chronology",
+        "taxonomy",
+        "comparison"
+      ],
+      "titles": [
+        "Antikythera Mechanism Research Time line",
+        "Hellenistic Astronomy Study Materials",
+        "Ancient Greek Gearwork Evidence Layers"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc",
+      "title": "The gear train in numbers: tooth counts, ratios and a data chart",
+      "infographic_count": 3,
+      "templates": [
+        "fact_box_sidebar",
+        "timeline_horizon",
+        "timeline_snake"
+      ],
+      "roles": [
+        "summary",
+        "chronology",
+        "chronology"
+      ],
+      "titles": [
+        "Antikythera Mechanism Physical Evidence",
+        "Astronomical Cycle Dial Types",
+        "Calculating Gear Train Ratios"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672",
+      "title": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "timeline_staircase",
+        "comparison_columns"
+      ],
+      "roles": [
+        "chronology",
+        "chronology",
+        "comparison"
+      ],
+      "titles": [
+        "Antikythera Mechanism Back Dials",
+        "Driving the Bronze Gear Train",
+        "Disputed Dial Interpretations"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257",
+      "title": "Glossary: Antikythera mechanism terms, gears and astronomy",
+      "infographic_count": 3,
+      "templates": [
+        "list_vertical",
+        "timeline_history",
+        "process_chevrons"
+      ],
+      "roles": [
+        "summary",
+        "chronology",
+        "process"
+      ],
+      "titles": [
+        "Mechanical Engineering of the Antikythera Mechanism",
+        "Astronomical Cycles in Ancient Greek Calendars",
+        "Imaging Technologies for Antikythera Fragments"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745",
+      "title": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "structure_taxonomy",
+        "comparison_columns"
+      ],
+      "roles": [
+        "process",
+        "taxonomy",
+        "comparison"
+      ],
+      "titles": [
+        "Antikythera Mechanism Astronomical Cycles",
+        "Engineering Specs of the Bronze Device",
+        "Debated Origins of the Mechanism"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.167,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29",
+      "title": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "pyramid_levels",
+        "process_chevrons"
+      ],
+      "roles": [
+        "process",
+        "taxonomy",
+        "process"
+      ],
+      "titles": [
+        "Antikythera Shipwreck History Time line",
+        "Roman Cargo at Antikythera Wreck",
+        "Antikythera Mechanism Recognition Steps"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073",
+      "title": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "cards_grid",
+        "venn"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "comparison"
+      ],
+      "titles": [
+        "Antikythera Mechanism Scientific Milestones",
+        "Types of Mechanism Inscriptions",
+        "Evidence vs Interpretation Methods"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.167,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83",
+      "title": "Reconstructing the Antikythera mechanism: competing models compared",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "venn",
+        "grid_stats"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "data"
+      ],
+      "titles": [
+        "Antikythera Mechanism Research Eras",
+        "Front Face Interpretations",
+        "Mechanism Physical Specifications"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.167,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e",
+      "title": "Check your understanding: Antikythera mechanism self test with explained answers",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_horizon",
+        "fact_box_sidebar",
+        "process_pipeline"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "process"
+      ],
+      "titles": [
+        "Antikythera Mechanism Imaging Evolution",
+        "Mechanical Evidence vs Reconstruction",
+        "Antikythera Mechanism Technical Specs"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.333,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859",
+      "title": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_vertical",
+        "myth_facts",
+        "structure_anatomy"
+      ],
+      "roles": [
+        "chronology",
+        "myth_busting",
+        "taxonomy"
+      ],
+      "titles": [
+        "Pin and Slot Lunar Motion Mechanics",
+        "Epicyclic Gearing Concept Comparison",
+        "UCL Reconstruction Evidence Pillars"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004",
+      "title": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "cards_grid",
+        "process_steps"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "process"
+      ],
+      "titles": [
+        "Antikythera Mechanism Discovery Time line",
+        "Dating Evidence for Antikythera",
+        "Evolution of Cosmos Modeling"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

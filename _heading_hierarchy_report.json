@@ -1,0 +1,1374 @@
+{
+  "site_id": "captain-20261226-antikythera-mechanism",
+  "status": "measured",
+  "pages_read": 15,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why this matters",
+            "position": 964,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 5537,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 5681,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Discovery and survival: from shipwreck to 82 fragments",
+            "position": 11160,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the fragments and inscriptions reveal",
+            "position": 22451,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How the gearing modelled calendars, eclipses and the Games",
+            "position": 31444,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Tooth counts, ratios and the 2005 CT scans",
+            "position": 44010,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The sun, moon and planets: epicycles, pin-and-slot and the 2021 UCL model",
+            "position": 58204,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Competing reconstructions and what remains uncertain",
+            "position": 71229,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What this guide covers—and what it deliberately leaves out",
+            "position": 84515,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use this guide",
+            "position": 85350,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 86044,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_ct_scans_2005_4af8f7.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The 2005 CT scans: how X ray imaging revealed the hidden gears",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1283,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 5202,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 5346,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: what 2005 changed",
+            "position": 6701,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the fragments needed imaging",
+            "position": 20830,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 2005 CT scans: how they worked",
+            "position": 32513,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the scans revealed",
+            "position": 43350,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading the inscriptions: PTM and surface imaging",
+            "position": 54409,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "From scans to reconstructions",
+            "position": 65882,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Limits of the evidence",
+            "position": 73886,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 84487,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The fragments and inscriptions: what survives of the Antikythera mechanism",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1312,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 9309,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 9453,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning objectives",
+            "position": 10882,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: a third of a machine and part of its manual",
+            "position": 12333,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What survives: fragments A–G and 1–75",
+            "position": 19801,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The inscriptions act as a partial user manual",
+            "position": 34911,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the back-dial labels and month names reveal",
+            "position": 50214,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the cover inscriptions say about the front display",
+            "position": 59635,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What is lost, and what that prevents",
+            "position": 73142,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How researchers read the hidden text",
+            "position": 90774,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 105452,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_further_reading_e99a0a.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Further reading: books, papers and websites on the Antikythera mechanism",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1396,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 2398,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 2542,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use this list",
+            "position": 4159,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The core scientific papers",
+            "position": 5950,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Museum and project websites",
+            "position": 9255,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Documentaries and talks",
+            "position": 10504,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "For students and teachers",
+            "position": 12457,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A note on what could not be verified",
+            "position": 13840,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Further reading",
+            "position": 15054,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 41974,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The gear train in numbers: tooth counts, ratios and a data chart",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1129,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 6000,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 6144,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: what the fragments confirm, and what they do not",
+            "position": 7665,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading the gear train as a table",
+            "position": 13912,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Confirmed tooth counts and the main gears",
+            "position": 27264,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "From tooth counts to cycle ratios",
+            "position": 37684,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How closely the numbers match the sky",
+            "position": 44708,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the 2021 reconstruction adds",
+            "position": 48863,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Data chart: cycles compared",
+            "position": 55394,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a reader should take away about the numbers",
+            "position": 61653,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 67963,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_gearing_and_dials_d96672.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1338,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 6155,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 6299,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: five cycles, two spirals and a set of subsidiary dials",
+            "position": 7719,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The main drive and the calendar: how one crank drives everything",
+            "position": 28166,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Metonic dial: 235 months squeezed into five turns",
+            "position": 39880,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Saros and Exeligmos dials: predicting eclipses from a repeating pattern",
+            "position": 52360,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Callippic and Olympiad dials: a correction and a reinterpretation",
+            "position": 64873,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Games dial and why effective years are in the machine",
+            "position": 76976,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked example: how the ratios produce the cycles",
+            "position": 83226,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the dials were for—and where the evidence stops",
+            "position": 96847,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 108688,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_glossary_407257.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Glossary: Antikythera mechanism terms, gears and astronomy",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 1278,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 1422,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 3081,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use this glossary",
+            "position": 5589,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Gears and mechanics",
+            "position": 10807,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Calendars and cycles",
+            "position": 26522,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Astronomy",
+            "position": 37434,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Archaeology and imaging",
+            "position": 48666,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 66645,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_hellenistic_astronomy_and_technolo_964745.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1426,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 2696,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 2840,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning objectives",
+            "position": 7051,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What Hellenistic astronomy the mechanism encodes",
+            "position": 8501,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The mechanism as a working model of the heavens",
+            "position": 23157,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Greek mechanical technology: a culture of precision",
+            "position": 36978,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Who made it, where, and when?",
+            "position": 50623,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Literary evidence for Greek planetaria",
+            "position": 61697,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why it changes the history of science",
+            "position": 69262,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What remains open",
+            "position": 81090,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 91921,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_how_it_was_found_325f29.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 1505,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 1649,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 3154,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning objectives",
+            "position": 11999,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Antikythera wreck and its cargo",
+            "position": 12635,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The sponge divers' discovery, 1900–1901",
+            "position": 29979,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Recognising the mechanism",
+            "position": 56742,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The National Archaeological Museum, Athens",
+            "position": 70391,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Later excavations and the wreck today",
+            "position": 76398,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the discovery story changes how you read the mechanism",
+            "position": 88095,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 93586,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "the Antikythera mechanism what the surviving fragm: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in the Antikythera mechanism what the surviving fragm",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1367,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Continue through the archive",
+            "position": 3932,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More from this archive",
+            "position": 4087,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What counts as a primary source here",
+            "position": 5609,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The mechanism's own inscriptions",
+            "position": 7798,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Discovery and museum records",
+            "position": 16865,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The scientific papers",
+            "position": 23252,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Ancient literary evidence",
+            "position": 48570,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to read the sources",
+            "position": 54557,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Primary sources",
+            "position": 63556,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 76471,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Reconstructing the Antikythera mechanism: competing models compared",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1123,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 5616,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 5760,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The verdict in brief",
+            "position": 10640,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Quick comparison blocks",
+            "position": 21686,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The first reconstructions: Price and Wright",
+            "position": 30998,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 2006–2008 Freeth models",
+            "position": 41098,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 2021 UCL model",
+            "position": 46996,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Alternative models and critiques",
+            "position": 60291,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Comparing the models",
+            "position": 72510,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What is settled and what is not",
+            "position": 88517,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 101195,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Check your understanding: Antikythera mechanism self test with explained answers",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1300,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use this self-test",
+            "position": 2137,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 2597,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 2741,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Questions on discovery and evidence",
+            "position": 4464,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Questions on the gearing and dials",
+            "position": 17971,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Questions on the sun, moon and planets",
+            "position": 27352,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Questions on reconstructions and significance",
+            "position": 33670,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Answers and explanations at a glance",
+            "position": 51083,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 53995,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1405,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Course navigation",
+            "position": 6825,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Other lessons in this course",
+            "position": 6969,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The front display: a moving cosmos",
+            "position": 8578,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Sun and Moon: a pointer, and a clever fix for an awkward orbit",
+            "position": 23280,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The pin-and-slot in plain terms",
+            "position": 29577,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The five planets: what the machine says, and what cannot be checked",
+            "position": 33098,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Epicyclic gearing explained",
+            "position": 42802,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "In engineering",
+            "position": 43870,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "In ancient astronomy",
+            "position": 47994,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 2021 UCL reconstruction",
+            "position": 55511,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What remains uncertain",
+            "position": 74963,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 87178,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "the_Antikythera_mechanism_what_the_7dc9c0_timeline_16c004.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1310,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Continue through the archive",
+            "position": 8439,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More from this archive",
+            "position": 8594,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Timeline at a glance",
+            "position": 9987,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The ancient world: construction and use",
+            "position": 33551,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The shipwreck",
+            "position": 41526,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Rediscovery and early study, 1900–1976",
+            "position": 45758,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The CT era, 2005–2018",
+            "position": 61797,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 2021 reconstruction and after",
+            "position": 73171,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading the timeline",
+            "position": 81746,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 90964,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,5430 @@
+{
+ "nodes": [
+  {
+   "id": "/the-antikythera-mechanism/",
+   "label": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator",
+   "kind": "page",
+   "words": 1486
+  },
+  {
+   "id": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "label": "The 2005 CT scans: how X ray imaging revealed the hidden gears",
+   "kind": "page",
+   "words": 1874
+  },
+  {
+   "id": "/the-fragments-and-inscriptions/",
+   "label": "The fragments and inscriptions: what survives of the Antikythera mechanism",
+   "kind": "page",
+   "words": 2238
+  },
+  {
+   "id": "/further-reading-books-papers/",
+   "label": "Further reading: books, papers and websites on the Antikythera mechanism",
+   "kind": "page",
+   "words": 2320
+  },
+  {
+   "id": "/the-gear-train-in-numbers-tooth-counts/",
+   "label": "The gear train in numbers: tooth counts, ratios and a data chart",
+   "kind": "page",
+   "words": 2373
+  },
+  {
+   "id": "/the-gearing-and-dials-metonic-saros/",
+   "label": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles",
+   "kind": "page",
+   "words": 2392
+  },
+  {
+   "id": "/glossary-antikythera-mechanism-terms/",
+   "label": "Glossary: Antikythera mechanism terms, gears and astronomy",
+   "kind": "page",
+   "words": 1342
+  },
+  {
+   "id": "/hellenistic-astronomy-and-technology/",
+   "label": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology",
+   "kind": "page",
+   "words": 1911
+  },
+  {
+   "id": "/how-the-antikythera-mechanism-was-found/",
+   "label": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers",
+   "kind": "page",
+   "words": 1496
+  },
+  {
+   "id": "/primary-sources-the-antikythera/",
+   "label": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records",
+   "kind": "page",
+   "words": 1998
+  },
+  {
+   "id": "/reconstructions-compared/",
+   "label": "Reconstructing the Antikythera mechanism: competing models compared",
+   "kind": "page",
+   "words": 2158
+  },
+  {
+   "id": "/check-your-understanding/",
+   "label": "Check your understanding: Antikythera mechanism self test with explained answers",
+   "kind": "page",
+   "words": 2304
+  },
+  {
+   "id": "/the-sun-moon-and-planets-epicyclic/",
+   "label": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction",
+   "kind": "page",
+   "words": 2059
+  },
+  {
+   "id": "/timeline-the-antikythera-mechanism/",
+   "label": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction",
+   "kind": "page",
+   "words": 2098
+  }
+ ],
+ "edges": [
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "/the-fragments-and-inscriptions/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "/timeline-the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.mdpi.com/2571-9408/4/4/211",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.peasa.eu/site/article/view/2",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://phys.org/news/2024-06-gravitational-antikythera-mechanism-mystery.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.gla.ac.uk/news/archiveofnews/2024/june/headline_1086643_en.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://phys.org/news/2024-06-gravitational-antikythera-mechanism-mystery.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.bbc.co.uk/programmes/p047wnls",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://phys.org/news/2024-06-gravitational-antikythera-mechanism-mystery.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://openalex.org/works/W30611748",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://openalex.org/works/W30611748",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://pos.sissa.it/170/022",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://pos.sissa.it/170/007",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://openalex.org/works/W2009291523",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://openalex.org/works/W2009291523",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://openalex.org/works/W2009291523",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.mdpi.com/2571-9408/4/4/211",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.mdpi.com/2571-9408/4/4/211",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.peasa.eu/site/article/view/2",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://openalex.org/works/W2009291523",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.mdpi.com/2571-9408/4/4/211",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.peasa.eu/site/article/view/2",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.mdpi.com/2571-9408/4/4/211",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.mdpi.com/2571-9408/4/4/211",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.peasa.eu/site/article/view/2",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.peasa.eu/site/article/view/2",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://phys.org/news/2024-06-gravitational-antikythera-mechanism-mystery.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-antikythera-mechanism/",
+   "target": "https://www.mdpi.com/2571-9408/4/4/211",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/the-fragments-and-inscriptions/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.radiologyinfo.org/en/info/ct",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.radiologyinfo.org/en/info/ct",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.radiologyinfo.org/en/info/ct",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.radiologyinfo.org/en/info/ct",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.radiologyinfo.org/en/info/ct",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.slideserve.com/cole-lynn/computed-tomography-scanco-user-meeting-2005",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.radiologyinfo.org/en/gallery/video/5015",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.slideserve.com/cole-lynn/computed-tomography-scanco-user-meeting-2005",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226198/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.slideserve.com/cole-lynn/computed-tomography-scanco-user-meeting-2005",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.thearchaeologist.org/blog/he-antikythera-calculation-mechanism-reveals-new-secrets",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "/timeline-the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://the-past.com/world-archaeology/108/feature/the-antikythera-mechanism-an-ancient-greek-machine-rewriting-the-history-of-technology/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.euronews.com/2026/07/20/the-antikythera-mechanism-ancient-greek-computer-that-predicted-eclipses",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://openalex.org/works/W30611748",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.euronews.com/2026/07/20/the-antikythera-mechanism-ancient-greek-computer-that-predicted-eclipses",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.euronews.com/2026/07/20/the-antikythera-mechanism-ancient-greek-computer-that-predicted-eclipses",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://openalex.org/works/W30611748",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.euronews.com/2026/07/20/the-antikythera-mechanism-ancient-greek-computer-that-predicted-eclipses",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.euronews.com/2026/07/20/the-antikythera-mechanism-ancient-greek-computer-that-predicted-eclipses",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.euronews.com/2026/07/20/the-antikythera-mechanism-ancient-greek-computer-that-predicted-eclipses",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103275",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.euronews.com/2026/07/20/the-antikythera-mechanism-ancient-greek-computer-that-predicted-eclipses",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.euronews.com/2026/07/20/the-antikythera-mechanism-ancient-greek-computer-that-predicted-eclipses",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://the-past.com/world-archaeology/108/feature/the-antikythera-mechanism-an-ancient-greek-machine-rewriting-the-history-of-technology/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.euronews.com/2026/07/20/the-antikythera-mechanism-ancient-greek-computer-that-predicted-eclipses",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://historydebunk.com/issues/2026-10-23",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://openalex.org/works/W2172176758",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://new.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://www.mpiwg-berlin.mpg.de/research/projects/inscriptions-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "/primary-sources-the-antikythera/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "/the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
+   "target": "/timeline-the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://livephysics.com/cheat-sheets/engineering-gear-train-design-ratios/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://reuven.tools/tools/gear-ratio/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://industrialcalculators.com/gear-train-calculator/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://machinecalcs.com/gear-tooth-ratio-calculator",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.ratiocalculator.net/gear-ratio-calculator/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://machinecalcs.com/gear-tooth-ratio-calculator",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://reuven.tools/tools/gear-ratio/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://livephysics.com/cheat-sheets/engineering-gear-train-design-ratios/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://industrialcalculators.com/gear-train-calculator/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://metricmech.com/articles/spur-gear-calculation",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://powertrain.hewland.com/hub/gearbox-tooth-count-selection/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://industrialcalculators.com/gear-train-calculator/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://metricmech.com/articles/spur-gear-calculation",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://machinecalcs.com/gear-tooth-ratio-calculator",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://industrialcalculators.com/gear-train-calculator/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://metricmech.com/articles/spur-gear-calculation",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://livephysics.com/cheat-sheets/engineering-gear-train-design-ratios/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://reuven.tools/tools/gear-ratio/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://livephysics.com/cheat-sheets/engineering-gear-train-design-ratios/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://industrialcalculators.com/gear-train-calculator/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://machinecalcs.com/gear-tooth-ratio-calculator",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/the-fragments-and-inscriptions/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "/timeline-the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/node/16.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/node/16.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://applets.co.uk/antikythera/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://applets.co.uk/antikythera/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.antikytheramechanism.com/howitworks.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.antikytheramechanism.com/howitworks.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.taylorfrancis.com/books/mono/10.1201/9781003220435/encyclopedia-astronomy-astrophysics-murdin",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.taylorfrancis.com/books/mono/10.1201/9781003220435/encyclopedia-astronomy-astrophysics-murdin",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/node/16.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://applets.co.uk/antikythera/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scixplorer.org/#abs/2008Natur.454..614F",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/node/16.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.antikytheramechanism.com/howitworks.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://scanet.org/an-ancient-greek-machine-used-gears-and-a-dial-to-predict-eclipse-possibilities/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://dev.to/ancientbiotechnology/checking-the-antikythera-mechanisms-calendar-maths-with-20-lines-of-python-311h",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://mysteriesdept.com/mysteries/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gearing-and-dials-metonic-saros/",
+   "target": "https://antikythera.mpiwg-berlin.mpg.de/astronomicalcycles.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/primary-sources-the-antikythera/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.computerhistory.org/revolution/story/42",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.jstor.org/stable/1087110",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://jps.library.utoronto.ca/index.php/aestimatio/article/view/29828",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-antikythera-mechanism-terms/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "/the-fragments-and-inscriptions/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://pos.sissa.it/170/038",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.bbc.com/audio/play/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://pos.sissa.it/170/018",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://pos.sissa.it/170/018",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://pos.sissa.it/170/007",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.ekathimerini.com/opinion/interviews/1182202/antikythera-mechanism-a-crowning-achievement-of-ancient-technology/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.ekathimerini.com/opinion/interviews/1182202/antikythera-mechanism-a-crowning-achievement-of-ancient-technology/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.sciencenewstoday.org/antikythera-mechanism-the-2000-year-old-computer-that-shouldnt-exist",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://pos.sissa.it/170/018",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.sciencenewstoday.org/antikythera-mechanism-the-2000-year-old-computer-that-shouldnt-exist",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.bbc.com/audio/play/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.bbc.com/audio/play/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/17/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://kotsanas.com/news/the-antikythera-mechanism-the-first-computer-in-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://pos.sissa.it/170/038",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.ekathimerini.com/opinion/interviews/1182202/antikythera-mechanism-a-crowning-achievement-of-ancient-technology/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.sciencenewstoday.org/antikythera-mechanism-the-2000-year-old-computer-that-shouldnt-exist",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.ekathimerini.com/opinion/interviews/1182202/antikythera-mechanism-a-crowning-achievement-of-ancient-technology/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.bbc.com/audio/play/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.bbc.com/audio/play/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://pos.sissa.it/170/038",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://pos.sissa.it/170/038",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/17/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://isaw.nyu.edu/research/antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/hellenistic-astronomy-and-technology/",
+   "target": "https://www.bbc.com/audio/play/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/the-fragments-and-inscriptions/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "/timeline-the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.popularmechanics.com/science/archaeology/a74065158/ancient-computer-antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://globalfinds.uk/find/137-the-antikythera-mechanism-an-ancient-greek-computer-from-a-shipwreck",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://globalfinds.uk/find/137-the-antikythera-mechanism-an-ancient-greek-computer-from-a-shipwreck",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://daily.jstor.org/the-antikythera-shipwreck-keeps-revealing-wonders/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.history.co.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://daily.jstor.org/the-antikythera-shipwreck-keeps-revealing-wonders/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://truthinstone.com/sites/antikythera-wreck-and-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/antikythera-mechanism-the-oldest-mechanical-universe-in-its-scientific-milieu/F5886F8EF58B0583F7B1732092D5142C",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/antikythera-mechanism-the-oldest-mechanical-universe-in-its-scientific-milieu/F5886F8EF58B0583F7B1732092D5142C",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://truthinstone.com/sites/antikythera-wreck-and-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://daily.jstor.org/the-antikythera-shipwreck-keeps-revealing-wonders/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://daily.jstor.org/the-antikythera-shipwreck-keeps-revealing-wonders/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://repository.lsu.edu/gradschool_theses/870/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://daily.jstor.org/the-antikythera-shipwreck-keeps-revealing-wonders/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/antikythera-mechanism-the-oldest-mechanical-universe-in-its-scientific-milieu/F5886F8EF58B0583F7B1732092D5142C",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.popularmechanics.com/science/archaeology/a74065158/ancient-computer-antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.nationalgeographic.com/premium/article/ancient-shipwreck-antikythera-dial-destainy",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.popularmechanics.com/science/archaeology/a74065158/ancient-computer-antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.popularmechanics.com/science/archaeology/a74065158/ancient-computer-antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.nationalgeographic.com/premium/article/ancient-shipwreck-antikythera-dial-destainy",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.popularmechanics.com/science/archaeology/a74065158/ancient-computer-antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.popularmechanics.com/science/archaeology/a74065158/ancient-computer-antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://globalfinds.uk/find/137-the-antikythera-mechanism-an-ancient-greek-computer-from-a-shipwreck",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.popularmechanics.com/science/archaeology/a74065158/ancient-computer-antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.nationalgeographic.com/premium/article/ancient-shipwreck-antikythera-dial-destainy",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://daily.jstor.org/the-antikythera-shipwreck-keeps-revealing-wonders/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://globalfinds.uk/find/137-the-antikythera-mechanism-an-ancient-greek-computer-from-a-shipwreck",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.sciencenewstoday.org/antikythera-mechanism-the-2000-year-old-computer-that-shouldnt-exist",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://scienceblog.com/antikythera-mechanism-recovered-roman-shipwreck-1901-turned-hand/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://globalfinds.uk/find/137-the-antikythera-mechanism-an-ancient-greek-computer-from-a-shipwreck",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.namuseum.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://globalfinds.uk/find/137-the-antikythera-mechanism-an-ancient-greek-computer-from-a-shipwreck",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://globalfinds.uk/find/137-the-antikythera-mechanism-an-ancient-greek-computer-from-a-shipwreck",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.namuseum.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.history.co.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://scienceblog.com/antikythera-mechanism-recovered-roman-shipwreck-1901-turned-hand/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.historybytes.app/en/blog/antikythera-mechanism-what-the-ancient-computer-really-could-do/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.history.co.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.namuseum.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.namuseum.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://globalfinds.uk/find/137-the-antikythera-mechanism-an-ancient-greek-computer-from-a-shipwreck",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://repository.lsu.edu/gradschool_theses/870/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.express.co.uk/news/science/1629608/archaeology-lost-face-hercules-revealed-first-time-2000-years-shipwreck-dive-antikythera",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://pos.sissa.it/170/006",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.namuseum.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.bbc.co.uk/programmes/p047wnls",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.express.co.uk/news/science/1629608/archaeology-lost-face-hercules-revealed-first-time-2000-years-shipwreck-dive-antikythera",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://daily.jstor.org/the-antikythera-shipwreck-keeps-revealing-wonders/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.history.co.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://daily.jstor.org/the-antikythera-shipwreck-keeps-revealing-wonders/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.popularmechanics.com/science/archaeology/a74065158/ancient-computer-antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://scienceblog.com/antikythera-mechanism-recovered-roman-shipwreck-1901-turned-hand/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-mechanism-was-found/",
+   "target": "https://www.sciencenewstoday.org/antikythera-mechanism-the-2000-year-old-computer-that-shouldnt-exist",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "/the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "/the-fragments-and-inscriptions/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "/timeline-the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://openalex.org/works/W30611748",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://openalex.org/works/W30611748",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://openalex.org/works/W30611748",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://pos.sissa.it/170/029",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.namuseum.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.namuseum.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103275",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://openalex.org/works/W30611748",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://pos.sissa.it/170/022",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://pos.sissa.it/170/029",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://pos.sissa.it/170/034",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://pos.sissa.it/170/038",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://pos.sissa.it/170/029",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://pos.sissa.it/170/034",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://pos.sissa.it/170/038",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://arxiv.org/abs/2403.00040",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.antikythera-mechanism.gr/data/fragments",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/primary-sources-the-antikythera/",
+   "target": "https://openalex.org/works/W30611748",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "/primary-sources-the-antikythera/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "/the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://metro.co.uk/2017/05/17/what-is-the-antikythera-mechanism-where-to-see-the-replica-of-the-worlds-first-computer-6642737/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.bbc.co.uk/programmes/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://metro.co.uk/2017/05/17/what-is-the-antikythera-mechanism-where-to-see-the-replica-of-the-worlds-first-computer-6642737/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.bbc.co.uk/programmes/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.bbc.co.uk/programmes/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://pos.sissa.it/170/036",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://pos.sissa.it/170/029",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://pos.sissa.it/170/018",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://pos.sissa.it/170/034",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://metro.co.uk/2017/05/17/what-is-the-antikythera-mechanism-where-to-see-the-replica-of-the-worlds-first-computer-6642737/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "http://naturedocumentaries.org/9444/virtual-reconstruction-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.bbc.co.uk/programmes/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.bbc.co.uk/programmes/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.bbc.co.uk/programmes/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.bbc.co.uk/programmes/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/primary-sources-the-antikythera/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/the-fragments-and-inscriptions/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/timeline-the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://mockonline.uz/reading/86897d88-0ca0-48db-bce7-48b405680486",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://pos.sissa.it/170/029",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.mdpi.com/2571-9408/4/4/211",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://everything.explained.today/Antikythera_mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nextbandielts.com/ielts-reading-answers/the-antikythera-mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.earth.com/science/what-is-the-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://everything.explained.today/Antikythera_mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.mdpi.com/2571-9408/4/4/211",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.popularmechanics.com/science/archaeology/a70963756/hidden-computer-roman-empire-secret-study/",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://pos.sissa.it/170/022",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://jps.library.utoronto.ca/index.php/aestimatio/article/view/29828",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://curiosityera.com/mystery/what-remains-unexplained-about-the-antikythera-mechanism-an-ancient-engineering-mystery",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/primary-sources-the-antikythera/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/the-antikythera-mechanism/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/the-fragments-and-inscriptions/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/antikythera-mechanism-the-oldest-mechanical-universe-in-its-scientific-milieu/F5886F8EF58B0583F7B1732092D5142C",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/antikythera-mechanism-the-oldest-mechanical-universe-in-its-scientific-milieu/F5886F8EF58B0583F7B1732092D5142C",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/antikythera-mechanism-the-oldest-mechanical-universe-in-its-scientific-milieu/F5886F8EF58B0583F7B1732092D5142C",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/antikythera-mechanism-the-oldest-mechanical-universe-in-its-scientific-milieu/F5886F8EF58B0583F7B1732092D5142C",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/antikythera-mechanism-the-oldest-mechanical-universe-in-its-scientific-milieu/F5886F8EF58B0583F7B1732092D5142C",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/antikythera-mechanism-the-oldest-mechanical-universe-in-its-scientific-milieu/F5886F8EF58B0583F7B1732092D5142C",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/antikythera-mechanism-the-oldest-mechanical-universe-in-its-scientific-milieu/F5886F8EF58B0583F7B1732092D5142C",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.sciencing.com/2338940/antikythera-mechanism-scientists-reconstructed-2000-year-old-greek-computer-found-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.taylorfrancis.com/books/edit/10.1201/9781003144465/epicyclic-gearing-chandrasekaran",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.researchsquare.com/article/rs-10333250/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://phys.org/news/2024-06-gravitational-antikythera-mechanism-mystery.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/nature05357",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-sun-moon-and-planets-epicyclic/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/further-reading-books-papers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/glossary-antikythera-mechanism-terms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/reconstructions-compared/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/the-fragments-and-inscriptions/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.nationalgeographic.com/premium/article/ancient-shipwreck-antikythera-dial-destainy",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://pos.sissa.it/170/022",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.nationalgeographic.com/premium/article/ancient-shipwreck-antikythera-dial-destainy",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/abs/antiquity-gears-from-the-greeks-the-antikythera-mechanisma-calendar-computer-from-ca-80-bc-by-derek-de-solla-price-new-york-science-history-publications-1975-pp-70-850/FE15F43B6402013E69290399B06DF03E",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://pos.sissa.it/170/022",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.bbc.co.uk/programmes/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://jps.library.utoronto.ca/index.php/aestimatio/article/view/29828",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://phys.org/news/2024-06-gravitational-antikythera-mechanism-mystery.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.computerhistory.org/revolution/story/42",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.nationalgeographic.com/premium/article/ancient-shipwreck-antikythera-dial-destainy",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.nationalgeographic.com/premium/article/ancient-shipwreck-antikythera-dial-destainy",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.nationalgeographic.com/premium/article/ancient-shipwreck-antikythera-dial-destainy",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://antikythera.org.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/abs/antiquity-gears-from-the-greeks-the-antikythera-mechanisma-calendar-computer-from-ca-80-bc-by-derek-de-solla-price-new-york-science-history-publications-1975-pp-70-850/FE15F43B6402013E69290399B06DF03E",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/abs/antiquity-gears-from-the-greeks-the-antikythera-mechanisma-calendar-computer-from-ca-80-bc-by-derek-de-solla-price-new-york-science-history-publications-1975-pp-70-850/FE15F43B6402013E69290399B06DF03E",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://pos.sissa.it/170/022",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://pos.sissa.it/170/034",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://pos.sissa.it/170/022",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.antikythera-mechanism.gr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.bbc.co.uk/programmes/m0024x0g",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://jps.library.utoronto.ca/index.php/aestimatio/article/view/29828",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/books/abs/construction-of-time-in-antiquity/intellectual-background-of-the-antikythera-mechanism/CCB56646C599A7B8FAB9D3617F34C549",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://jps.library.utoronto.ca/index.php/aestimatio/article/view/29828",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207430",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://arstechnica.com/science/2021/03/scientists-solve-another-piece-of-the-puzzling-antikythera-mechanism/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://phys.org/news/2024-06-gravitational-antikythera-mechanism-mystery.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://pos.sissa.it/170/022",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/abs/antiquity-gears-from-the-greeks-the-antikythera-mechanisma-calendar-computer-from-ca-80-bc-by-derek-de-solla-price-new-york-science-history-publications-1975-pp-70-850/FE15F43B6402013E69290399B06DF03E",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.computerhistory.org/revolution/story/42",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://journal.equinoxpub.com/JMA/article/view/974",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://phys.org/news/2024-06-gravitational-antikythera-mechanism-mystery.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-the-antikythera-mechanism/",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
+   "kind": "cites"
+  }
+ ]
+}

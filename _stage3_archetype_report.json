@@ -1,0 +1,121 @@
+{
+  "pages": [
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 0,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "The 2005 CT scans: how X ray imaging revealed the hidden gears"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "The fragments and inscriptions: what survives of the Antikythera mechanism"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 23,
+      "page_role": "further_reading",
+      "source": "front_matter",
+      "title": "Further reading: books, papers and websites on the Antikythera mechanism"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 3,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "The gear train in numbers: tooth counts, ratios and a data chart"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 0,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 38,
+      "page_role": "glossary",
+      "source": "front_matter",
+      "title": "Glossary: Antikythera mechanism terms, gears and astronomy"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 10,
+      "page_role": "primary_sources",
+      "source": "front_matter",
+      "title": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "Reconstructing the Antikythera mechanism: competing models compared"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 16,
+      "page_role": "check_understanding",
+      "source": "front_matter",
+      "title": "Check your understanding: Antikythera mechanism self test with explained answers"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 0,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 15,
+      "page_role": "timeline",
+      "source": "front_matter",
+      "title": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction"
+    }
+  ],
+  "role_counts": {
+    "check_understanding": 1,
+    "further_reading": 1,
+    "glossary": 1,
+    "lesson": 8,
+    "overview": 1,
+    "primary_sources": 1,
+    "timeline": 1
+  },
+  "schema_version": 1,
+  "site": {
+    "archetype": "educational",
+    "brief_chars": 5216,
+    "confidence": "high",
+    "scores": {},
+    "site_plan_found": true,
+    "source": "config",
+    "workflow_config_found": true
+  }
+}

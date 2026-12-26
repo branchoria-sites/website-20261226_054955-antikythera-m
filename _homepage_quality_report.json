@@ -1,0 +1,13 @@
+{
+  "audience_mode": "production",
+  "qa_mode_enabled": false,
+  "test_view_switcher_enabled": false,
+  "home_shape_variant": "vertical",
+  "home_shape_variant_auto": "catalog",
+  "home_shape_hierarchy_viz": "cluster-diagram",
+  "home_shape_selection_strategy": "legacy-resolvers",
+  "copy_policy": "polished",
+  "hero_title": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator",
+  "hero_description": "The single most important thing to understand about the Antikythera mechanism is that it is not a myth, a clockwork toy or an isolated freak. It is a surviving bronze geared calculator from the Hellenistic world that modelled the Sun, Moon and planets, tracked several calendars and predicted eclipses.",
+  "weak_landing_copy": []
+}
