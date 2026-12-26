@@ -227,7 +227,7 @@
           <tspan x="0.0" dy="0.00px">Radiography</tspan>
         </text>
         <rect id="ITEM_1_HEAD_FRAME" x="-135" y="0" width="270" height="51" fill="none"/>
-        <text id="ITEM_1_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="0.0" y="60.0" data-bg-id="ITEM_1_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24.5">
+        <text id="ITEM_1_BODY" text-anchor="middle" font-size="25" fill="var(--primary-text)" x="0.0" y="60.0" data-bg-id="ITEM_1_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
           <tspan x="0.0" dy="0.00px">X-ray scans reveal thirty</tspan>
           <tspan x="0.0" dy="26.45px">interlocking gears</tspan>
         </text>
@@ -249,7 +249,7 @@
           <tspan x="0.0" dy="0.00px">1990s X-rays</tspan>
         </text>
         <rect id="ITEM_2_HEAD_FRAME" x="-135" y="0" width="270" height="51" fill="none"/>
-        <text id="ITEM_2_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="-0.5" y="60.0" data-bg-id="ITEM_2_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24.5">
+        <text id="ITEM_2_BODY" text-anchor="middle" font-size="25" fill="var(--primary-text)" x="-0.5" y="60.0" data-bg-id="ITEM_2_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
           <tspan x="-0.5" dy="0.00px">Michael Wright produces new</tspan>
           <tspan x="-0.5" dy="26.45px">imaging results</tspan>
         </text>
@@ -271,7 +271,7 @@
           <tspan x="0.0" dy="0.00px">Tomography</tspan>
         </text>
         <rect id="ITEM_3_HEAD_FRAME" x="-135" y="0" width="270" height="51" fill="none"/>
-        <text id="ITEM_3_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="-0.5" y="60.0" data-bg-id="ITEM_3_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24.5">
+        <text id="ITEM_3_BODY" text-anchor="middle" font-size="25" fill="var(--primary-text)" x="-0.5" y="60.0" data-bg-id="ITEM_3_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
           <tspan x="-0.5" dy="0.00px">Microfocus scans expose</tspan>
           <tspan x="-0.5" dy="26.45px">three-dimensional gearwork</tspan>
         </text>
@@ -293,7 +293,7 @@
           <tspan x="0.0" dy="0.00px">Modern Legibility</tspan>
         </text>
         <rect id="ITEM_4_HEAD_FRAME" x="-135" y="0" width="270" height="51" fill="none"/>
-        <text id="ITEM_4_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="0.0" y="60.0" data-bg-id="ITEM_4_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24.5">
+        <text id="ITEM_4_BODY" text-anchor="middle" font-size="25" fill="var(--primary-text)" x="0.0" y="60.0" data-bg-id="ITEM_4_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
           <tspan x="0.0" dy="0.00px">Advanced imaging reveals</tspan>
           <tspan x="0.0" dy="26.45px">thousands of Greek</tspan>
           <tspan x="0.0" dy="26.45px">characters</tspan>

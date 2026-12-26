@@ -1,12 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T05:42:51Z",
-  "source_site_id": "captain-20261226-antikythera-mechanism",
-  "status": "disabled",
+  "generated_at": "2026-12-26T06:54:50Z",
+  "source_site_id": "the-antikythera-mechanism",
   "approved_relationship_count": 0,
   "rendered_group_count": 0,
   "rendered_link_count": 0,
-  "rendered_site_link_count": 0,
   "underfilled_source_page_ids": [],
-  "failures": []
+  "failures": [],
+  "status": "ok"
 }

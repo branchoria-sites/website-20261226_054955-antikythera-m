@@ -3,7 +3,7 @@ layout: default
 title: "About The Antikythera Mechanism"
 permalink: /about/
 description: "What The Antikythera Mechanism covers and how its content is produced."
-last_modified_at: "2026-12-26 05:42:51"
+last_modified_at: "2026-12-26 06:54:50"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -60,14 +60,14 @@ Coverage is not sold. Commercial considerations never determine which topics are
 
 ## Corrections {#corrections}
 
-If you find an error, report it via [the public issue tracker](https://github.com/branchoria-sites/website/issues). Confirmed errors are corrected and the page's updated date is revised.
+If you find an error, report it via [the public issue tracker](https://github.com/branchoria-sites/website-20261226_054955-antikythera-m/issues). Confirmed errors are corrected and the page's updated date is revised.
 
 ## Updates {#updates}
 
-- 2026-12-26: Site generated and published. See the [project repository](https://github.com/branchoria-sites/website) for the source history.
+- 2026-12-26: Site generated and published. See the [project repository](https://github.com/branchoria-sites/website-20261226_054955-antikythera-m) for the source history.
 
 Pages are reviewed and revised as the site is updated over time; the version published here is the current one. See also the [Privacy Policy](../privacy-policy/) and [Terms](../terms/).
 
 ## Contact {#contact}
 
-Corrections and feedback are welcome via [the public issue tracker](https://github.com/branchoria-sites/website/issues).
+Corrections and feedback are welcome via [the public issue tracker](https://github.com/branchoria-sites/website-20261226_054955-antikythera-m/issues).

@@ -4,7 +4,7 @@
    "id": "/the-antikythera-mechanism/",
    "label": "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator",
    "kind": "page",
-   "words": 1486
+   "words": 1415
   },
   {
    "id": "/the-2005-ct-scans-how-x-ray-imaging/",
@@ -22,67 +22,67 @@
    "id": "/further-reading-books-papers/",
    "label": "Further reading: books, papers and websites on the Antikythera mechanism",
    "kind": "page",
-   "words": 2320
+   "words": 2280
   },
   {
    "id": "/the-gear-train-in-numbers-tooth-counts/",
    "label": "The gear train in numbers: tooth counts, ratios and a data chart",
    "kind": "page",
-   "words": 2373
+   "words": 2341
   },
   {
    "id": "/the-gearing-and-dials-metonic-saros/",
    "label": "The gearing and dials: Metonic, Saros, Callippic and Olympiad cycles",
    "kind": "page",
-   "words": 2392
+   "words": 2285
   },
   {
    "id": "/glossary-antikythera-mechanism-terms/",
    "label": "Glossary: Antikythera mechanism terms, gears and astronomy",
    "kind": "page",
-   "words": 1342
+   "words": 1287
   },
   {
    "id": "/hellenistic-astronomy-and-technology/",
    "label": "What the Antikythera mechanism tells Us about Hellenistic astronomy and technology",
    "kind": "page",
-   "words": 1911
+   "words": 1831
   },
   {
    "id": "/how-the-antikythera-mechanism-was-found/",
    "label": "How the Antikythera mechanism was found: the 1901 shipwreck and the sponge divers",
    "kind": "page",
-   "words": 1496
+   "words": 1410
   },
   {
    "id": "/primary-sources-the-antikythera/",
    "label": "Primary sources: the Antikythera mechanism's inscriptions, papers and museum records",
    "kind": "page",
-   "words": 1998
+   "words": 1997
   },
   {
    "id": "/reconstructions-compared/",
    "label": "Reconstructing the Antikythera mechanism: competing models compared",
    "kind": "page",
-   "words": 2158
+   "words": 2152
   },
   {
    "id": "/check-your-understanding/",
    "label": "Check your understanding: Antikythera mechanism self test with explained answers",
    "kind": "page",
-   "words": 2304
+   "words": 2292
   },
   {
    "id": "/the-sun-moon-and-planets-epicyclic/",
    "label": "The sun, moon and planets: epicyclic gearing and the 2021 UCL reconstruction",
    "kind": "page",
-   "words": 2059
+   "words": 1993
   },
   {
    "id": "/timeline-the-antikythera-mechanism/",
    "label": "Timeline: the Antikythera mechanism from antiquity to the 2021 reconstruction",
    "kind": "page",
-   "words": 2098
+   "words": 2020
   }
  ],
  "edges": [
@@ -493,12 +493,17 @@
   },
   {
    "source": "/the-2005-ct-scans-how-x-ray-imaging/",
-   "target": "/further-reading-books-papers/",
+   "target": "/glossary-antikythera-mechanism-terms/",
    "kind": "links_to"
   },
   {
    "source": "/the-2005-ct-scans-how-x-ray-imaging/",
-   "target": "/glossary-antikythera-mechanism-terms/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
    "kind": "links_to"
   },
   {
@@ -519,6 +524,11 @@
   {
    "source": "/the-2005-ct-scans-how-x-ray-imaging/",
    "target": "/the-gearing-and-dials-metonic-saros/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-2005-ct-scans-how-x-ray-imaging/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {
@@ -868,6 +878,16 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fragments-and-inscriptions/",
    "target": "/reconstructions-compared/",
    "kind": "links_to"
   },
@@ -888,7 +908,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "/timeline-the-antikythera-mechanism/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
    "kind": "links_to"
   },
   {
@@ -918,7 +938,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
@@ -938,17 +958,17 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
@@ -968,7 +988,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
@@ -988,12 +1008,12 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
@@ -1003,12 +1023,12 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
@@ -1038,12 +1058,12 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
@@ -1093,17 +1113,17 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
@@ -1123,7 +1143,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
@@ -1158,7 +1178,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
@@ -1193,7 +1213,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
@@ -1203,7 +1223,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
@@ -1253,7 +1273,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
@@ -1288,7 +1308,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://historydebunk.com/issues/2026-10-23",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
@@ -1298,7 +1318,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
@@ -1313,7 +1333,7 @@
   },
   {
    "source": "/the-fragments-and-inscriptions/",
-   "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
@@ -1393,6 +1413,11 @@
   },
   {
    "source": "/further-reading-books-papers/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
    "target": "/how-the-antikythera-mechanism-was-found/",
    "kind": "links_to"
   },
@@ -1423,6 +1448,11 @@
   },
   {
    "source": "/further-reading-books-papers/",
+   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-books-papers/",
    "target": "/timeline-the-antikythera-mechanism/",
    "kind": "links_to"
   },
@@ -1433,12 +1463,12 @@
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "/further-reading-books-papers/",
+   "target": "/glossary-antikythera-mechanism-terms/",
    "kind": "links_to"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "/glossary-antikythera-mechanism-terms/",
+   "target": "/hellenistic-astronomy-and-technology/",
    "kind": "links_to"
   },
   {
@@ -1463,23 +1493,8 @@
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://www.nature.com/articles/nature05357",
-   "kind": "cites"
-  },
-  {
-   "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://gearstudio.app/guides/compound-gear-train/",
-   "kind": "cites"
-  },
-  {
-   "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://livephysics.com/cheat-sheets/engineering-gear-train-design-ratios/",
-   "kind": "cites"
-  },
-  {
-   "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://reuven.tools/tools/gear-ratio/",
-   "kind": "cites"
+   "target": "/the-sun-moon-and-planets-epicyclic/",
+   "kind": "links_to"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
@@ -1488,12 +1503,17 @@
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://www.nature.com/articles/nature05357",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://www.nature.com/articles/nature05357",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
    "kind": "cites"
   },
   {
@@ -1518,52 +1538,67 @@
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://industrialcalculators.com/gear-train-calculator/",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://machinecalcs.com/gear-tooth-ratio-calculator",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://www.ratiocalculator.net/gear-ratio-calculator/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://machinecalcs.com/gear-tooth-ratio-calculator",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://reuven.tools/tools/gear-ratio/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://livephysics.com/cheat-sheets/engineering-gear-train-design-ratios/",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
    "kind": "cites"
   },
   {
@@ -1578,12 +1613,12 @@
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://industrialcalculators.com/gear-train-calculator/",
+   "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://metricmech.com/articles/spur-gear-calculation",
+   "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
@@ -1643,32 +1678,17 @@
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://industrialcalculators.com/gear-train-calculator/",
+   "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://metricmech.com/articles/spur-gear-calculation",
-   "kind": "cites"
-  },
-  {
-   "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://gearstudio.app/guides/compound-gear-train/",
-   "kind": "cites"
-  },
-  {
-   "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://machinecalcs.com/gear-tooth-ratio-calculator",
-   "kind": "cites"
-  },
-  {
-   "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://industrialcalculators.com/gear-train-calculator/",
+   "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
@@ -1678,7 +1698,22 @@
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://metricmech.com/articles/spur-gear-calculation",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature07130",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
@@ -1703,17 +1738,12 @@
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://livephysics.com/cheat-sheets/engineering-gear-train-design-ratios/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://reuven.tools/tools/gear-ratio/",
-   "kind": "cites"
-  },
-  {
-   "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://www.nature.com/articles/nature05357",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
    "kind": "cites"
   },
   {
@@ -1723,22 +1753,27 @@
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://livephysics.com/cheat-sheets/engineering-gear-train-design-ratios/",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://industrialcalculators.com/gear-train-calculator/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://gearstudio.app/guides/compound-gear-train/",
+   "target": "https://www.nature.com/articles/nature07130",
    "kind": "cites"
   },
   {
    "source": "/the-gear-train-in-numbers-tooth-counts/",
-   "target": "https://machinecalcs.com/gear-tooth-ratio-calculator",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983518/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
    "kind": "cites"
   },
   {
@@ -3583,12 +3618,12 @@
   },
   {
    "source": "/primary-sources-the-antikythera/",
-   "target": "/reconstructions-compared/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
    "kind": "links_to"
   },
   {
    "source": "/primary-sources-the-antikythera/",
-   "target": "/the-antikythera-mechanism/",
+   "target": "/reconstructions-compared/",
    "kind": "links_to"
   },
   {
@@ -3888,12 +3923,17 @@
   },
   {
    "source": "/reconstructions-compared/",
-   "target": "/further-reading-books-papers/",
+   "target": "/glossary-antikythera-mechanism-terms/",
    "kind": "links_to"
   },
   {
    "source": "/reconstructions-compared/",
-   "target": "/glossary-antikythera-mechanism-terms/",
+   "target": "/hellenistic-astronomy-and-technology/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/reconstructions-compared/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
    "kind": "links_to"
   },
   {
@@ -3908,12 +3948,12 @@
   },
   {
    "source": "/reconstructions-compared/",
-   "target": "/the-antikythera-mechanism/",
+   "target": "/the-gear-train-in-numbers-tooth-counts/",
    "kind": "links_to"
   },
   {
    "source": "/reconstructions-compared/",
-   "target": "/the-gear-train-in-numbers-tooth-counts/",
+   "target": "/the-gearing-and-dials-metonic-saros/",
    "kind": "links_to"
   },
   {
@@ -4358,11 +4398,6 @@
   },
   {
    "source": "/check-your-understanding/",
-   "target": "/further-reading-books-papers/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/check-your-understanding/",
    "target": "/glossary-antikythera-mechanism-terms/",
    "kind": "links_to"
   },
@@ -4373,17 +4408,17 @@
   },
   {
    "source": "/check-your-understanding/",
+   "target": "/how-the-antikythera-mechanism-was-found/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
    "target": "/primary-sources-the-antikythera/",
    "kind": "links_to"
   },
   {
    "source": "/check-your-understanding/",
    "target": "/reconstructions-compared/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/check-your-understanding/",
-   "target": "/the-antikythera-mechanism/",
    "kind": "links_to"
   },
   {
@@ -4433,12 +4468,12 @@
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://mockonline.uz/reading/86897d88-0ca0-48db-bce7-48b405680486",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
@@ -4458,7 +4493,7 @@
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
@@ -4478,7 +4513,7 @@
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://everything.explained.today/Antikythera_mechanism/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
@@ -4498,22 +4533,22 @@
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://www.nextbandielts.com/ielts-reading-answers/the-antikythera-mechanism",
+   "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
    "kind": "cites"
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://www.earth.com/science/what-is-the-antikythera-mechanism/",
+   "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
    "kind": "cites"
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://everything.explained.today/Antikythera_mechanism/",
+   "target": "https://www.nature.com/articles/s41598-021-84310-w",
    "kind": "cites"
   },
   {
@@ -4533,7 +4568,7 @@
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
@@ -4548,12 +4583,12 @@
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {
@@ -4583,7 +4618,7 @@
   },
   {
    "source": "/check-your-understanding/",
-   "target": "https://curiosityera.com/mystery/what-remains-unexplained-about-the-antikythera-mechanism-an-ancient-engineering-mystery",
+   "target": "https://www.nature.com/articles/nature05357",
    "kind": "cites"
   },
   {

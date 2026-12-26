@@ -1,5 +1,5 @@
 {
-  "site_id": "captain-20261226-antikythera-mechanism",
+  "site_id": "the-antikythera-mechanism",
   "status": "measured",
   "pages_read": 15,
   "pages_with_violations": 0,
@@ -18,74 +18,74 @@
           },
           {
             "level": 2,
-            "text": "Why this matters",
+            "text": "Why this matters {#why-this-matters}",
             "position": 964,
             "id": null
           },
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 5537,
+            "position": 5551,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 5681,
+            "position": 5687,
             "id": null
           },
           {
             "level": 2,
-            "text": "Discovery and survival: from shipwreck to 82 fragments",
-            "position": 11160,
+            "text": "Discovery and survival: from shipwreck to 82 fragments {#discovery-and-survival-from-shipwreck-to-82-fragments}",
+            "position": 11121,
             "id": null
           },
           {
             "level": 2,
             "text": "What the fragments and inscriptions reveal",
-            "position": 22451,
+            "position": 22459,
             "id": null
           },
           {
             "level": 2,
-            "text": "How the gearing modelled calendars, eclipses and the Games",
-            "position": 31444,
+            "text": "How the gearing modelled calendars, eclipses and the Games {#how-the-gearing-modelled-calendars-eclipses-and-the-games}",
+            "position": 31443,
             "id": null
           },
           {
             "level": 2,
             "text": "Tooth counts, ratios and the 2005 CT scans",
-            "position": 44010,
+            "position": 44059,
             "id": null
           },
           {
             "level": 2,
-            "text": "The sun, moon and planets: epicycles, pin-and-slot and the 2021 UCL model",
-            "position": 58204,
+            "text": "The sun, moon and planets: epicycles, pin-and-slot and the 2021 UCL model {#the-sun-moon-and-planets-epicycles-pin-and-slot-and-the-2021-ucl-model}",
+            "position": 58241,
             "id": null
           },
           {
             "level": 2,
-            "text": "Competing reconstructions and what remains uncertain",
-            "position": 71229,
+            "text": "Competing reconstructions and what remains uncertain {#competing-reconstructions-and-what-remains-uncertain}",
+            "position": 71329,
             "id": null
           },
           {
             "level": 2,
-            "text": "What this guide covers—and what it deliberately leaves out",
-            "position": 84515,
+            "text": "What this guide covers—and what it deliberately leaves out {#what-this-guide-coversand-what-it-deliberately-leaves-out}",
+            "position": 84660,
             "id": null
           },
           {
             "level": 2,
-            "text": "How to use this guide",
-            "position": 85350,
+            "text": "How to use this guide {#how-to-use-this-guide}",
+            "position": 85556,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 86044,
+            "text": "Endnotes {#endnotes}",
+            "position": 86275,
             "id": null
           }
         ],
@@ -124,61 +124,61 @@
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 5202,
+            "position": 5204,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 5346,
+            "position": 5348,
             "id": null
           },
           {
             "level": 2,
             "text": "The short answer: what 2005 changed",
-            "position": 6701,
+            "position": 7054,
             "id": null
           },
           {
             "level": 2,
             "text": "Why the fragments needed imaging",
-            "position": 20830,
+            "position": 20351,
             "id": null
           },
           {
             "level": 2,
             "text": "The 2005 CT scans: how they worked",
-            "position": 32513,
+            "position": 32866,
             "id": null
           },
           {
             "level": 2,
             "text": "What the scans revealed",
-            "position": 43350,
+            "position": 43703,
             "id": null
           },
           {
             "level": 2,
             "text": "Reading the inscriptions: PTM and surface imaging",
-            "position": 54409,
+            "position": 54762,
             "id": null
           },
           {
             "level": 2,
             "text": "From scans to reconstructions",
-            "position": 65882,
+            "position": 66235,
             "id": null
           },
           {
             "level": 2,
             "text": "Limits of the evidence",
-            "position": 73886,
+            "position": 75083,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 84487,
+            "position": 84840,
             "id": null
           }
         ],
@@ -217,67 +217,67 @@
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 9309,
+            "position": 9417,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 9453,
+            "position": 9561,
             "id": null
           },
           {
             "level": 2,
             "text": "Learning objectives",
-            "position": 10882,
+            "position": 11217,
             "id": null
           },
           {
             "level": 2,
             "text": "The short answer: a third of a machine and part of its manual",
-            "position": 12333,
+            "position": 11783,
             "id": null
           },
           {
             "level": 2,
             "text": "What survives: fragments A–G and 1–75",
-            "position": 19801,
+            "position": 20492,
             "id": null
           },
           {
             "level": 2,
             "text": "The inscriptions act as a partial user manual",
-            "position": 34911,
+            "position": 36969,
             "id": null
           },
           {
             "level": 2,
             "text": "What the back-dial labels and month names reveal",
-            "position": 50214,
+            "position": 51725,
             "id": null
           },
           {
             "level": 2,
             "text": "What the cover inscriptions say about the front display",
-            "position": 59635,
+            "position": 62237,
             "id": null
           },
           {
             "level": 2,
             "text": "What is lost, and what that prevents",
-            "position": 73142,
+            "position": 75884,
             "id": null
           },
           {
             "level": 2,
             "text": "How researchers read the hidden text",
-            "position": 90774,
+            "position": 93834,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 105452,
+            "position": 107637,
             "id": null
           }
         ],
@@ -328,49 +328,49 @@
           {
             "level": 2,
             "text": "How to use this list",
-            "position": 4159,
+            "position": 4289,
             "id": null
           },
           {
             "level": 2,
             "text": "The core scientific papers",
-            "position": 5950,
+            "position": 5228,
             "id": null
           },
           {
             "level": 2,
             "text": "Museum and project websites",
-            "position": 9255,
+            "position": 9385,
             "id": null
           },
           {
             "level": 2,
             "text": "Documentaries and talks",
-            "position": 10504,
+            "position": 10634,
             "id": null
           },
           {
             "level": 2,
             "text": "For students and teachers",
-            "position": 12457,
+            "position": 12587,
             "id": null
           },
           {
             "level": 2,
             "text": "A note on what could not be verified",
-            "position": 13840,
+            "position": 13970,
             "id": null
           },
           {
             "level": 2,
             "text": "Further reading",
-            "position": 15054,
+            "position": 16032,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 41974,
+            "position": 41861,
             "id": null
           }
         ],
@@ -409,67 +409,67 @@
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 6000,
+            "position": 6372,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 6144,
+            "position": 6516,
             "id": null
           },
           {
             "level": 2,
             "text": "The short answer: what the fragments confirm, and what they do not",
-            "position": 7665,
+            "position": 8234,
             "id": null
           },
           {
             "level": 2,
             "text": "Reading the gear train as a table",
-            "position": 13912,
+            "position": 14481,
             "id": null
           },
           {
             "level": 2,
             "text": "Confirmed tooth counts and the main gears",
-            "position": 27264,
+            "position": 28987,
             "id": null
           },
           {
             "level": 2,
             "text": "From tooth counts to cycle ratios",
-            "position": 37684,
+            "position": 40243,
             "id": null
           },
           {
             "level": 2,
             "text": "How closely the numbers match the sky",
-            "position": 44708,
+            "position": 47021,
             "id": null
           },
           {
             "level": 2,
             "text": "What the 2021 reconstruction adds",
-            "position": 48863,
+            "position": 52203,
             "id": null
           },
           {
             "level": 2,
             "text": "Data chart: cycles compared",
-            "position": 55394,
+            "position": 58944,
             "id": null
           },
           {
             "level": 2,
             "text": "What a reader should take away about the numbers",
-            "position": 61653,
+            "position": 64525,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 67963,
+            "position": 71087,
             "id": null
           }
         ],
@@ -501,74 +501,74 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
+            "text": "Introduction {#introduction}",
             "position": 1338,
             "id": null
           },
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 6155,
+            "position": 6164,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 6299,
+            "position": 6300,
             "id": null
           },
           {
             "level": 2,
-            "text": "The short answer: five cycles, two spirals and a set of subsidiary dials",
-            "position": 7719,
+            "text": "The short answer: five cycles, two spirals and a set of subsidiary dials {#the-short-answer-five-cycles-two-spirals-and-a-set-of-subsidiary-dials}",
+            "position": 7678,
             "id": null
           },
           {
             "level": 2,
-            "text": "The main drive and the calendar: how one crank drives everything",
-            "position": 28166,
+            "text": "The main drive and the calendar: how one crank drives everything {#the-main-drive-and-the-calendar-how-one-crank-drives-everything}",
+            "position": 28179,
             "id": null
           },
           {
             "level": 2,
-            "text": "The Metonic dial: 235 months squeezed into five turns",
-            "position": 39880,
+            "text": "The Metonic dial: 235 months squeezed into five turns {#the-metonic-dial-235-months-squeezed-into-five-turns}",
+            "position": 39947,
             "id": null
           },
           {
             "level": 2,
-            "text": "The Saros and Exeligmos dials: predicting eclipses from a repeating pattern",
-            "position": 52360,
+            "text": "The Saros and Exeligmos dials: predicting eclipses from a repeating pattern {#the-saros-and-exeligmos-dials-predicting-eclipses-from-a-repeating-pattern}",
+            "position": 52470,
             "id": null
           },
           {
             "level": 2,
-            "text": "The Callippic and Olympiad dials: a correction and a reinterpretation",
-            "position": 64873,
+            "text": "The Callippic and Olympiad dials: a correction and a reinterpretation {#the-callippic-and-olympiad-dials-a-correction-and-a-reinterpretation}",
+            "position": 65049,
             "id": null
           },
           {
             "level": 2,
-            "text": "The Games dial and why effective years are in the machine",
-            "position": 76976,
+            "text": "The Games dial and why effective years are in the machine {#the-games-dial-and-why-effective-years-are-in-the-machine}",
+            "position": 77213,
             "id": null
           },
           {
             "level": 2,
-            "text": "Worked example: how the ratios produce the cycles",
-            "position": 83226,
+            "text": "Worked example: how the ratios produce the cycles {#worked-example-how-the-ratios-produce-the-cycles}",
+            "position": 83519,
             "id": null
           },
           {
             "level": 2,
-            "text": "What the dials were for—and where the evidence stops",
-            "position": 96847,
+            "text": "What the dials were for—and where the evidence stops {#what-the-dials-were-forand-where-the-evidence-stops}",
+            "position": 97177,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 108688,
+            "text": "Endnotes {#endnotes}",
+            "position": 109050,
             "id": null
           }
         ],
@@ -601,55 +601,55 @@
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 1278,
+            "position": 1276,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 1422,
+            "position": 1412,
             "id": null
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 3081,
+            "text": "Introduction {#introduction}",
+            "position": 3029,
             "id": null
           },
           {
             "level": 2,
-            "text": "How to use this glossary",
-            "position": 5589,
+            "text": "How to use this glossary {#how-to-use-this-glossary}",
+            "position": 5552,
             "id": null
           },
           {
             "level": 2,
-            "text": "Gears and mechanics",
-            "position": 10807,
+            "text": "Gears and mechanics {#gears-and-mechanics}",
+            "position": 10795,
             "id": null
           },
           {
             "level": 2,
-            "text": "Calendars and cycles",
-            "position": 26522,
+            "text": "Calendars and cycles {#calendars-and-cycles}",
+            "position": 26518,
             "id": null
           },
           {
             "level": 2,
-            "text": "Astronomy",
-            "position": 37434,
+            "text": "Astronomy {#astronomy}",
+            "position": 37444,
             "id": null
           },
           {
             "level": 2,
-            "text": "Archaeology and imaging",
-            "position": 48666,
+            "text": "Archaeology and imaging {#archaeology-and-imaging}",
+            "position": 48680,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 66645,
+            "text": "Endnotes {#endnotes}",
+            "position": 66669,
             "id": null
           }
         ],
@@ -681,74 +681,74 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
+            "text": "Introduction {#introduction}",
             "position": 1426,
             "id": null
           },
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 2696,
+            "position": 2709,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 2840,
+            "position": 2845,
             "id": null
           },
           {
             "level": 2,
-            "text": "Learning objectives",
-            "position": 7051,
+            "text": "Learning objectives {#learning-objectives}",
+            "position": 7011,
             "id": null
           },
           {
             "level": 2,
-            "text": "What Hellenistic astronomy the mechanism encodes",
-            "position": 8501,
+            "text": "What Hellenistic astronomy the mechanism encodes {#what-hellenistic-astronomy-the-mechanism-encodes}",
+            "position": 8484,
             "id": null
           },
           {
             "level": 2,
-            "text": "The mechanism as a working model of the heavens",
-            "position": 23157,
+            "text": "The mechanism as a working model of the heavens {#the-mechanism-as-a-working-model-of-the-heavens}",
+            "position": 23177,
             "id": null
           },
           {
             "level": 2,
-            "text": "Greek mechanical technology: a culture of precision",
-            "position": 36978,
+            "text": "Greek mechanical technology: a culture of precision {#greek-mechanical-technology-a-culture-of-precision}",
+            "position": 37038,
             "id": null
           },
           {
             "level": 2,
-            "text": "Who made it, where, and when?",
-            "position": 50623,
+            "text": "Who made it, where, and when? {#who-made-it-where-and-when}",
+            "position": 50724,
             "id": null
           },
           {
             "level": 2,
-            "text": "Literary evidence for Greek planetaria",
-            "position": 61697,
+            "text": "Literary evidence for Greek planetaria {#literary-evidence-for-greek-planetaria}",
+            "position": 61819,
             "id": null
           },
           {
             "level": 2,
-            "text": "Why it changes the history of science",
-            "position": 69262,
+            "text": "Why it changes the history of science {#why-it-changes-the-history-of-science}",
+            "position": 69419,
             "id": null
           },
           {
             "level": 2,
-            "text": "What remains open",
-            "position": 81090,
+            "text": "What remains open {#what-remains-open}",
+            "position": 81277,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 91921,
+            "text": "Endnotes {#endnotes}",
+            "position": 92119,
             "id": null
           }
         ],
@@ -781,67 +781,67 @@
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 1505,
+            "position": 1503,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 1649,
+            "position": 1639,
             "id": null
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 3154,
+            "text": "Introduction {#introduction}",
+            "position": 3102,
             "id": null
           },
           {
             "level": 2,
-            "text": "Learning objectives",
-            "position": 11999,
+            "text": "Learning objectives {#learning-objectives}",
+            "position": 11955,
             "id": null
           },
           {
             "level": 2,
-            "text": "The Antikythera wreck and its cargo",
-            "position": 12635,
+            "text": "The Antikythera wreck and its cargo {#the-antikythera-wreck-and-its-cargo}",
+            "position": 12614,
             "id": null
           },
           {
             "level": 2,
-            "text": "The sponge divers' discovery, 1900–1901",
-            "position": 29979,
+            "text": "The sponge divers' discovery, 1900–1901 {#the-sponge-divers-discovery-19001901}",
+            "position": 29981,
             "id": null
           },
           {
             "level": 2,
-            "text": "Recognising the mechanism",
-            "position": 56742,
+            "text": "Recognising the mechanism {#recognising-the-mechanism}",
+            "position": 56759,
             "id": null
           },
           {
             "level": 2,
-            "text": "The National Archaeological Museum, Athens",
-            "position": 70391,
+            "text": "The National Archaeological Museum, Athens {#the-national-archaeological-museum-athens}",
+            "position": 70423,
             "id": null
           },
           {
             "level": 2,
-            "text": "Later excavations and the wreck today",
-            "position": 76398,
+            "text": "Later excavations and the wreck today {#later-excavations-and-the-wreck-today}",
+            "position": 76468,
             "id": null
           },
           {
             "level": 2,
-            "text": "Why the discovery story changes how you read the mechanism",
-            "position": 88095,
+            "text": "Why the discovery story changes how you read the mechanism {#why-the-discovery-story-changes-how-you-read-the-mechanism}",
+            "position": 88195,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 93586,
+            "text": "Endnotes {#endnotes}",
+            "position": 93743,
             "id": null
           }
         ],
@@ -925,49 +925,49 @@
           {
             "level": 2,
             "text": "What counts as a primary source here",
-            "position": 5609,
+            "position": 5813,
             "id": null
           },
           {
             "level": 2,
             "text": "The mechanism's own inscriptions",
-            "position": 7798,
+            "position": 8002,
             "id": null
           },
           {
             "level": 2,
             "text": "Discovery and museum records",
-            "position": 16865,
+            "position": 17069,
             "id": null
           },
           {
             "level": 2,
             "text": "The scientific papers",
-            "position": 23252,
+            "position": 23456,
             "id": null
           },
           {
             "level": 2,
             "text": "Ancient literary evidence",
-            "position": 48570,
+            "position": 48774,
             "id": null
           },
           {
             "level": 2,
             "text": "How to read the sources",
-            "position": 54557,
+            "position": 54761,
             "id": null
           },
           {
             "level": 2,
             "text": "Primary sources",
-            "position": 63556,
+            "position": 64600,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 76471,
+            "position": 76088,
             "id": null
           }
         ],
@@ -1018,55 +1018,55 @@
           {
             "level": 2,
             "text": "The verdict in brief",
-            "position": 10640,
+            "position": 10747,
             "id": null
           },
           {
             "level": 3,
             "text": "Quick comparison blocks",
-            "position": 21686,
+            "position": 21793,
             "id": null
           },
           {
             "level": 2,
             "text": "The first reconstructions: Price and Wright",
-            "position": 30998,
+            "position": 31064,
             "id": null
           },
           {
             "level": 2,
             "text": "The 2006–2008 Freeth models",
-            "position": 41098,
+            "position": 41164,
             "id": null
           },
           {
             "level": 2,
             "text": "The 2021 UCL model",
-            "position": 46996,
+            "position": 47922,
             "id": null
           },
           {
             "level": 2,
             "text": "Alternative models and critiques",
-            "position": 60291,
+            "position": 60357,
             "id": null
           },
           {
             "level": 2,
             "text": "Comparing the models",
-            "position": 72510,
+            "position": 73450,
             "id": null
           },
           {
             "level": 2,
             "text": "What is settled and what is not",
-            "position": 88517,
+            "position": 88583,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 101195,
+            "position": 101261,
             "id": null
           }
         ],
@@ -1105,55 +1105,55 @@
           {
             "level": 2,
             "text": "How to use this self-test",
-            "position": 2137,
+            "position": 2055,
             "id": null
           },
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 2597,
+            "position": 2515,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 2741,
+            "position": 2659,
             "id": null
           },
           {
             "level": 2,
             "text": "Questions on discovery and evidence",
-            "position": 4464,
+            "position": 4635,
             "id": null
           },
           {
             "level": 2,
             "text": "Questions on the gearing and dials",
-            "position": 17971,
+            "position": 18317,
             "id": null
           },
           {
             "level": 2,
             "text": "Questions on the sun, moon and planets",
-            "position": 27352,
+            "position": 29031,
             "id": null
           },
           {
             "level": 2,
             "text": "Questions on reconstructions and significance",
-            "position": 33670,
+            "position": 34701,
             "id": null
           },
           {
             "level": 2,
             "text": "Answers and explanations at a glance",
-            "position": 51083,
+            "position": 52974,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 53995,
+            "position": 55058,
             "id": null
           }
         ],
@@ -1185,80 +1185,80 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
+            "text": "Introduction {#introduction}",
             "position": 1405,
             "id": null
           },
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 6825,
+            "position": 6834,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 6969,
+            "position": 6970,
             "id": null
           },
           {
             "level": 2,
-            "text": "The front display: a moving cosmos",
-            "position": 8578,
+            "text": "The front display: a moving cosmos {#the-front-display-a-moving-cosmos}",
+            "position": 8537,
             "id": null
           },
           {
             "level": 2,
-            "text": "The Sun and Moon: a pointer, and a clever fix for an awkward orbit",
-            "position": 23280,
+            "text": "The Sun and Moon: a pointer, and a clever fix for an awkward orbit {#the-sun-and-moon-a-pointer-and-a-clever-fix-for-an-awkward-orbit}",
+            "position": 23266,
             "id": null
           },
           {
             "level": 3,
-            "text": "The pin-and-slot in plain terms",
-            "position": 29577,
+            "text": "The pin-and-slot in plain terms {#the-pin-and-slot-in-plain-terms}",
+            "position": 29626,
             "id": null
           },
           {
             "level": 2,
-            "text": "The five planets: what the machine says, and what cannot be checked",
-            "position": 33098,
+            "text": "The five planets: what the machine says, and what cannot be checked {#the-five-planets-what-the-machine-says-and-what-cannot-be-checked}",
+            "position": 33180,
             "id": null
           },
           {
             "level": 2,
-            "text": "Epicyclic gearing explained",
-            "position": 42802,
+            "text": "Epicyclic gearing explained {#epicyclic-gearing-explained}",
+            "position": 42946,
             "id": null
           },
           {
             "level": 3,
-            "text": "In engineering",
-            "position": 43870,
+            "text": "In engineering {#in-engineering}",
+            "position": 44045,
             "id": null
           },
           {
             "level": 3,
-            "text": "In ancient astronomy",
-            "position": 47994,
+            "text": "In ancient astronomy {#in-ancient-astronomy}",
+            "position": 48183,
             "id": null
           },
           {
             "level": 2,
-            "text": "The 2021 UCL reconstruction",
-            "position": 55511,
+            "text": "The 2021 UCL reconstruction {#the-2021-ucl-reconstruction}",
+            "position": 55718,
             "id": null
           },
           {
             "level": 2,
-            "text": "What remains uncertain",
-            "position": 74963,
+            "text": "What remains uncertain {#what-remains-uncertain}",
+            "position": 75184,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 87178,
+            "text": "Endnotes {#endnotes}",
+            "position": 87415,
             "id": null
           }
         ],
@@ -1290,68 +1290,68 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
+            "text": "Introduction {#introduction}",
             "position": 1310,
             "id": null
           },
           {
             "level": 2,
             "text": "Continue through the archive",
-            "position": 8439,
+            "position": 8446,
             "id": null
           },
           {
             "level": 3,
             "text": "More from this archive",
-            "position": 8594,
+            "position": 8593,
             "id": null
           },
           {
             "level": 2,
-            "text": "Timeline at a glance",
-            "position": 9987,
+            "text": "Timeline at a glance {#timeline-at-a-glance}",
+            "position": 9944,
             "id": null
           },
           {
             "level": 2,
-            "text": "The ancient world: construction and use",
-            "position": 33551,
+            "text": "The ancient world: construction and use {#the-ancient-world-construction-and-use}",
+            "position": 33510,
             "id": null
           },
           {
             "level": 2,
-            "text": "The shipwreck",
-            "position": 41526,
+            "text": "The shipwreck {#the-shipwreck}",
+            "position": 41521,
             "id": null
           },
           {
             "level": 2,
-            "text": "Rediscovery and early study, 1900–1976",
-            "position": 45758,
+            "text": "Rediscovery and early study, 1900–1976 {#rediscovery-and-early-study-19001976}",
+            "position": 45766,
             "id": null
           },
           {
             "level": 2,
-            "text": "The CT era, 2005–2018",
-            "position": 61797,
+            "text": "The CT era, 2005–2018 {#the-ct-era-20052018}",
+            "position": 61832,
             "id": null
           },
           {
             "level": 2,
-            "text": "The 2021 reconstruction and after",
-            "position": 73171,
+            "text": "The 2021 reconstruction and after {#the-2021-reconstruction-and-after}",
+            "position": 73218,
             "id": null
           },
           {
             "level": 2,
-            "text": "Reading the timeline",
-            "position": 81746,
+            "text": "Reading the timeline {#reading-the-timeline}",
+            "position": 81823,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 90964,
+            "text": "Endnotes {#endnotes}",
+            "position": 91057,
             "id": null
           }
         ],

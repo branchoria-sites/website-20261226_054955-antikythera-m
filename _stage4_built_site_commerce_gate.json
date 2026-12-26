@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-26T05:50:14",
+  "gate": "stage4_built_site_commerce",
+  "mode": "fail",
+  "passed": true,
+  "measured": true,
+  "reason": "",
+  "site_roots": [
+    "D:\\Pholi2\\worktrees\\pm-antikythera\\output\\_WORKFLOW_2026-12-26_002341\\_stage4_publish_repo_20261226_054959\\_site_local_smoke"
+  ],
+  "html_pages": 23,
+  "rendered_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 0,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 0
+  },
+  "pre_build_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 0,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 0
+  },
+  "census_status": "commerce_disabled",
+  "defect": "",
+  "commerce_intent": false,
+  "commerce_intent_reason": "brief_excludes_commerce: Commercial product recommendations or affiliate sales pitches",
+  "waived_commerce_findings": []
+}

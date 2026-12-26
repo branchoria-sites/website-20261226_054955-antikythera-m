@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of The Antikythera Mechanism."
-last_modified_at: "2026-12-26 05:42:51"
+last_modified_at: "2026-12-26 06:54:50"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -27,7 +27,7 @@ overview_data:
 ---
 The Antikythera Mechanism is an independent editorial project. The most reliable way to reach the people behind it is through the contact route below.
 
-**Issue tracker:** https://github.com/branchoria-sites/website/issues
+**Issue tracker:** https://github.com/branchoria-sites/website-20261226_054955-antikythera-m/issues
 
 This is a small project without support staff, so we cannot promise response times — but messages are read, and corrections are taken seriously.
 

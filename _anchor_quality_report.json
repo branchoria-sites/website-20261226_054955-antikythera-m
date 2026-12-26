@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "links_scanned": 199,
-  "unreadable_destination_total": 106,
+  "links_scanned": 187,
+  "unreadable_destination_total": 107,
   "links": [
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0.md",
@@ -208,15 +208,15 @@
     },
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126.md",
-      "anchor": "https://historydebunk.com/issues/2026-10-23",
-      "target": "https://historydebunk.com/issues/2026-10-23",
+      "anchor": "https://www.nature.com/articles/s41598-021-84310-w",
+      "target": "https://www.nature.com/articles/s41598-021-84310-w",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_fragments_and_inscriptions_354126.md",
-      "anchor": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
-      "target": "https://ukpx.org/case-files/antikythera-mechanism-fragments-cosmos-reconstruction/",
+      "anchor": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+      "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
       "generic": false,
       "probable_mismatch": false
     },
@@ -453,43 +453,15 @@
     },
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
+      "anchor": "https://www.nature.com/articles/nature07130",
+      "target": "https://www.nature.com/articles/nature07130",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
       "anchor": "https://www.nature.com/articles/s41598-021-84310-w",
       "target": "https://www.nature.com/articles/s41598-021-84310-w",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
-      "anchor": "https://livephysics.com/cheat-sheets/engineering-gear-train-design-ratios/",
-      "target": "https://livephysics.com/cheat-sheets/engineering-gear-train-design-ratios/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
-      "anchor": "https://metricmech.com/articles/spur-gear-calculation",
-      "target": "https://metricmech.com/articles/spur-gear-calculation",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
-      "anchor": "https://reuven.tools/tools/gear-ratio/",
-      "target": "https://reuven.tools/tools/gear-ratio/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
-      "anchor": "https://gearstudio.app/guides/compound-gear-train/",
-      "target": "https://gearstudio.app/guides/compound-gear-train/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
-      "anchor": "https://machinecalcs.com/gear-tooth-ratio-calculator",
-      "target": "https://machinecalcs.com/gear-tooth-ratio-calculator",
       "generic": false,
       "probable_mismatch": false
     },
@@ -502,22 +474,8 @@
     },
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
-      "anchor": "https://industrialcalculators.com/gear-train-calculator/",
-      "target": "https://industrialcalculators.com/gear-train-calculator/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
       "anchor": "https://khkgears.net/new/gear\\_knowledge/gear-nomenclature/number-of-teeth.html",
       "target": "https://khkgears.net/new/gear_knowledge/gear-nomenclature/number-of-teeth.html",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_gear_train_in_numbers_dbb4cc.md",
-      "anchor": "https://www.ratiocalculator.net/gear-ratio-calculator/",
-      "target": "https://www.ratiocalculator.net/gear-ratio-calculator/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -984,13 +942,6 @@
       "probable_mismatch": false
     },
     {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_primary_sources_4ab073.md",
-      "anchor": "https://www.jstor.org/stable/1087110",
-      "target": "https://www.jstor.org/stable/1087110",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_reconstructions_and_debates_3e9b83.md",
       "anchor": "https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism",
       "target": "https://visit.museum.wa.gov.au/boolabardip/reconstructing-antikythera-mechanism",
@@ -1104,13 +1055,6 @@
     },
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
-      "anchor": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
-      "target": "https://sprechify.com/ielts-reading-tests/academic-reading-test-232",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
       "anchor": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
       "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
       "generic": false,
@@ -1125,15 +1069,15 @@
     },
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
-      "anchor": "https://everything.explained.today/Antikythera\\_mechanism/",
-      "target": "https://everything.explained.today/Antikythera_mechanism/",
+      "anchor": "https://www.nature.com/articles/s41598-021-84310-w",
+      "target": "https://www.nature.com/articles/s41598-021-84310-w",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
-      "anchor": "https://www.earth.com/science/what-is-the-antikythera-mechanism/",
-      "target": "https://www.earth.com/science/what-is-the-antikythera-mechanism/",
+      "anchor": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+      "target": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1167,29 +1111,8 @@
     },
     {
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
-      "anchor": "https://curiosityera.com/mystery/what-remains-unexplained-about-the-antikythera-mechanism-an-ancient-engineering-mystery",
-      "target": "https://curiosityera.com/mystery/what-remains-unexplained-about-the-antikythera-mechanism-an-ancient-engineering-mystery",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
       "anchor": "https://pos.sissa.it/170/029",
       "target": "https://pos.sissa.it/170/029",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
-      "anchor": "https://www.nextbandielts.com/ielts-reading-answers/the-antikythera-mechanism",
-      "target": "https://www.nextbandielts.com/ielts-reading-answers/the-antikythera-mechanism",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_self_test_e87b9e.md",
-      "anchor": "https://mockonline.uz/reading/86897d88-0ca0-48db-bce7-48b405680486",
-      "target": "https://mockonline.uz/reading/86897d88-0ca0-48db-bce7-48b405680486",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1232,13 +1155,6 @@
       "page": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859.md",
       "anchor": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
       "target": "https://www.smithsonianmag.com/smart-news/how-well-did-the-mysterious-antikythera-mechanism-actually-work-180986451/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "the_Antikythera_mechanism_what_the_7dc9c0_sun_moon_and_planets_ae4859.md",
-      "anchor": "Reconstructing the Antikythera Mechanism",
-      "target": "/reconstructions-compared/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1416,7 +1332,7 @@
     "max_distinct_destinations_per_anchor": 1
   },
   "grants_authority": false,
-  "site_id": "captain-20261226-antikythera-mechanism",
+  "site_id": "the-antikythera-mechanism",
   "pages_read": 15,
   "status": "measured"
 }

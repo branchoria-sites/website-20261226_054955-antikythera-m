@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
   "site": {
-    "id": "captain-20261226-antikythera-mechanism",
-    "identity_source": "legacy_job_id",
+    "id": "the-antikythera-mechanism",
+    "identity_source": "site_slug",
     "network": "unassigned",
     "title": "The Antikythera Mechanism",
     "canonical_url": "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m",
@@ -12,9 +12,9 @@
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-d8d5c09b065e604c85b3",
+  "release_id": "release-07f189442f5eceba0113",
   "previous_release_id": "release-d8d5c09b065e604c85b3",
-  "generated_at": "2026-12-26T05:42:50Z",
+  "generated_at": "2026-12-26T06:54:48Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -38,8 +38,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:fa3bbb8ab55be995ecae73c0be49f56c06b7d90e2cdc336a31423d17d07b6e38",
-      "reconciliation_fingerprint": "sha256:bcf81ee56e8054ca68cc9d36f613ed906cb304bbd9558a1c54512eef990c99bb",
-      "updated_at": "2026-12-26T04:30:00Z"
+      "reconciliation_fingerprint": "sha256:a73c624e7fb3e3656ed66b870a72d586240322fe181ea159204a31c5f02b8f39",
+      "updated_at": "2026-12-26T04:30:00Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-antikythera-mechanism/"
+      ]
     },
     {
       "id": "page:ct-scans-2005",
@@ -63,8 +66,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:ee8ad63c3b705be22e961acfe89c8017150002bc4194842308904285b23b408e",
-      "reconciliation_fingerprint": "sha256:e6ddec82d2461671d9ad56fb3bb736e4cfdf1634a5533283045b5147840ef159",
-      "updated_at": "2026-12-26T04:30:08Z"
+      "reconciliation_fingerprint": "sha256:a32a9127f515ca1418b0668553e3b106a494c1bc4ab7eb66bcfbcb57b5dc46f5",
+      "updated_at": "2026-12-26T04:30:08Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-2005-ct-scans-how-x-ray-imaging/"
+      ]
     },
     {
       "id": "page:fragments-and-inscriptions",
@@ -88,8 +94,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:b915d19bc8c44dcdaecab6acbb10cdf397a3f571398119ed8098a1a82e2e0679",
-      "reconciliation_fingerprint": "sha256:d2904d60a010b550fe452dce69d42712d1026ca2976c754e0e8d3031cd2a127d",
-      "updated_at": "2026-12-26T04:30:41Z"
+      "reconciliation_fingerprint": "sha256:00e5511afc299c207f5114b4bb993c77e7ff35a40ba900565d6e863e2783bcf7",
+      "updated_at": "2026-12-26T04:30:41Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-fragments-and-inscriptions/"
+      ]
     },
     {
       "id": "page:further-reading",
@@ -113,8 +122,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:a42b5bff1a34c4d7a73b1c007841504f0f1109a528905dbf258a6d90f5183165",
-      "reconciliation_fingerprint": "sha256:5b307c7ed110e0c4bd75922901c57272b1ff5ee98f97471914a227619fc601ff",
-      "updated_at": "2026-12-26T04:30:13Z"
+      "reconciliation_fingerprint": "sha256:64463df39f765088db58df833dccaf4579ec05cdd2453558cf2a70d7e17cc6d9",
+      "updated_at": "2026-12-26T04:30:13Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/further-reading-books-papers/"
+      ]
     },
     {
       "id": "page:gear-train-in-numbers",
@@ -138,8 +150,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:4c2b86e0648b608b82fd6103ee2fbb5990b7c7560b8195044dc2aaba1bc87898",
-      "reconciliation_fingerprint": "sha256:4049508e2cec77eb7d2bf3f219ff432395d524f9f4fe7604a2952d875ead203b",
-      "updated_at": "2026-12-26T04:30:35Z"
+      "reconciliation_fingerprint": "sha256:7e9a3a7ad2d271a0816c866eedca386f8c91d080cf195178399b1187462ccca9",
+      "updated_at": "2026-12-26T04:30:35Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-gear-train-in-numbers-tooth-counts/"
+      ]
     },
     {
       "id": "page:gearing-and-dials",
@@ -163,8 +178,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:8fb09212e716a34a73ea7335d9396b5681fe69200f6f587f8aed3fced4f19b57",
-      "reconciliation_fingerprint": "sha256:149ea5b4cb38e10fc78295c45acc84acf282ae37e4f34b6112caf2a8720b51a7",
-      "updated_at": "2026-12-26T04:30:27Z"
+      "reconciliation_fingerprint": "sha256:0b760b9c7a39e86dd2e362edf371717f5e10f29f9132043b0832a96811e02755",
+      "updated_at": "2026-12-26T04:30:27Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-gearing-and-dials-metonic-saros/"
+      ]
     },
     {
       "id": "page:glossary",
@@ -188,8 +206,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:d37d38a95ca0a6fe8e59efe7094a850d1bcfc685c39fc198cc0b710fa8ced281",
-      "reconciliation_fingerprint": "sha256:6c3ee00f524144110d8352e298a09fb1143db0133a6357ec615c8aa0770c72d8",
-      "updated_at": "2026-12-26T04:29:56Z"
+      "reconciliation_fingerprint": "sha256:2b60b0f4faf63bf6a86292bf9924f325b51ed4883883a300a17dcaaa6012f11c",
+      "updated_at": "2026-12-26T04:29:56Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/glossary-antikythera-mechanism-terms/"
+      ]
     },
     {
       "id": "page:hellenistic-astronomy-and-technology",
@@ -213,8 +234,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:b3f3b1b624a19c97dadfa090526e061733d09e2d295250686a5adb84528a20cd",
-      "reconciliation_fingerprint": "sha256:79d8a2cac1ccdbac22d24d732a7834026fc610bbcf14ce0c470c02f47ef9257c",
-      "updated_at": "2026-12-26T04:30:48Z"
+      "reconciliation_fingerprint": "sha256:89474d9ed499378757916b3cb9356bb0cca601da2b5926bf910c1871da08e5bd",
+      "updated_at": "2026-12-26T04:30:48Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/hellenistic-astronomy-and-technology/"
+      ]
     },
     {
       "id": "page:how-it-was-found",
@@ -238,8 +262,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:6b4ec8d6c1f97ba8b3a4b369524f2a7e470e548f9833bac73f0e1cc428e4befd",
-      "reconciliation_fingerprint": "sha256:2cadaaa3f289eb166a4c10db07d055c694082c0fd3c31d15e536d0bd3a983643",
-      "updated_at": "2026-12-26T04:30:22Z"
+      "reconciliation_fingerprint": "sha256:b349f23117b5b7cda3f4d07334d464ad21ad86059b4aa87686affc92e4a5e419",
+      "updated_at": "2026-12-26T04:30:22Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/how-the-antikythera-mechanism-was-found/"
+      ]
     },
     {
       "id": "captain-20261226-antikythera-mechanism:page:909f7415b5a1e3b74706f8c1",
@@ -260,8 +287,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:3b12726b35978941101c88a94021f86c1db1bda43a89980215051591721f6653",
-      "reconciliation_fingerprint": "sha256:0c090d54229feb946e0de8f0a540b5492f5825cefc1e559a527ea12a253327db",
-      "updated_at": "2026-12-26T05:41:35Z"
+      "reconciliation_fingerprint": "sha256:28e0940d0525c0dd70741f22404bd92fbab95baa7caf5d5e9b7ea4f2775a1b16",
+      "updated_at": "2026-12-26T06:53:58Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-antikythera-mechanism-what-the-surviving-fragm/contents/"
+      ]
     },
     {
       "id": "page:primary-sources",
@@ -285,8 +315,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:1181601dbb6c259e0e4b726ec998f6ff014f2b8ee9227ebf7218d9b5a5a6b2b4",
-      "reconciliation_fingerprint": "sha256:be8648bd44fc62b4022b0e82fa3148e0400ea68d67d7d09f549c3ad582f4b4e1",
-      "updated_at": "2026-12-26T04:30:19Z"
+      "reconciliation_fingerprint": "sha256:76c9d93283a6665fb112f9aee7bcab8029b4454838281d064c5b992ce08f8fab",
+      "updated_at": "2026-12-26T04:30:19Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/primary-sources-the-antikythera/"
+      ]
     },
     {
       "id": "page:reconstructions-and-debates",
@@ -310,8 +343,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:27118797a7228856dfa29512fc0133a6cf12cb746986f788336350d98104459e",
-      "reconciliation_fingerprint": "sha256:6529675caad8ef668e38e10c3dfd4d573b19c561d6970427aedb6f87417c5d9f",
-      "updated_at": "2026-12-26T04:30:45Z"
+      "reconciliation_fingerprint": "sha256:64d9bba0187a07ea8d5c2f3f5c402e5367521e68bbc8937d84f0110da8d0a552",
+      "updated_at": "2026-12-26T04:30:45Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/reconstructions-compared/"
+      ]
     },
     {
       "id": "page:self-test",
@@ -335,8 +371,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:5d776c4c8ab4c8a3bfb87235c1d4bd9deca11e58166aee1ae13c8dab82976be5",
-      "reconciliation_fingerprint": "sha256:5ad24451923a7f417369f81faf772dde1f5534818acb62c17477f02f60106b44",
-      "updated_at": "2026-12-26T04:30:06Z"
+      "reconciliation_fingerprint": "sha256:516d818a594e6deba7f6d9eaad7ff0d76489a83fff56c9fa46cb502faf9c98ec",
+      "updated_at": "2026-12-26T04:30:06Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/check-your-understanding/"
+      ]
     },
     {
       "id": "page:sun-moon-and-planets",
@@ -359,8 +398,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:16fa3c1f1be3a8716be2a03882e18feda60d68fc5eb59454739ceee34ed1f7bb",
-      "reconciliation_fingerprint": "sha256:745d1d11512cbf335c9677a406c38423be7b36ddd9f2bf907506696cf1aefc2e",
-      "updated_at": "2026-12-26T04:30:32Z"
+      "reconciliation_fingerprint": "sha256:88d01f2cd9857dfd6e8a3157de920e42bfce2617ff3513ca19e464dd8e70e7dd",
+      "updated_at": "2026-12-26T04:30:32Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/the-sun-moon-and-planets-epicyclic/"
+      ]
     },
     {
       "id": "page:timeline",
@@ -384,8 +426,11 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:d9043b84b3bd2d1484957604d9f5cc175e97bb6d95cf32df5dbcca2431dd0419",
-      "reconciliation_fingerprint": "sha256:633a5dc0d936424a2931a646460c88ad0009659ad782e5af033ca9409c5bbec2",
-      "updated_at": "2026-12-26T04:29:54Z"
+      "reconciliation_fingerprint": "sha256:bc24138cda402c21b76846b31fcb56a462a88342ddb9a7856761648f7547e838",
+      "updated_at": "2026-12-26T04:29:54Z",
+      "aliases": [
+        "https://branchoria-sites.github.io/website-20261226_054955-antikythera-m/timeline-the-antikythera-mechanism/"
+      ]
     }
   ]
 }

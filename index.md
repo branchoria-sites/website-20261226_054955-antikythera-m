@@ -5,7 +5,7 @@ page_heading_title: "The Antikythera Mechanism: The Ancient Greek Astronomical C
 heading_title: "The Antikythera Mechanism: The Ancient Greek Astronomical Calculator"
 permalink: /
 home: true
-last_modified_at: "2026-12-26 05:42:54"
+last_modified_at: "2026-12-26 06:54:52"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -394,10 +394,10 @@ site_identity:
 </div>
 <nav class="home-structure-start-links" aria-label="Recommended starts">
 <span class="home-structure-start-label">Recommended starts</span>
-<a class="home-structure-start-link" href="{{ 'hellenistic-astronomy-and-technology/' | relative_url }}"><span>Hellenistic astronomy and technology</span><small>1 page</small></a>
 <a class="home-structure-start-link" href="{{ 'reconstructions-compared/' | relative_url }}"><span>Reconstructions compared</span><small>1 page</small></a>
-<a class="home-structure-start-link" href="{{ 'the-sun-moon-and-planets-epicyclic/' | relative_url }}"><span>Sun, moon and planets</span><small>1 page</small></a>
 <a class="home-structure-start-link" href="{{ 'glossary-antikythera-mechanism-terms/' | relative_url }}"><span>Glossary: Antikythera mechanism terms, gears and astronomy</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'the-2005-ct-scans-how-x-ray-imaging/' | relative_url }}"><span>The 2005 CT scans: how X ray imaging revealed the hidden gears</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'the-gear-train-in-numbers-tooth-counts/' | relative_url }}"><span>The gear train in numbers: tooth counts, ratios and a data chart</span><small>1 page</small></a>
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
